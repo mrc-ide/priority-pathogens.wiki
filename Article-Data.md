@@ -1,0 +1,1 @@
+First you need to create a new black record (on the record bar at the bottom, it is this key)
