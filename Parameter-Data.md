@@ -1,0 +1,45 @@
+Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and examples, please contact the parameter lead (see sign-up sheet) as a first port of call for questions.  
+
+The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
+
+#### Parameter value
+We are only extracting parameters that are **fitted to actual data**. If it is a theoretical model and they have just chosen parameters from other studies/randomly then **please don’t extract these.**
++ Parameter type – this will give you a drop-down of all the parameters we are wanting to extract. 
++ Parameters value – the value stated in the paper whether this is in free text, a table or a figure caption. **Note that we are not extracting anything from the figures themselves or performing any calculations.** 
++ Unit – per week, percent, days, etc. Point estimate and percentage used to be separate in the previous iteration. Now if you wanted to extract 73% you would put 73 in the parameter value field and then choose percent as your unit. 
++ Parameter value type  – mean, median, standard deviation (see example 1 for clarity here).
++ Paired uncertainty is the option you will be using **most of the time** -- this includes confidence and credible intervals.
++ Single-type uncertainty is if only a standard deviation or coefficient of variation, for example, is reported rather than a range of values. 
++ Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)
+
+#### CFR
+
+
+
+
+
+#### Risk Factors
+(TBD based on changes following hackathon on 20 Jan 2023)
+
+#### Reproduction number
+
+
+
+#### Genomic data
+
+
+
+#### Parameter context
++ Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
++ Sample size – number of participants/samples tested etc.
++ Setting – how was the study conducted? 
++ Group – demographic i.e. who was sampled?
++ Age min and age max – these must be number fields. If your sample is people over 18 you would put age min = 18 and leave age max blank. Please do not try and insert things like “18+” as this will make things much harder in post-processing. 
++ Country – where was the study undertaken? 
++ Location reported i.e. Kerry Town Ebola Treatment Centre
++ Start and end dates **report the dates of the survey – not the outbreak.**
+
+#### Method specifics
++ From supplement – tick this box if the values of the parameters are found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the full text.
++ Timing – when in the outbreak was this study undertaken? If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3). 
++ Disaggregated data available – tick this box if you can find the parameter disaggregated by age groups, occupation etc. Note that we will only be extracting the aggregated value here.
