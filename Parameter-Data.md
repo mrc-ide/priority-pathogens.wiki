@@ -16,9 +16,9 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 
 #### Human Delays (Patrick)
 These parameters all refer to time intervals in the natural history of infection of the host.
-* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. 
-* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**.
-* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**.
+* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is often confused with the incubation period (see below). It may also be referred to as the latency period or the pre-infection period.
+* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
+* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. 
 * _Generation Time:_ The generation time is is the time interval between **infector exposure to infection** and **infectee exposure to infection**. 
 * _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. 
 * _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**.
