@@ -21,7 +21,7 @@ These parameters all refer to time intervals in the natural history of infection
 * _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**.
 * _Generation Time:_ The generation time is is the time interval between **infector exposure to infection** and **infectee exposure to infection**. 
 * _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. 
-* _Time in Care:_ The time in care is the time interval between **admission to care** and **death** or **discharge from care**.
+* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**.
 * _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**, which includes **recovery**, **discharge from care** or **death**.
 * _Mean Delay:_ Is this the delay in seeking care? I don't know either ... This may be removed.
 * _Variability in Delay:_ As above
