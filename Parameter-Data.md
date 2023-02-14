@@ -17,16 +17,16 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 
 #### Human Delays
 
-* Latent Period
-* Infectious Period
-* Incubation Period
-* Generation Time
-* Serial Interval
-* Time in Care (LOS)
-* Time Symptom to Outcome 
+* _Latent Period_
 
-* Mean Delay
-* Variability in Delay
+* _Infectious Period_
+* _Incubation Period_
+* _Generation Time_
+* _Serial Interval_
+* _Time in Care_ (LOS)
+* _Time Symptom to Outcome_ 
+* _Mean Delay_
+* _Variability in Delay_
 
 
 #### Risk Factors
