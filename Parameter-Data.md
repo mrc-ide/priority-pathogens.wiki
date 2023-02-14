@@ -15,7 +15,7 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 #### CFR
 
 
-
+#### Human Delays
 
 
 #### Risk Factors
