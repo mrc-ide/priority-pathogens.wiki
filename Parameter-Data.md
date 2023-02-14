@@ -14,31 +14,24 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 
 #### CFR
 
-
-#### Human Delays
-
-* _Latent Period_
-
-* _Infectious Period_
-* _Incubation Period_
-* _Generation Time_
-* _Serial Interval_
-* _Time in Care_ (LOS)
-* _Time Symptom to Outcome_ 
-* _Mean Delay_
-* _Variability in Delay_
-
+#### Human Delays (Patrick)
+These parameters all refer to time intervals in the natural history of infection of the host.
+* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. 
+* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**.
+* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**.
+* _Generation Time:_ The generation time is is the time interval between **infector exposure to infection** and **infectee exposure to infection**. 
+* _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. 
+* _Time in Care:_ The time in care is the time interval between **admission to care** and **death** or **discharge from care**.
+* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**, which includes **recovery**, **discharge from care** or **death**.
+* _Mean Delay:_ Is this the delay in seeking care? I don't know either ... This may be removed.
+* _Variability in Delay:_ As above
 
 #### Risk Factors
 (TBD based on changes following hackathon on 20 Jan 2023)
 
 #### Reproduction number
 
-
-
 #### Genomic data
-
-
 
 #### Parameter context
 + Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
