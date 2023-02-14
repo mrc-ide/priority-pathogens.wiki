@@ -16,13 +16,13 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 
 #### Human Delays (Patrick)
 These parameters all refer to time intervals in the natural history of infection of the host.
-* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is often confused with the incubation period (see below). It may also be referred to as the latency period or the pre-infection period.
+* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infection period.
 * _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
-* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It sometimes coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. ...) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the sub-clinical period.
-* _Generation Time:_ The generation time is is the time interval between **infector exposure to infection** and **infectee exposure to infection**. 
-* _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. 
-* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**.
-* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**, which includes **recovery**, **discharge from care** or **death**.
+* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It often coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. SARS) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the intrinsic incubation period (in the context of vector-borne diseases) or a subclinical infection.
+* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**. It directly follows the incubation period (see above). Possible outcomes include **recovery**, **admission to care**, **discharge from care** or **death**.
+* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**. It may vary according to health outcome and is typically highly skewed. It may also be referred to as the length of stay (LOS).
+* _Generation Time:_ The generation time is the time interval between **infector exposure to infection** and **infectee exposure to infection**. It may be used in reproduction number estimation, but given the difficulties in its observation, it may be replaced by the serial interval (see below).
+* _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. It is frequently used in reproduction number estimation, as a substitute for the generation time. 
 * _Mean Delay:_ Is this the delay in seeking care? I don't know either ... This may be removed.
 * _Variability in Delay:_ As above
 
