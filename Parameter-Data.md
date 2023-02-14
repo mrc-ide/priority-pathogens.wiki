@@ -17,6 +17,17 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 
 #### Human Delays
 
+* Latent Period
+* Infectious Period
+* Incubation Period
+* Generation Time
+* Serial Interval
+* Time in Care (LOS)
+* Time Symptom to Outcome 
+
+* Mean Delay
+* Variability in Delay
+
 
 #### Risk Factors
 (TBD based on changes following hackathon on 20 Jan 2023)
