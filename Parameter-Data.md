@@ -34,6 +34,14 @@ These parameters all refer to time intervals in the natural history of infection
 
 #### Genomic data
 
+#### Seroprevalence 
+These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.
++ _IgG:_ The prevalence of IgG antibodies.
++ _IgM:_ The prevalence of IgM antibodies.
++ _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
++ _HAI/HI:_ HAI refers to a hemagglutination inhibition assay, which is another test for neutralizing antibodies in the blood. 
++ _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
+
 #### Parameter context
 + Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
 + Sample size – number of participants/samples tested etc.
