@@ -27,12 +27,18 @@ These parameters all refer to time intervals in the natural history of infection
 * _Generation Time:_ The generation time is the time interval between **infector exposure to infection** and **infectee exposure to infection**. It may be used in reproduction number estimation, but given the difficulties in its observation, it may be replaced by the serial interval (see below).
 * _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. It is frequently used in reproduction number estimation, as a substitute for the generation time. 
 
+#### Mutations
+_Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways of describing the speed at which genetic changes accumulate in a population. When selecting the parameter value type, choose the value type and units based on the wording used by the authors in the article. These values are often in the supplemental material. So if genetic sequences or phylogenetic analyses are presented, check the supplement. We are not extracting parameters associated with selection pressure or synonymous/nonsynonymous mutations. 
+
 #### Risk Factors
 (TBD based on changes following hackathon on 20 Jan 2023)
 
 #### Reproduction number
 
 #### Genomic data
+This section extracts detail regarding parameters estimated from pathogen genetic sequences. If no parameters were derived from genetic sequences, then this section can be skipped _even if sequencing was performed and reported._
+* Type the portion of the pathogen’s genome used to estimate any extracted parameters (eg, reproduction number, growth rate, substitution rate). This can be a gene, a gene segment, a codon position, or a more generic description (eg, ‘whole genome’ or ‘intergenic positions’). If parameter values are independently estimated for different portions of the genome, please enter each on a separate parameter value form.
+* Select the available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
 
 #### Seroprevalence 
 These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.
