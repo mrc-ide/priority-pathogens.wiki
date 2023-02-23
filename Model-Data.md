@@ -3,4 +3,3 @@
 + There may be multiple interventions implemented. **Please extract all of them.**
 + There may be numerous assumptions, **please extract all of them.** 
 + If an existing option fulfils your current model, **please use the option that is already there.** This will help massively in post-processing. 
-+ There may be multiple interventions implemented. **Please extract all of them.**
