@@ -66,6 +66,7 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 + _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
 + _HAI/HI:_ HAI refers to a hemagglutination inhibition assay, which is another test for neutralizing antibodies in the blood. 
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
++ _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
 
 #### Parameter context
 + Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
