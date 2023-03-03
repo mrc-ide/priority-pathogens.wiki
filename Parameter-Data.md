@@ -41,6 +41,18 @@ _Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways
 (TBD based on changes following hackathon on 20 Jan 2023)
 
 #### Reproduction number
+We are extracting either the basic reproduction number R0 or the effective reproduction number  Re(there are 2 parameter types). 
+In the reproduction number method section on the right please specify what method was used:
+* Renewal equations / branching process (includes EpiEstim & Walling and Teunis for example - typically gives Re)
+* Growth rate (will typically use Walling and Lipstick to convert an estimated growth rate into reproduction number) 
+* Compartmental model (fitted to data and where the parameters are then converted into a reproduction number)
+* Next generation matrix (typically gives R0)
+* empirical (e.g. they reconstructed the transmission tree from contact tracing data, then counted secondary cases for each case - gives Re)
+* other
+If the paper gives a few values of the reproduction number, 
+* if 3 or less we extract them all
+* if more then we only extract extremes using the "parameter range" (e.g. we don't extract every weekly Rt but the min and max across the time series, or we don't extract R for 20 regions but the min and max across regions). If they also give an overall summary (e.g. average over time or space) then this can be put in the "value" field.
+
 
 #### Genomic data
 This section extracts detail regarding parameters estimated from pathogen genetic sequences. If no parameters were derived from genetic sequences, then this section can be skipped _even if sequencing was performed and reported._
