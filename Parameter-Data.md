@@ -19,6 +19,7 @@ The case fatality ratio is the proportion of cases who end up dying of the disea
 * We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
 * * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
 * * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
+* * an unknown method
 
 #### Human Delays (Patrick)
 These parameters all refer to time intervals in the natural history of infection of the host.
