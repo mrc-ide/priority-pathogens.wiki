@@ -12,7 +12,13 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 + Single-type uncertainty is if only a standard deviation or coefficient of variation, for example, is reported rather than a range of values. 
 + Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)
 
-#### CFR
+#### CFR or IFR
+The case fatality ratio is the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". The infection fatality ratio is the proportion of infections who end up dying of the disease (harder to calculate but less context dependant). Some notes:
+* We extract either of CFR and IFR, but clearly state which of the two. 
+* We don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't extract that
+* We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
+* * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
+* * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
 
 #### Human Delays (Patrick)
 These parameters all refer to time intervals in the natural history of infection of the host.
