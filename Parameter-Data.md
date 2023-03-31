@@ -38,7 +38,15 @@ These parameters all refer to time intervals in the natural history of infection
 _Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways of describing the speed at which genetic changes accumulate in a population. When selecting the parameter value type, choose the value type and units based on the wording used by the authors in the article. These values are often in the supplemental material. So if genetic sequences or phylogenetic analyses are presented, check the supplement. We are not extracting parameters associated with selection pressure or synonymous/nonsynonymous mutations. If substitution rates are calculated for subgroups  (eg, 'clades,' 'strains,' 'branches', etc), report the global estimate and indicate disaggregated data is available in the Parameter Disaggregation section. 
 
 #### Risk Factors
-(TBD based on changes following hackathon on 20 Jan 2023)
+We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc. 
+* Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
+* Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
+* Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
+* Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
+* Risk factor increase or decrease: Choose whether the risk factor increases or decreases the risk/odds of the outcome, even if the outcome is not significant.
+We suggest grouping the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multilple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
+
+
 
 #### Reproduction number
 We are extracting either the basic reproduction number R0 or the effective reproduction number  Re(there are 2 parameter types). 
