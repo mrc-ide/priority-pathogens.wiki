@@ -44,6 +44,7 @@ We are extracting general information about risk factors in the included papers.
 * Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
 * Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
 * Risk factor increase or decrease: Choose whether the risk factor increases or decreases the risk/odds of the outcome, even if the outcome is not significant.  
+
 We suggest grouping the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multilple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
 
 
