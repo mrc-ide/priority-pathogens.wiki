@@ -21,7 +21,7 @@ The case fatality ratio is the proportion of cases who end up dying of the disea
 * * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
 * * an unknown method
 
-#### Human Delays (Patrick)
+#### Human Delays
 These parameters all refer to time intervals in the natural history of infection of the host.
 * _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infectious period.
 * _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
