@@ -5,7 +5,7 @@ INCLUSION CRITERIA:
 * Language: English
 * Form: original, peer-reviewed research
 * Participants/Population: human 
-* Contents: one of the following 
+* Contents: any of the following 
 1. Mention of historical or any outbreak in humans -- size, year, location, duration, spatial scale (local, regional, national, international)​
 2. Mathematical or statistical model of transmission​
 3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, CFR, attack rate, mutation rate, overdispersion, risk factors (risk and the measure), seroprevalence​
