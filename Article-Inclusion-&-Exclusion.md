@@ -3,7 +3,7 @@ If you're unsure as to whether you should extract data from an article because o
 
 INCLUSION CRITERIA:
 * Language: English
-* Form: original, peer-reviewed research
+* Form: original, peer-reviewed research (including meta-analyses, but only pooled parameter estimates)
 * Participants/Population: human 
 * Contents: any of the following 
 1. Mention of historical or any outbreak in humans -- size, year, location, duration, spatial scale (local, regional, national, international)​
@@ -15,8 +15,8 @@ Note: studies that cover human outbreaks (and associated descriptors) are includ
 
 EXCLUSION CRITERIA:
 * Language: non-English
-* Form: posters, abstract-only, conference proceedings, previous literature reviews or meta-analyses (although make a note of the references therein)
-* Participants/Population: in-vitro studies, animal studies 
+* Form: posters, abstract-only, conference proceedings, previous literature reviews
+* Participants/Population: in-vitro studies, animal studies (except possibly for MERS and CCHF)
 * Study Type: (clinical) case reports, case series (although for diseases with limited data, these might be worth considering)
 
 
