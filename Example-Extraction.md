@@ -8,7 +8,19 @@ You would choose R0, type in 2.37 to the value box and choose “sd” as the va
 
 
 ### Example 2: Distributions
-...
+Most cases are straight forward and are recording the distribution and associated parameters. A more complicated case is that of _over-dispersion parameters_.
+
+E.g. 1: _Superspreading and the effect of individual variation on disease emergence_ [doi:10.1038/nature04153]: “For the Singapore outbreak, the maximum-likelihood estimate k^ is 0.16 (90% confidence interval 0.11–0.64), indicating an underlying distribution of n that is highly overdispersed“.   
+**Parameter 1:**
+Parameter Type: Overdispersion; 
+Parameter Value: 0.16; 
+Parameter uncertainty (paired): 0.11 - 0.64; 
+Parameter uncertainty type (paired): CI90%;
+Method: Renewal Equation / Branching Process (**THIS IS VERY IMPORTANT TO CAPTURE**)
+
+
+E.g 2: _Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model_ [doi:10.3390/ijerph13030253]: 
+<img width="643" alt="image" src="https://user-images.githubusercontent.com/26151931/233593838-09766da8-e97b-46e8-986c-80a733cc3b73.png">
 
 
 ### Example 3: Repeated serology
