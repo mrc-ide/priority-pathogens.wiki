@@ -14,14 +14,44 @@ E.g. 1: _Superspreading and the effect of individual variation on disease emerge
 **Parameter 1:**
 Parameter Type: Overdispersion; 
 Parameter Value: 0.16; 
+Parameter Value Type: Mean;
 Parameter uncertainty (paired): 0.11 - 0.64; 
 Parameter uncertainty type (paired): CI90%;
-Method: Renewal Equation / Branching Process (**THIS IS VERY IMPORTANT TO CAPTURE**)
+Method: Renewal Equation / Branching Process (_THIS IS VERY IMPORTANT TO CAPTURE_)
 
 
-E.g 2: _Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model_ [doi:10.3390/ijerph13030253]: 
+E.g 2: _Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model_ [doi:10.3390/ijerph13030253]: This example is more complicated to extract 
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/26151931/233593838-09766da8-e97b-46e8-986c-80a733cc3b73.png">
 
+**Parameter 1: (time period prior to NPIs)**
+Parameter Type: Overdispersion; 
+Parameter Value: 1.1882 × 10−5; 
+Parameter Value Type: Mean;
+Parameter Range: 8.4123 × 10−6 - 6.1781 × 10−5; 
+Parameter uncertainty - single: 5.75 × 10−6;
+Parameter uncertainty - single type (paired): standard deviation;
+Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
+Start date: 7 Mar 2003;
+End date: 20 Apr 2003;
++ capture of remaining standard context parameters
+
+**Parameter 2: (time period with NPIs)**
+Parameter Type: Overdispersion; 
+Parameter Value: 2.6311 × 10−11; 
+Parameter Value Type: Mean;
+Parameter Range: 1.0130 × 10−12 - 1.1585 × 10−9; 
+Parameter uncertainty - single: 1.4077 × 10−10;
+Parameter uncertainty - single type (paired): standard deviation;
+Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
+Start date: 20 Apr 2003;
+End date: 4 Jun 2003;
+capture of remaining standard context parameters
+
+**Parameter 3:**
+
+**Parameter 4:**
+
+**Parameter 5:**
 
 ### Example 3: Repeated serology
 E.g. “seroprevalence in 2003 was 4.2%. We repeated the serological survey in 2013, two years after the last outbreak, and found seroprevalence was 8.9%. All tests were conducted using IgG”. Here you would extract twice.
