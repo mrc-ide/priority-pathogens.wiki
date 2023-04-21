@@ -8,9 +8,10 @@ You would choose R0, type in 2.37 to the value box and choose “sd” as the va
 
 
 ### Example 2: Distributions
-Most cases are straight forward and are recording the distribution and associated parameters. A more complicated case is that of _over-dispersion parameters_.
+Most cases are straight forward and are recording the distribution and associated parameters. A more complicated case is that of _over-dispersion parameters_ as we need to capture slightly different amounts of information, depending on the underlying model.
 
-E.g. 1: _Superspreading and the effect of individual variation on disease emergence_ [doi:10.1038/nature04153]: “For the Singapore outbreak, the maximum-likelihood estimate k^ is 0.16 (90% confidence interval 0.11–0.64), indicating an underlying distribution of n that is highly overdispersed“.   
+
+**_E.g. 1:_** _Superspreading and the effect of individual variation on disease emergence_ [doi:10.1038/nature04153]: “For the Singapore outbreak, the maximum-likelihood estimate k^ is 0.16 (90% confidence interval 0.11–0.64), indicating an underlying distribution of n that is highly overdispersed“.   
 **Parameter 1:**
 Parameter Type: Overdispersion; 
 Parameter Value: 0.16; 
@@ -20,7 +21,7 @@ Parameter uncertainty type (paired): CI90%;
 Method: Renewal Equation / Branching Process (_THIS IS VERY IMPORTANT TO CAPTURE_)
 
 
-E.g 2: _Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model_ [doi:10.3390/ijerph13030253]: This example is more complicated to extract 
+**_E.g 2:_** _Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model_ [doi:10.3390/ijerph13030253]: This example is more complicated to extract 
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/26151931/233593838-09766da8-e97b-46e8-986c-80a733cc3b73.png">
 
 **Parameter 1: (time period prior to NPIs)**
@@ -33,7 +34,7 @@ Parameter uncertainty - single type (paired): standard deviation;
 Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 Start date: 7 Mar 2003;
 End date: 20 Apr 2003;
-+ capture of remaining standard context parameters
+capture of remaining standard context parameters
 
 **Parameter 2: (time period with NPIs)**
 Parameter Type: Overdispersion; 
@@ -48,10 +49,32 @@ End date: 4 Jun 2003;
 capture of remaining standard context parameters
 
 **Parameter 3:**
+Parameter Type: per capita rate at which two specific individuals come into effective contact per
+unit time $\beta$ (??how would we capture this??); 
+Parameter Value: 0.5459; 
+Parameter Value Type: Mean;
+Parameter Range: 0.3525 - 0.6109; 
+Parameter uncertainty - single: 0.0335;
+Parameter uncertainty - single type (paired): standard deviation;
+Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 **Parameter 4:**
+Parameter Type: Human delay - latend period;     ??How do we capture that this is 1/ $\alpha$??
+Parameter Value: 0.1456; 
+Parameter Value Type: Mean;
+Parameter Range: 0.1429 - 0.2130; 
+Parameter uncertainty - single: 0.0095;
+Parameter uncertainty - single type (paired): standard deviation;
+Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 **Parameter 5:**
+Parameter Type: Human delay - infectious period;   ??How do we capture that this is 1/ $\gamma$??
+Parameter Value: 0.2064; 
+Parameter Value Type: Mean;
+Parameter Range: 0.1407 - 0.2366; 
+Parameter uncertainty - single: 0.0118;
+Parameter uncertainty - single type (paired): standard deviation;
+Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 ### Example 3: Repeated serology
 E.g. “seroprevalence in 2003 was 4.2%. We repeated the serological survey in 2013, two years after the last outbreak, and found seroprevalence was 8.9%. All tests were conducted using IgG”. Here you would extract twice.
