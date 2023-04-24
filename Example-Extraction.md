@@ -59,7 +59,7 @@ Parameter uncertainty - single type (paired): standard deviation;
 Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 **Parameter 4:**
-Parameter Type: Human delay - latend period;     ??How do we capture that this is 1/ $\alpha$??
+Parameter Type: Human delay - latend period;    
 Parameter Value: 0.1456; 
 Parameter Value Type: Mean;
 Parameter Range: 0.1429 - 0.2130; 
@@ -68,7 +68,7 @@ Parameter uncertainty - single type (paired): standard deviation;
 Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 **Parameter 5:**
-Parameter Type: Human delay - infectious period;   ??How do we capture that this is 1/ $\gamma$??
+Parameter Type: Human delay - infectious period;   
 Parameter Value: 0.2064; 
 Parameter Value Type: Mean;
 Parameter Range: 0.1407 - 0.2366; 
