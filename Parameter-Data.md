@@ -10,7 +10,8 @@ We are only extracting parameters that are **fitted to actual data**. If it is a
 + Parameter value type  – mean, median, standard deviation (see example 1 for clarity here).
 + Paired uncertainty is the option you will be using **most of the time** -- this includes confidence and credible intervals.
 + Single-type uncertainty is if only a standard deviation or coefficient of variation, for example, is reported rather than a range of values. 
-+ Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)
++ Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)  
+Note that when there is disaggregated data over more than 3 dimensions, we will extract 1) the central value, 2) the numerator and denominator of the central value, and 3) the lowest and highest value reported regardless of dimension or disaggregation.
 
 #### CFR or IFR
 The case fatality ratio is the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". The infection fatality ratio is the proportion of infections who end up dying of the disease (harder to calculate but less context dependant). Some notes:
@@ -70,7 +71,8 @@ This section extracts detail regarding parameters estimated from pathogen geneti
 * Select the available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
 
 #### Seroprevalence 
-These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.
+These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.  
+ 
 + _IgG:_ The prevalence of IgG antibodies.
 + _IgM:_ The prevalence of IgM antibodies.
 + _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
