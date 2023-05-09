@@ -31,7 +31,7 @@ Are the assumptions appropriate? (input parameters/assumptions – what goes int
 * Clear and reproducible
 * Justified (published study or analysis of data) [objective criteria]
 
-Apply the same standards as for reproduction numbers but with specific attention to serial intervals. 
+Apply the same standards as for reproduction numbers but with specific attention to assumptions & modelling of secondary infections. 
   
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
@@ -39,4 +39,4 @@ Are the data appropriate for the selected methodological approach?
 * * Clearly discussed and acknowledged
 * * Accounted for in chosen methodological approach
 
-Apply the same standards as for reproduction numbers but with specific attention to serial intervals.
+Apply the same standards as for reproduction numbers but with specific attention to secondary infections.
