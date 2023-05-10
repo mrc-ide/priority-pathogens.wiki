@@ -1,25 +1,26 @@
-If you're unsure as to whether you should extract data from an article because of the nature of the article itself, please refer to the inclusion and exclusion criteria below.
+If you're unsure as to whether to extract data from an article because of the nature of the article itself, please refer to the inclusion and exclusion criteria below.
 
 
 INCLUSION CRITERIA:
 * Language: English
-* Form: original, peer-reviewed research (including meta-analyses, but only pooled parameter estimates)
-* Participants/Population: human 
-* Contents: any of the following 
-1. Mention of historical or any outbreak in humans -- size, year, location, duration, spatial scale (local, regional, national, international)​
+* Form/Study Type: peer-reviewed, original research (but please tag all systematic reviews and meta-analyses in Covidence!)
+* Participants/Population: human
+* Contents: any one of the following 
+1. Mention of any human outbreak that has concluded -- size, year, location, duration, spatial scale (local, regional, national, international)​
 2. Mathematical or statistical model of transmission​
-3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, CFR, attack rate, mutation rate, overdispersion, risk factors (risk and the measure), seroprevalence​
+3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, other human delays, CFR, attack rate, mutation rate, substitution rate, evolutionary rate, overdispersion, risk factors (risk and the measure), seroprevalence​ ...
 
-Note: studies that cover human outbreaks (and associated descriptors) are included even if there is no transmission model or parameters extracted
+Note: studies that mention concluded human outbreaks (and associated descriptors) are included even if there is no transmission model or parameters of interest
 
 
 EXCLUSION CRITERIA:
 * Language: non-English
-* Form: posters, abstract-only, conference proceedings, previous literature reviews
-* Participants/Population: in-vitro studies, animal studies (except possibly for MERS and CCHF)
-* Study Type: (clinical) case reports, case series (although for diseases with limited data, these might be worth considering)
+* Form/Study Type: posters, correspondence, abstract-only, conference proceedings, literature reviews, meta-analyses (but please tag all systematic reviews and meta-analyses in Covidence!)
+* Participants/Population: in-vitro studies, animal studies (except possibly for MERS and similar pathogens)
 
 
-TBC:
-* What are accidental outbreaks​? 
-* Should measures/estimates of animal: R, R0, Rt, r, Re, growth rate, mutation rate, be included?
+TBC BY PATHOGEN:
+* Should (clinical) case reports and/or case series be included (these might be worth considering for diseases with limited data)?
+* Should animal studies be included? 
+* What are accidental outbreaks​?
+* What animal parameters (if any) should be extracted? e.g., R, R0, Rt, r, Re, growth rate, mutation rate ...
