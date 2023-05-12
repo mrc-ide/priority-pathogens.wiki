@@ -26,17 +26,38 @@ Are the data appropriate for the selected methodological approach?
 # Human delays
 Is the methodological/statistical approach suitable? (how the data is used)  
 * Clear and reproducible
+
+**Do the authors clearly state how human delays are calculated, which may be (A) by fitting a mathematical or statistical model (e.g., transmission models, survival models, other statistical models) to _previously-reported data_ (e.g., cases, hospital admission/occupancy/discharges, deaths) or (B) statistical analysis of _directly-collected experimental or real-world data_ (e.g., repeated virologic swabbing of infected individuals, contact tracing data)?**
+
 * Robust and appropriate for the aim [subjective criteria]  
-  
+
+**Is the authors' (A) fitted mathematical/statistical model or (B) statistical analysis sufficiently sophisticated and considers parameter uncertainty and heterogeneity (e.g. heterogeneity of human delays wrt. age, symptoms) at least to some extent?**
+
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
 * Justified (published study or analysis of data) [objective criteria]
-  
+
+**(A) Are the mathematical/statistical model assumptions and other input parameters clearly outlined and appropriate? (B) N/A**
+
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
+
+** (A) Are the previously-reported data used for model fitting clearly defined and described (e.g., cases, hospital admission/occupancy/discharges, deaths)? 
+
+(B) Are the directly-collected data clearly defined and described (e.g. viral load for infectious period)?**
+
 * Are issues in data 
 * * Clearly discussed and acknowledged
 * * Accounted for in chosen methodological approach
+
+**Is the bias towards the identification of severe cases discussed and accounted for in both (A) and (B)?
+
+(A) Are the changes in definitions over time (e.g., changing hospital admission criteria) and the under-reporting or delay in reporting cases/hospitalisations/deaths discussed and accounted for?
+
+(B) Is the method of data collection appropriate (e.g., the virologic test used and its limitations) 
+and limitations thereof, backward-looking contact tracing
+
+
 
 
 # Seroprevalence
