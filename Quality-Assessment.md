@@ -31,33 +31,24 @@ Is the methodological/statistical approach suitable? (how the data is used)
 
 * Robust and appropriate for the aim [subjective criteria]  
 
-**Is the authors' (A) fitted mathematical/statistical model or (B) statistical analysis sufficiently sophisticated and considers parameter uncertainty and heterogeneity (e.g. heterogeneity of human delays wrt. age, symptoms) at least to some extent?**
+**Is the authors' (A) fitted mathematical/statistical model or (B) statistical analysis sufficiently sophisticated and considers parameter uncertainty and heterogeneity (e.g. heterogeneity of human delays wrt. age, symptoms) at least to some extent? Is the (B) method of data collection appropriate (e.g., the viral test used and its accuracy)?**
 
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
 * Justified (published study or analysis of data) [objective criteria]
 
-**(A) Are the mathematical/statistical model assumptions and other input parameters clearly outlined and appropriate? (B) N/A**
+**Are the (A) mathematical/statistical model assumptions and other input parameters clearly outlined and appropriate? This is N/A for (B)**
 
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
 
-** (A) Are the previously-reported data used for model fitting clearly defined and described (e.g., cases, hospital admission/occupancy/discharges, deaths)? 
-
-(B) Are the directly-collected data clearly defined and described (e.g. viral load for infectious period)?**
+** Are the (A) previously-reported data used for model fitting clearly defined and described (e.g., cases, hospital admission/occupancy/discharges, deaths)? Are the (B) data collected clearly defined and described (e.g. viral load for infectious period)?**
 
 * Are issues in data 
 * * Clearly discussed and acknowledged
 * * Accounted for in chosen methodological approach
 
-**Is the bias towards the identification of severe cases discussed and accounted for in both (A) and (B)?
-
-(A) Are the changes in definitions over time (e.g., changing hospital admission criteria) and the under-reporting or delay in reporting cases/hospitalisations/deaths discussed and accounted for?
-
-(B) Is the method of data collection appropriate (e.g., the virologic test used and its limitations) 
-and limitations thereof, backward-looking contact tracing
-
-
+**Is the bias towards the identification of severe cases discussed and accounted for? In (A) previously-reported data, are possible changes in definitions over time (e.g., changing hospital admission criteria) and the under-reporting or delay in reporting cases/hospitalisations/deaths discussed and accounted for? In (B) directly-collected data, are possible biases discussed and accounted for (e.g., correction of backward-looking contact tracing)?**
 
 
 # Seroprevalence
