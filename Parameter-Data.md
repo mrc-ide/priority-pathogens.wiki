@@ -1,54 +1,46 @@
 Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and examples, please contact the parameter lead (see sign-up sheet) as a first port of call for questions.  
 
-The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
 
 #### Parameter value
-We are only extracting parameters that are **fitted to actual data**. If it is a theoretical model and they have just chosen parameters from other studies/randomly then **please don’t extract these.**
+We are only extracting parameters that are **estimated from or fitted to actual data**. For transmission models, if it is only a theoretical model and they have just chosen parameters from other studies/randomly, then **please don’t extract these.**
 + Parameter type – this will give you a drop-down of all the parameters we are wanting to extract. 
-+ Parameters value – the value stated in the paper whether this is in free text, a table or a figure caption. **Note that we are not extracting anything from the figures themselves or performing any calculations.** 
++ Parameter value – the value stated in the paper whether this is in free text, a table or a figure caption. **Note that we are not extracting anything from the figures themselves or performing any calculations.** The exponent refers to the exponent in scientific notation, i.e. 10^**x**, where the default is 0 (10^0 = 1).  
++ Parameter range - The lower and upper values here correspond to the minimum and maximum values of the parameter, including across any dimension of disaggregation. For example, if the CFR is disaggregated by age and occupation, the lower value may be for a particular age group while the upper value might be for a particular occupation. Note that the exponent input above applies to the parameter range also.  
 + Unit – per week, percent, days, etc. Point estimate and percentage used to be separate in the previous iteration. Now if you wanted to extract 73% you would put 73 in the parameter value field and then choose percent as your unit. 
 + Parameter value type  – mean, median, standard deviation (see example 1 for clarity here).
-+ Paired uncertainty is the option you will be using **most of the time** -- this includes confidence and credible intervals.
++ From supplement – tick this box if the values of the parameters are found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the full text.
+
+
+#### Parameter uncertainty
 + Single-type uncertainty is if only a standard deviation or coefficient of variation, for example, is reported rather than a range of values. 
++ Paired uncertainty is the option you will be using **most of the time** -- this includes confidence and credible intervals.
 + Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)  
-Note that when there is disaggregated data over more than 3 dimensions, we will extract 1) the central value, 2) the numerator and denominator of the central value, and 3) the lowest and highest value reported regardless of dimension or disaggregation.
 
-#### CFR or IFR
-The case fatality ratio is the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". The infection fatality ratio is the proportion of infections who end up dying of the disease (harder to calculate but less context dependant). Some notes:
-* We extract either of CFR and IFR, but clearly state which of the two. 
-* We don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't extract that
-* We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
-* * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
-* * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
-* * an unknown method
 
-#### Human Delays
-These parameters all refer to time intervals in the natural history of infection of the host.
-* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infectious period.
-* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
-* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It often coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. SARS) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the intrinsic incubation period (in the context of vector-borne diseases) or a subclinical infection.
-* _Time from Symptom to Careseeking:_ The time from symptom to careseeking is the time interval between **symptom onset** and **seeking care**. It directly follows the incubation period (see above). It may vary over the course of an outbreak as awareness of symptoms or contact-tracing efforts improve, e.g. SARS.
-* _Mean Delay:_ Is this the delay in receiving care?
-* _Variability in Delay:_ As above
-* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**. Unless there is a delay in receiving care, it directly follows the time from symptom to careseeking (see above). It may vary according to health outcome and is typically highly skewed. It may also be referred to as the length of stay (LOS).
-* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**. It directly follows the incubation period (see above). Possible outcomes include **recovery**, **discharge from care** or **death**. For now, the time to distinct outcomes should be recorded as separate parameters, where the outcome in question is recorded under riskfactor outcome according to the following: outcome = recovery -> riskfactor = other; outcome = discharge from care -> riskfactor = severe disease; outcome = death -> riskfactor = death. Please indicate in the article notes if times to distinct outcomes are provided.
-* _Generation Time:_ The generation time is the time interval between **infector exposure to infection** and **infectee exposure to infection**. It may be used in reproduction number estimation, but given the difficulties in its observation, it may be replaced by the serial interval (see below).
-* _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. It is frequently used in reproduction number estimation, as a substitute for the generation time. 
+#### Parameter disaggregation
++ Disaggregated data available – tick this box if you can find the parameter disaggregated by age groups, occupation etc. **Note that we will only be extracting the aggregated value here. **
+
+
+#### Parameter context
++ Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
++ Sample size – number of participants/samples tested etc.
++ Setting – how was the study conducted? 
++ Group – demographic i.e. who was sampled?
++ Age min and age max – these must be number fields. If your sample is people over 18 you would put age min = 18 and leave age max blank. Please do not try and insert things like “18+” as this will make things much harder in post-processing. 
++ Country – where was the study undertaken? 
++ Location reported i.e. Kerry Town Ebola Treatment Centre
++ Start and end dates **report the dates of the survey – not the outbreak.**
++ Timing – when in the outbreak was this study undertaken? If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3). 
+
 
 #### Mutations
 _Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways of describing the speed at which genetic changes accumulate in a population. When selecting the parameter value type, choose the value type and units based on the wording used by the authors in the article. These values are often in the supplemental material. So if genetic sequences or phylogenetic analyses are presented, check the supplement. We are not extracting parameters associated with selection pressure or synonymous/nonsynonymous mutations. If substitution rates are calculated for subgroups  (eg, 'clades,' 'strains,' 'branches', etc), report the global estimate and indicate disaggregated data is available in the Parameter Disaggregation section. 
 
-#### Risk Factors
-We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
 
-* Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
-* Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
-* Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
-* Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
-* Risk factor increase or decrease: Choose whether the risk factor increases or decreases the risk/odds of the outcome, even if the outcome is not significant.  
-
-During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multiple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
-
+#### Genomic data
+This section extracts detail regarding parameters estimated from pathogen genetic sequences. If no parameters were derived from genetic sequences, then this section can be skipped _even if sequencing was performed and reported._
+* Type the portion of the pathogen’s genome used to estimate any extracted parameters (eg, reproduction number, growth rate, substitution rate). This can be a gene, a gene segment, a codon position, or a more generic description (eg, ‘whole genome’ or ‘intergenic positions’). If parameter values are independently estimated for different portions of the genome, please enter each on a separate parameter value form.
+* Select the available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
 
 
 #### Reproduction number
@@ -65,14 +57,50 @@ If the paper gives a few values of the reproduction number,
 * if more then we only extract extremes using the "parameter range" (e.g. we don't extract every weekly Rt but the min and max across the time series, or we don't extract R for 20 regions but the min and max across regions). If they also give an overall summary (e.g. average over time or space) then this can be put in the "value" field.
 
 
-#### Genomic data
-This section extracts detail regarding parameters estimated from pathogen genetic sequences. If no parameters were derived from genetic sequences, then this section can be skipped _even if sequencing was performed and reported._
-* Type the portion of the pathogen’s genome used to estimate any extracted parameters (eg, reproduction number, growth rate, substitution rate). This can be a gene, a gene segment, a codon position, or a more generic description (eg, ‘whole genome’ or ‘intergenic positions’). If parameter values are independently estimated for different portions of the genome, please enter each on a separate parameter value form.
-* Select the available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
+#### Human Delays
+These parameters all refer to time intervals in the natural history of infection of the host.
+* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infectious period.
+* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
+* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It often coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. SARS) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the intrinsic incubation period (in the context of vector-borne diseases) or a subclinical infection.
+* _Time from Symptom to Careseeking:_ The time from symptom to careseeking is the time interval between **symptom onset** and **seeking care**. It directly follows the incubation period (see above). It may vary over the course of an outbreak as awareness of symptoms or contact-tracing efforts improve, e.g. SARS.
+* _Mean Delay:_ Is this the delay in receiving care?
+* _Variability in Delay:_ As above
+* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**. Unless there is a delay in receiving care, it directly follows the time from symptom to careseeking (see above). It may vary according to health outcome and is typically highly skewed. It may also be referred to as the length of stay (LOS).
+* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**. It directly follows the incubation period (see above). Possible outcomes include **recovery**, **discharge from care** or **death**. For now, the time to distinct outcomes should be recorded as separate parameters, where the outcome in question is recorded under riskfactor outcome according to the following: outcome = recovery -> riskfactor = other; outcome = discharge from care -> riskfactor = severe disease; outcome = death -> riskfactor = death. Please indicate in the article notes if times to distinct outcomes are provided.
+* _Generation Time:_ The generation time is the time interval between **infector exposure to infection** and **infectee exposure to infection**. It may be used in reproduction number estimation, but given the difficulties in its observation, it may be replaced by the serial interval (see below).
+* _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. It is frequently used in reproduction number estimation, as a substitute for the generation time.
+
+
+
+
+
+
+
+2) the numerator and denominator of the central value
+
+
+
+
+
+
+
+
+
+
+
+
+#### CFR or IFR
+The case fatality ratio is the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". The infection fatality ratio is the proportion of infections who end up dying of the disease (harder to calculate but less context dependant). Some notes:
+* We extract either of CFR and IFR, but clearly state which of the two. 
+* We don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't extract that
+* We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
+* * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
+* * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
+* * an unknown method
+
 
 #### Seroprevalence 
 These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.  
- 
 + _IgG:_ The prevalence of IgG antibodies.
 + _IgM:_ The prevalence of IgM antibodies.
 + _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
@@ -80,17 +108,16 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
 + _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
 
-#### Parameter context
-+ Sex – the sex composition of your study population. If you have 99 men and 1 woman you would still put both in this option.
-+ Sample size – number of participants/samples tested etc.
-+ Setting – how was the study conducted? 
-+ Group – demographic i.e. who was sampled?
-+ Age min and age max – these must be number fields. If your sample is people over 18 you would put age min = 18 and leave age max blank. Please do not try and insert things like “18+” as this will make things much harder in post-processing. 
-+ Country – where was the study undertaken? 
-+ Location reported i.e. Kerry Town Ebola Treatment Centre
-+ Start and end dates **report the dates of the survey – not the outbreak.**
 
-#### Method specifics
-+ From supplement – tick this box if the values of the parameters are found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the full text.
-+ Timing – when in the outbreak was this study undertaken? If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3). 
-+ Disaggregated data available – tick this box if you can find the parameter disaggregated by age groups, occupation etc. Note that we will only be extracting the aggregated value here.
+#### Risk Factors
+We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
+* Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
+* Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
+* Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
+* Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
+* Risk factor increase or decrease: Choose whether the risk factor increases or decreases the risk/odds of the outcome, even if the outcome is not significant.  
+
+During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multiple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
+
+
+The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
