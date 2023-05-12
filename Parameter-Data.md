@@ -33,14 +33,11 @@ We are only extracting parameters that are **estimated from or fitted to actual 
 + Timing – when in the outbreak was this study undertaken? If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3). 
 
 
-#### Mutations
-_Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways of describing the speed at which genetic changes accumulate in a population. When selecting the parameter value type, choose the value type and units based on the wording used by the authors in the article. These values are often in the supplemental material. So if genetic sequences or phylogenetic analyses are presented, check the supplement. We are not extracting parameters associated with selection pressure or synonymous/nonsynonymous mutations. If substitution rates are calculated for subgroups  (eg, 'clades,' 'strains,' 'branches', etc), report the global estimate and indicate disaggregated data is available in the Parameter Disaggregation section. 
-
-
 #### Genomic data
 This section extracts detail regarding parameters estimated from pathogen genetic sequences. If no parameters were derived from genetic sequences, then this section can be skipped _even if sequencing was performed and reported._
+* _Substitution rate_, _evolutionary rate_, and _mutation rate_ are different ways of describing the speed at which genetic changes accumulate in a population. When selecting the parameter value type, choose the value type and units based on the wording used by the authors in the article. These values are often in the supplemental material. So if genetic sequences or phylogenetic analyses are presented, check the supplement. We are not extracting parameters associated with selection pressure or synonymous/nonsynonymous mutations. If substitution rates are calculated for subgroups  (eg, 'clades,' 'strains,' 'branches', etc), report the global estimate and indicate disaggregated data is available in the Parameter Disaggregation section. 
 * Type the portion of the pathogen’s genome used to estimate any extracted parameters (eg, reproduction number, growth rate, substitution rate). This can be a gene, a gene segment, a codon position, or a more generic description (eg, ‘whole genome’ or ‘intergenic positions’). If parameter values are independently estimated for different portions of the genome, please enter each on a separate parameter value form.
-* Select the available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
+* Select the newly-available gene data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
 
 
 #### Reproduction number
@@ -51,48 +48,29 @@ In the reproduction number method section on the right please specify what metho
 * Compartmental model (fitted to data and where the parameters are then converted into a reproduction number)
 * Next generation matrix (typically gives R0)
 * empirical (e.g. they reconstructed the transmission tree from contact tracing data, then counted secondary cases for each case - gives Re)
+* genomic methods (see above section)
 * other
 If the paper gives a few values of the reproduction number, 
 * if 3 or less we extract them all
 * if more then we only extract extremes using the "parameter range" (e.g. we don't extract every weekly Rt but the min and max across the time series, or we don't extract R for 20 regions but the min and max across regions). If they also give an overall summary (e.g. average over time or space) then this can be put in the "value" field.
 
 
-#### Human Delays
+#### Human delays
 These parameters all refer to time intervals in the natural history of infection of the host.
-* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infectious period.
-* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
-* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It often coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. SARS) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the intrinsic incubation period (in the context of vector-borne diseases) or a subclinical infection.
-* _Time from Symptom to Careseeking:_ The time from symptom to careseeking is the time interval between **symptom onset** and **seeking care**. It directly follows the incubation period (see above). It may vary over the course of an outbreak as awareness of symptoms or contact-tracing efforts improve, e.g. SARS.
-* _Mean Delay:_ Is this the delay in receiving care?
-* _Variability in Delay:_ As above
-* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**. Unless there is a delay in receiving care, it directly follows the time from symptom to careseeking (see above). It may vary according to health outcome and is typically highly skewed. It may also be referred to as the length of stay (LOS).
-* _Time from Symptom to Outcome:_ The time from symptom to outcome is the time interval between **symptom onset** and **health outcome**. It directly follows the incubation period (see above). Possible outcomes include **recovery**, **discharge from care** or **death**. For now, the time to distinct outcomes should be recorded as separate parameters, where the outcome in question is recorded under riskfactor outcome according to the following: outcome = recovery -> riskfactor = other; outcome = discharge from care -> riskfactor = severe disease; outcome = death -> riskfactor = death. Please indicate in the article notes if times to distinct outcomes are provided.
 * _Generation Time:_ The generation time is the time interval between **infector exposure to infection** and **infectee exposure to infection**. It may be used in reproduction number estimation, but given the difficulties in its observation, it may be replaced by the serial interval (see below).
 * _Serial Interval:_ The serial interval is is the time interval between **infector symptom onset** and **infectee symptom onset**. It is frequently used in reproduction number estimation, as a substitute for the generation time.
-
-
-
-
-
-
-
-2) the numerator and denominator of the central value
-
-
-
-
-
-
-
-
-
-
+* _Latent Period:_ The latent period is the time interval between **exposure to infection** and **infectiousness**. It is sometimes used interchangeably with the incubation period (see below). It may also be referred to as the latency period or the pre-infectious period.
+* _Incubation Period:_ The incubation period is the time interval between **exposure to infection** and **symptom onset**. It often coincides with the latent period, but may be shorter (symptom onset before infectiousness, e.g. SARS) or longer (infectiousness before symptom onset, e.g. Covid-19). It may also be referred to as the intrinsic incubation period (in the context of vector-borne diseases) or a subclinical infection.
+* _Infectious Period:_ The infectious period is the time interval during which the host remains **infectious**. It directly follows the latent period (see above). It may also be referred to as the infective period, the contagious period, the transmission period or the communicability period.
+* _Time in Care:_ The time in care is the time interval between **admission to care** and **discharge from care** or **death**. Unless there is a delay in receiving care, it directly follows the time from symptom to careseeking (see above). It may vary according to health outcome and is typically highly skewed. It may also be referred to as the length of stay (LOS).
+* _Other Human Delays:_ Human delays other than the six listed above may also be reported, for example the time from symptom onset to recovery, symptom onset to death, time from seeking care to admission to care etc. In order to record these, please go to the 'Other human delay' section and fill out the start time and end time as described in the article. 
 
 
 #### CFR or IFR
 The case fatality ratio is the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". The infection fatality ratio is the proportion of infections who end up dying of the disease (harder to calculate but less context dependant). Some notes:
 * We extract either of CFR and IFR, but clearly state which of the two. 
 * We don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't extract that
+* Please extract the numerator and denominator of the central value of the CFR only, even if disaggregated numerators and denominators are available
 * We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
 * * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
 * * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
@@ -107,16 +85,19 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 + _HAI/HI:_ HAI refers to a hemagglutination inhibition assay, which is another test for neutralizing antibodies in the blood. 
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
 + _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
+* Please extract the numerator and denominator of the central value of the Seroprevalence only, even if disaggregated numerators and denominators are available
+* Please extract the method used to calculate the Seroprevalence estimate, as described in the CFR section above
 
 
 #### Risk Factors
 We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
 * Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
+* Risk factor name: This is the name of the population group to whom the risk factor applies, e.g. age, occupation, ...
 * Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
 * Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
 * Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
-* Risk factor increase or decrease: Choose whether the risk factor increases or decreases the risk/odds of the outcome, even if the outcome is not significant.  
 
+This section may need to be removed since we are not extracting whether risk factors increase or decrease the likelihood of an outcome:
 During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multiple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
 
 
