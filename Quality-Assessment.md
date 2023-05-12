@@ -48,7 +48,7 @@ Is the methodological/statistical approach suitable? (how the data is used)
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
 * Justified (published study or analysis of data) [objective criteria]
-**These questions should not be applicable for seroprevalence. **
+**These questions should not be applicable for seroprevalence.**
   
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
