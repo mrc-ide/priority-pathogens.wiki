@@ -42,7 +42,7 @@ Are the assumptions appropriate? (input parameters/assumptions – what goes int
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
 
-** Are the (A) previously-reported data used for model fitting clearly defined and described (e.g., cases, hospital admission/occupancy/discharges, deaths)? Are the (B) data collected clearly defined and described (e.g. viral load for infectious period)?**
+**Are the (A) previously-reported data used for model fitting clearly defined and described (e.g., cases, hospital admission/occupancy/discharges, deaths)? Are the (B) data collected clearly defined and described (e.g. viral load for infectious period)?**
 
 * Are issues in data 
 * * Clearly discussed and acknowledged
