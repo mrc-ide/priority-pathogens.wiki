@@ -4,7 +4,7 @@ If you're unsure as to whether to extract data from an article because of the na
 INCLUSION CRITERIA:
 * Language: English
 * Form/Study Type: peer-reviewed, original research (but please tag all systematic reviews and meta-analyses in Covidence!)
-* Participants/Population: human
+* Participants/Population: human (genomic studies with animal samples are allowed provided that the majority of samples are human)
 * Contents: any one of the following 
 1. Mention of any human outbreak that has concluded -- size, year, location, duration, spatial scale (local, regional, national, international)​
 2. Mathematical or statistical model of transmission​
@@ -15,8 +15,8 @@ Note: studies that mention concluded human outbreaks (and associated descriptors
 
 EXCLUSION CRITERIA:
 * Language: non-English
-* Form/Study Type: posters, correspondence, abstract-only, conference proceedings, literature reviews, meta-analyses (but please tag all systematic reviews and meta-analyses in Covidence!)
-* Participants/Population: in-vitro studies, animal studies (except possibly for MERS and similar pathogens)
+* Form/Study Type: posters, conference proceedings, correspondence, literature reviews, meta-analyses (but please tag all systematic reviews and meta-analyses in Covidence!), abstract-only
+* Participants/Population: in-vitro studies, solely animal studies (except possibly for MERS and similar pathogens)
 
 
 TBC BY PATHOGEN:
