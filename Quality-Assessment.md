@@ -1,5 +1,37 @@
 # Reproduction number
 
+Is the methodological/statistical approach suitable? (how the data is used)  
+* Clear and reproducible 
+> this means enough equations / reference to methodological papers / code to reproduce the analysis
+* Robust and appropriate for the aim [subjective criteria] 
+> For example, 
+> 1. if using exponential growth rate, is this done over short enough periods that growth can be assumed exponential; 
+> 2. if using a compartmental model, were assumptions about parameters varying or not over time reasonable (e.g. if estimating Rt did the model assume beta to be constant over time, which would implicitly assume decline in Rt is due to saturation)
+
+Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
+* Clear and reproducible
+> are assumptions and parameter values used as inputs (e.g. the generation time distribution for a branching process model) clearly stated?
+* Justified (published study or analysis of data) [objective criteria]
+> For example, 
+> 1. if estimating R0, were appropriately justified assumptions made about initial levels of immunity.
+> 2. if deriving Rt from growth rate or branching process type approach, were parameters assumptions e.g. distribution of the generation time or serial interval justified with a reference to a trusted source?
+> 3. if using a compartmental model, were parameters e.g. duration of incubation and infectious period either estimated as part of the study or fixed to a value with a reference to a trusted source?
+  
+Are the data appropriate for the selected methodological approach?
+* Clearly described and reproducible
+> For example, 
+> 1. Timeseries data (used in most methods): is it clear where these come from (e.g. how were case identified / tested)
+> 2. Genomic data: how did they select the sequences analysed and what was the sequencing strategy among cases
+> 3. Contact tracing data: how were contacts identified, what time frame (e.g. within X days of symptoms) / type of contact (e.g. how long you need to have been together for / indoor / outdoor etc) was used to define contacts
+* Are issues in data 
+> The most critical issue I foresee is case reporting varied over time --> this will affect R estimates if not accounted for so important to check this. This may be due to changing case definitions over time, or more active case findings over certain periods, or changes in care seeking behaviours. 
+> For real-time analyses, delays in reporting may also be a problem to accurately estimate recent Rt.
+> Could also be issues with genomic data not being representative of all cases.
+* * Clearly discussed and acknowledged
+> e.g. a sentence in the discussion stating that case reporting may have varied over time and this could have affected Rt estimates in such and such ways
+* * Accounted for in chosen methodological approach
+> e.g. did they do a sensitivity analysis to check how different reporting over two time periods may have affected Rt estimates
+
 # CFR
 
 TO BE UPDATED
