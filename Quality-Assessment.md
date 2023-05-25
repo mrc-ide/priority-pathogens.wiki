@@ -71,7 +71,28 @@ Are the data appropriate for the selected methodological approach?
 
 # Risk factors
 
-TO BE UPDATED
+Is the methodological/statistical approach suitable? (how the data is used)  
+* Clear and reproducible
+> This means that the statistical analysis they've done to produce risk factor estimates could be reproduced - they've published their model equations, assumptions made, transformations of data, etc. 
+* Robust and appropriate for the aim [subjective criteria]  
+> Are they accounting for other variables? Is it an adjusted analysis? Would not say that an unadjusted raw estimate would be considered robust unless that was the aim. 
+
+
+Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
+* Clear and reproducible
+> Have they specified assumptions they made for the method used to estimate risk factors? This question may not really be relevant in certain situations as well. 
+* Justified (published study or analysis of data) [objective criteria]
+> Assumptions should be justified by reasonable explanation and/or a citation. 
+
+  
+Are the data appropriate for the selected methodological approach?
+* Clearly described and reproducible
+> They should clearly describe where the data have come from, how to access them if they are public, and what information is in the data. 
+* Are issues in data 
+* * Clearly discussed and acknowledged
+> There should be acknowledgement of potential biases in the sampling method, data collection, missing data, etc. 
+* * Accounted for in chosen methodological approach
+> These biases should be adjusted for in the analysis. 
 
 # Attack rates
 
