@@ -101,5 +101,11 @@ We are extracting general information about risk factors in the included papers.
 This section may need to be removed since we are not extracting whether risk factors increase or decrease the likelihood of an outcome:
 During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multiple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
 
+#### Relative contributions
+This is intended for pathogens (e.g. MERS) where there is both human to human (h2h) and animal to human (a2h) transmission, and aims to capture the relative magnitude of these two routes of infections in humans. 
+One of two parameters can be selected from the drop down menu:
+* relative contribution: human to human
+* relative contribution: zoonotic to human
+We expect these to be proportions or percentages, so if a study estimates 60% of infections in humans to be from h2h infection, you would select "relative contribution: human to human" and enter "60" as parameter value and "percentage" as unit. Or if the study instead reported the opposite, i.e. 40% of infections in humans to be due to infection from animals, in this case you would select "relative contribution: zoonotic to human" and enter "40" as parameter valuer and "percentage" as unit.
 
 The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
