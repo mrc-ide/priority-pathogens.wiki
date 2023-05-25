@@ -110,3 +110,6 @@ One of two parameters can be selected from the drop down menu:
 We expect these to be proportions or percentages, so if a study estimates 60% of infections in humans to be from h2h infection, you would select "relative contribution: human to human" and enter "60" as parameter value and "percentage" as unit. Or if the study instead reported the opposite, i.e. 40% of infections in humans to be due to infection from animals, in this case you would select "relative contribution: zoonotic to human" and enter "40" as parameter valuer and "percentage" as unit.
 
 The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
+
+#### Attack rate
+The attack rate is the proportion of an at-risk population that contracts the disease during a specified time interval.  It is often reported as a percentage or as rate e.g. 52 people per 10,000 people.  Extract a percentage as you would for any other parameter but use the exponent box to record the denominator of the rate e.g put 52 in the value box and then -4 in the exponent box for the example here. 
