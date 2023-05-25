@@ -7,6 +7,7 @@ Is the methodological/statistical approach suitable? (how the data is used)
 > For example, 
 > 1. if using exponential growth rate, is this done over short enough periods that growth can be assumed exponential; 
 > 2. if using a compartmental model, were assumptions about parameters varying or not over time reasonable (e.g. if estimating Rt did the model assume beta to be constant over time, which would implicitly assume decline in Rt is due to saturation)
+> 3. if fitting a model to incidence data, did they fit to cumulative incidence (BAD !)
 
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
@@ -46,7 +47,27 @@ TO BE UPDATED
 
 # Relative contributions
 
-TO BE UPDATED
+Is the methodological/statistical approach suitable? (how the data is used)  
+* Clear and reproducible 
+> this means enough equations / reference to methodological papers / code to reproduce the analysis
+* Robust and appropriate for the aim [subjective criteria] 
+> I don't think there are gold standard approaches for this as for say the reproduction number, so look for references to published methodologies or simulation studies validating findings
+
+Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
+* Clear and reproducible
+> are assumptions and parameter values used as inputs (see Reproduction number section for examples) clearly stated?
+* Justified (published study or analysis of data) [objective criteria]
+> For example, if the analysis relies on using a compartmental model with multiple transmission routes (such as human to human (h2h) and animal to human (a2h)):
+> 1. were parameters e.g. duration of incubation and infectious period either estimated as part of the study or fixed to a value with a reference to a trusted source?
+> 2. were parameters related to the relative magnitude of h2h vs a2h estimated as part of the study (ideal) or assumed (not ideal as this would mean the output relative contribution directly reflects assumptions about these parameters), and if assumed, were the input parameter values justified (not ideal but maybe ok) or not (bad). 
+  
+Are the data appropriate for the selected methodological approach?
+* Clearly described and reproducible
+> For example, is it clear how human and animal cases were identified / tested. For genomic data, how did they select the sequences analysed and what was the sequencing strategy among human and animal cases. For contact tracing data: how were contacts with other humans and with animals identified, what time frame (e.g. within X days of symptoms) / type of contact (e.g. how long you need to have been together for / indoor / outdoor etc) was used to define contacts
+* Are issues in data 
+* * Clearly discussed and acknowledged
+* * Accounted for in chosen methodological approach
+> see section on reproduction number
 
 # Risk factors
 
