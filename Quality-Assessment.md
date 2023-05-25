@@ -96,7 +96,28 @@ Are the data appropriate for the selected methodological approach?
 
 # Attack rates
 
-TO BE UPDATED
+Is the methodological/statistical approach suitable? (how the data is used)  
+* Clear and reproducible
+> This means that the method used to estimate / count the numerator (number of infected people) is clearly stated as well as the population used for the denominator (e.g. population of a country)
+* Robust and appropriate for the aim [subjective criteria]  
+> Is the denominator sensible for the population they are reporting the attack rate for.  Are they likely to be missing cases? 
+
+
+Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
+* Clear and reproducible
+> Have they specified assumptions they made for the method used to estimate attack rate?  If they counted is it appropriate?
+* Justified (published study or analysis of data) [objective criteria]
+> Assumptions should be justified by reasonable explanation and/or a citation. 
+
+  
+Are the data appropriate for the selected methodological approach?
+* Clearly described and reproducible
+> They should clearly describe where the data have come from, how to access them if they are public, and what information is in the data. 
+* Are issues in data 
+* * Clearly discussed and acknowledged
+> There should be acknowledgement of potential biases in the sampling method, data collection, missing data, etc. 
+* * Accounted for in chosen methodological approach
+> These biases should be adjusted for in the analysis. 
 
 # Overdispersion
 Is the methodological/statistical approach suitable? (how the data is used)  
