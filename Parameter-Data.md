@@ -106,6 +106,7 @@ This is intended for pathogens (e.g. MERS) where there is both human to human (h
 One of two parameters can be selected from the drop down menu:
 * relative contribution: human to human
 * relative contribution: zoonotic to human
+
 We expect these to be proportions or percentages, so if a study estimates 60% of infections in humans to be from h2h infection, you would select "relative contribution: human to human" and enter "60" as parameter value and "percentage" as unit. Or if the study instead reported the opposite, i.e. 40% of infections in humans to be due to infection from animals, in this case you would select "relative contribution: zoonotic to human" and enter "40" as parameter valuer and "percentage" as unit.
 
 The form is being rearranged to allow for easier and more intuitive data extraction and this wiki will be updated to follow the same structure.
