@@ -1,5 +1,28 @@
-Placeholder  
+# Reproduction number
 
+# CFR
+
+TO BE UPDATED
+
+# Mosquito / vector delays
+
+TO BE UPDATED
+
+# Genomics
+
+TO BE UPDATED
+
+# Relative contributions
+
+TO BE UPDATED
+
+# Risk factors
+
+TO BE UPDATED
+
+# Attack rates
+
+TO BE UPDATED
 
 # Overdispersion
 Is the methodological/statistical approach suitable? (how the data is used)  
