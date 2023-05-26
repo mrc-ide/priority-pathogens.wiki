@@ -122,23 +122,36 @@ Are the data appropriate for the selected methodological approach?
 # Overdispersion
 Is the methodological/statistical approach suitable? (how the data is used)  
 * Clear and reproducible
+
+> A clear and precise description of the methods; to the same standard as for the modelling of reproduction numbers should be used to assess overdispersion. Sufficient equations and / or references to methodology papers should be provided so that the analysis can be reproduced 
+
 * Robust and appropriate for the aim [subjective criteria]  
 
-**A clear and precise description of the methods; to the same standard as for the modelling of reproduction numbers should be used to assess overdispersion.**  
+> Apply the same standards as for reproduction numbers but with specific attention to assumptions & modelling of secondary infections. (see example for R above)
 
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
+
+> Are all required assumptions and parameter values stated so that the model (given data) could be reproduced?
+
 * Justified (published study or analysis of data) [objective criteria]
 
-**Apply the same standards as for reproduction numbers but with specific attention to assumptions & modelling of secondary infections.**
+> Apply the same standards as for reproduction numbers but with specific attention to assumptions & modelling of secondary infections. (see example for R above)
   
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
+
+> Have all data items been well defined? Either data should be publicly available or it should be clearly stated where the data has been taken from / can be obtained from. 
+
 * Are issues in data 
+
 * * Clearly discussed and acknowledged
+
+> Do authors acknowledged / report any limitations on the data or discuss data quality. (this may mostly arise if papers use overdispersion to characterise NPIs)
+
 * * Accounted for in chosen methodological approach
 
-**Apply the same standards as for reproduction numbers but with specific attention to secondary infections.**
+> Are these limitations addressed in the methodology or is the potential impact mentioned? 
 
 
 # Human delays
