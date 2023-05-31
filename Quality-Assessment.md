@@ -43,7 +43,34 @@ TO BE UPDATED
 
 # Genomics
 
-TO BE UPDATED
+Is the methodological/statistical approach suitable? (how the data is used)  
+* Clear and reproducible 
+> this means enough information / reference to methodological papers / code to reproduce the analysis
+> Used software/programs/packages should be named.
+> If it's a Bayesian analysis, priors should be described.
+* Robust and appropriate for the aim [subjective criteria] 
+> Maximum likelihood and Bayesian phylogenetic approaches are more robust than distance-based or parsimonious approaches. 
+
+Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
+* Clear and reproducible
+> are assumptions and parameter values used as inputs clearly stated?
+> Look for: nucleotide substitution model, molecular clock assumptions, and underlying demographic process (eg, coalescent or birth-death)
+* Justified (published study or analysis of data) [objective criteria]
+> Each assumption should be justified or referenced.
+> Look for preliminary or sensitivity analyses that help support chosen assumptions.
+> Model selection is ideal, but not required.
+> Assumptions that are overly simplified and outdated: strict molecular clock, constant coalescent, JC or F81 substitution models
+  
+Are the data appropriate for the selected methodological approach?
+* Clearly described and reproducible
+> For example, 
+> 1. Is data collection and selection described? How were samples chosen for sequencing? If publicly available/previously published data used, where were these obtained and how were sequences selected (inclusion/exclusion criteria, sampling)
+> 2. Is the breadth of included sequences appropriate for the research question? Are there enough sequences to answer the question? The analysis might include broader selection of sequences than you might expect.
+* Are issues in data 
+* * Clearly discussed and acknowledged
+> e.g. a sentence in the discussion stating how selection of chosen sequences might effect results.
+* * Accounted for in chosen methodological approach
+> e.g. did they quality check the publicly available data?
 
 # Relative contributions
 
