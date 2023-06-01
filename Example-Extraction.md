@@ -1,4 +1,6 @@
-Please see the examples below for some more clarification.
+Please see the examples below for some more clarification. Note that we generally extract data as written in the text, even if it appears that there are errors (terminology or otherwise). In this case, extract as written, leave a note on the article form and bear this in mind for the quality assessment.
+
+
 ### Example 1: Parameter Value Type
 Your study states that R0 has mean 2.37 (95% CI = 1.92 – 2.54) and standard deviation 0.37+/- 0.12 . Here you would extract two separate parameters.
 **Parameter 1: Mean**
