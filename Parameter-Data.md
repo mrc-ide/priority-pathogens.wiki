@@ -17,6 +17,7 @@ We are only extracting parameters that are **estimated from or fitted to actual 
 + Single-type uncertainty is if only a standard deviation or coefficient of variation, for example, is reported rather than a range of values. 
 + Paired uncertainty is the option you will be using **most of the time** -- this includes confidence and credible intervals.
 + Distribution type – use this when a study states that the uncertainty around your value x follows some distribution (see example 2)  
++ Note - If only the parameter range is available, e.g. Rt 1.5-2.3, then don’t extract uncertainty associated with individual estimates in that range. But if there is a central value, then extract uncertainty interval
 
 
 #### Parameter disaggregation
