@@ -1,3 +1,5 @@
++ We are only filling out one model data form per article, which captures the characteristics of all models used within the article, and all of the below options are multiple-tick boxes.
++ We are only considering dynamic transmission models. We do not include any regression-only analyses for forecasting. 
 + If the model is compartmental but is not featured in the three options (SIS, SEIR or SIR) please select other. There is no option to add additional frameworks and **this is intentional**.  
 + There may be numerous assumptions, **please extract all of them.** 
 + The tick box for theoretical models is for models not fitted to data. _**Do not extract parameters from papers where they are not fitting them to data.**_
