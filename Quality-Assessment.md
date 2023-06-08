@@ -1,3 +1,9 @@
+We are doing the quality assessment on an article basis. However, bear in mind that we may not be extracting parameters from every article, e.g. it may only be an outbreak or a (theoretical) model.
++ If **only **outbreak data is extracted from an article, please select 'YES' for QA question 5 (data clearly described) and NA for all other QA questions
++ If **only **model data is extracted from an article, please answer QA questions 1-4 (on methodology and assumptions) and 'NA' for questions 5-7 (on data)
+If parameters are extracted from an article, please consult the relevant section(s) below.
+
+
 # Reproduction number
 
 Is the methodological/statistical approach suitable? (how the data is used)  
