@@ -41,8 +41,40 @@ Are the data appropriate for the selected methodological approach?
 > e.g. did they do a sensitivity analysis to check how different reporting over two time periods may have affected Rt estimates
 
 # CFR
+Is the methodological/statistical approach suitable? (how the data is used) 
+* (1) Clear and reproducible 
 
-TO BE UPDATED
+This means enough equations / reference to methodological papers / code to reproduce the analysis. 
+This will usually be  a version of dividing deaths/cases. Note for this question we aren’t worried about the data itself used i.e right-censoring or how these cases were found  
+
+* (2) Robust and appropriate for the aim [subjective criteria] 
+Have the authors explicitly accounted for cases with unknown final status/right-censoring in their methodology? If the methodology relies on using: 
+> - Datasets in which final status for all cases is already known, then Yes. 
+> - Datasets in which the cases have not yet recovered or died, authors should account  for this either by calculating deaths / (deaths + recovered), i.e. ignoring those with currently unknown status, or by using more sophisticated methods to infer what the final status of these cases would be using time-to-death and time-to-recovery distributions – then Yes. 
+> - Datasets in which it is clear the final outcome for all cases is not known, but no adjustments are made for this - then No. 
+> - Datasets in which it is unclear if there are people with unknown status, and authors calculate deaths / cases – then No. 
+
+* Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology) 
+* (3) Clear and reproducible 
+Where authors have tried to account for right censoring (if appropriate), and so have estimated how many of remaining cases will die/recover – the method they use for this is stated clearly including what their assumptions are on time-to-death and time-to-recovery distributions. 
+
+* (4) Justified (published study or analysis of data)[objective criteria] 
+Continuing on from Q3, the method authors use to infer final status of cases is well-sourced, they have cited the source paper for delay distributions and/or explained why it is appropriate. 
+
+* Are the data appropriate for the selected methodological approach?  
+* (5) Clearly described and reproducible 
+Use of aggregated case and death data is not appropriate unless they explicitly account for aggregated recovered data (see Q2). Authors should state they used line-list information for which they could observe for each case if they recovered or died or unclear, or specify that their calculation did account for those with unknown final status, or that all final statuses were recorded. 
+
+* Are issues in data: 
+*(6) Clearly discussed and acknowledged 
+Authors may discuss: 
+> - Right-censoring issues, as above 
+> - Selection bias issues, i.e if their case denominator is representative – what was their protocol for finding cases? If hospital surveillance, denominator will be smaller than the real number of cases leading to an overestimate. 
+
+* (7) Accounted for in chosen methodological approach  
+Authors may have: 
+> - In the case of right-censoring, used statistical inference of final status of cases as mentioned above (or simply calculated deaths / (deaths + recovered) which is also valid) 
+> - In the case of using biased denominators such as hospitalised cases i.e only seeing the most severe cases, adjusted their CFR estimate to account for this e.g multiplication by hospitalisation rate
 
 # Mosquito / vector delays
 
