@@ -31,6 +31,7 @@ Are the data appropriate for the selected methodological approach?
 > 1. Timeseries data (used in most methods): is it clear where these come from (e.g. how were case identified / tested)
 > 2. Genomic data: how did they select the sequences analysed and what was the sequencing strategy among cases
 > 3. Contact tracing data: how were contacts identified, what time frame (e.g. within X days of symptoms) / type of contact (e.g. how long you need to have been together for / indoor / outdoor etc) was used to define contacts
+
 Are issues in data 
 > The most critical issue I foresee is case reporting varied over time --> this will affect R estimates if not accounted for so important to check this. This may be due to changing case definitions over time, or more active case findings over certain periods, or changes in care seeking behaviours. 
 > For real-time analyses, delays in reporting may also be a problem to accurately estimate recent Rt.
