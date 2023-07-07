@@ -1,5 +1,6 @@
-Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and examples, please contact the parameter lead (see sign-up sheet) as a first port of call for questions.  
+Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and examples, please contact the parameter lead (see sign-up sheet) as a first port of call for questions.
 
+**Please note, we are extracting everything as presented in the paper, even if you think it's an error by the author(s). Please mark the paper down in quality assessment and make a note about this in the article form.**
 
 #### Parameter value
 We are only extracting parameters that are **estimated from or fitted to actual data**. For transmission models, if it is only a theoretical model and they have just chosen parameters from other studies/randomly, then **please don’t extract these.**
