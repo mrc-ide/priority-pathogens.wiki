@@ -2,6 +2,8 @@ Please see the example page for specific examples of data extraction of this inf
 
 **Please note, we are extracting everything as presented in the paper, even if you think it's an error by the author(s). Please mark the paper down in quality assessment and make a note about this in the article form.**
 
+Given that some papers may have a huge level of parameter disaggregation, please also remember the **rule of three**. If there are three or more disaggregations for a parameter, e.g. Rt values for three or more regions, extract these as a **range** and specify that disaggregated data is available and what the data is disaggregated by.
+
 #### Parameter value
 We are only extracting parameters that are **estimated from or fitted to actual data**. For transmission models, if it is only a theoretical model and they have just chosen parameters from other studies/randomly, then **please don’t extract these.**
 + Parameter type – this will give you a drop-down of all the parameters we are wanting to extract. 
