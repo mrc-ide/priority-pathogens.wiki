@@ -75,7 +75,7 @@ The case fatality ratio is the proportion of cases who end up dying of the disea
 * We don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't extract that
 * Please extract the numerator and denominator of the central value of the CFR only, even if disaggregated numerators and denominators are available
 * We extract information about the method used to calculate CFR (or IFR), mainly whether it is 
-* * a "naive" method, i.e. which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
+* * a "naive" method, i.e. percentage mortality which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR)
 * * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy)
 * * an unknown method
 
@@ -94,6 +94,7 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 
 #### Risk Factors
 We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
+* We are extracting **both** univariate (naive) and multivariate (adjusted) risk factors, even if they're both available
 * Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
 * Risk factor name: This is the name of the population group to whom the risk factor applies, e.g. age, occupation, ...
 * Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
