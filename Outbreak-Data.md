@@ -6,3 +6,5 @@
 + Confirmed cases as stated in the paper itself
 + Mode of detection: syndromic = diagnosed based on symptoms alone (likely for hemorrhagic diseases, and also SARS where no molecular test existed); molecular is confirmation via a laboratory test such as PCR. 
 + Severe cases as stated in the paper itself also. If they do not report severe cases but do state the number of hospitalizations, please extract the number of hospitalized patients into this field.
+
+**Please note, we are extracting everything as presented in the paper, even if you think it's an error by the author(s). Please mark the paper down in quality assessment and make a note about this in the article form.**
