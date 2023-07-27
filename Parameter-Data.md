@@ -105,8 +105,7 @@ We are extracting general information about risk factors in the included papers.
 * Risk factor significant: Choose whether the risk factor(s) is/are significant or not.  
 * Risk factor adjusted: Choose whether the estimates for the risk factors are adjusted or unadjusted. 
 
-This section may need to be removed since we are not extracting whether risk factors increase or decrease the likelihood of an outcome:
-During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that increase/decrease the risk/odds of the outcome. For example, a paper evaluated multiple risk factors for infection such as prior hospitalisation, attending a funeral, being a farmer, and age. These risk factors fell into 3 groups: 1) age and attending a funeral increased risk of infection and were significant, 2) prior hospitalisation increased risk but was not significant, and 3) being a farmer reduced risk and was significant. We suggest inputting these risk factors by these 3 groups, notably combining age and attending a funeral.
+During extraction, we group the risk factors in the paper by those that are significant/insignificant and those that are adjusted/naive. 
 
 #### Relative contributions
 This is intended for pathogens (e.g. MERS) where there is both human to human (h2h) and animal to human (a2h) transmission, and aims to capture the relative magnitude of these two routes of infections in humans. 
