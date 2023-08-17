@@ -98,7 +98,8 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 
 #### Risk Factors
 We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
-* We are extracting **both** univariate (naive) and multivariate (adjusted) risk factors, even if they're both available
+* We are extracting **both** univariate (naive) and multivariate (adjusted) risk factors, even if they're both available.
+* If risk factor significance is estimated using multiple methods, tick disaggregated data available by "other" and make a note in the article form. If different methods disagree over whether a risk factor is significant or insignificant, extract the risk factor as both.
 * Risk factor outcome: Here, choose the outcome for which the risk factor was evaluated. You can choose multiple options here. 
 * Risk factor name: This is the name of the population group to whom the risk factor applies, e.g. age, occupation, ...
 * Risk factor occupation: If you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
