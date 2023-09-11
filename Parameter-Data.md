@@ -88,6 +88,8 @@ The case fatality ratio is the proportion of cases who end up dying of the disea
 
 #### Seroprevalence 
 These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population.  
+
+When deciding the parameter type, if IgG or IgM is mentioned, then extract using 'Seroprevalence - IgG' or 'Seroprevalence - IgM' as the name. If not, then please extract using 'Seroprevalence - Assay name'. If both antibodies are tested for in the same test, then extract using 'Seroprevalence - Assay name' and leave a note in the Article form. 
 + _IgG:_ The prevalence of IgG antibodies.
 + _IgM:_ The prevalence of IgM antibodies.
 + _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
@@ -95,7 +97,7 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
 + _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
 * Please extract the numerator and denominator of the central value of the Seroprevalence only, even if disaggregated numerators and denominators are available
-* Please extract the method used to calculate the Seroprevalence estimate, as described in the CFR section above
+* The 'Method' question under the IFR/CFR/Seroprevalence numerator and denominator section refers only to CFR/IFR, not to seroprevalence. 
 
 
 #### Risk Factors
