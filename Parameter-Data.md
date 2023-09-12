@@ -96,7 +96,8 @@ When deciding the parameter type, if IgG or IgM is mentioned, then extract using
 + _HAI/HI:_ HAI refers to a hemagglutination inhibition assay, which is another test for neutralizing antibodies in the blood. 
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
 + _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
-* Please extract the numerator and denominator of the central value of the Seroprevalence only, even if disaggregated numerators and denominators are available
+  
+Please extract the numerator and denominator of the central value of the Seroprevalence. If only disaggregated numerators and denominators are available, please do not extract any numerator or denominator. 
 * The 'Method' question under the IFR/CFR/Seroprevalence numerator and denominator section refers only to CFR/IFR, not to seroprevalence. 
 
 
