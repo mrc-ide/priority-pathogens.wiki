@@ -253,22 +253,25 @@ Are the data appropriate for the selected methodological approach?
 Is the methodological/statistical approach suitable? (how the data is used)  
 * Clear and reproducible
 
-**For the approach to be clear and reproducible, they should report the specific test used, which antibody/antibodies (IgG/IgM) the test looked for, and should be cited.**
+> For the approach to be clear and reproducible, they should report the specific test used, which antibody/antibodies (IgG/IgM) the test looked for, and should be cited.
 
 * Robust and appropriate for the aim [subjective criteria]  
-**For it to be robust, ideally there should be descriptions of validity/reliability of the test (i.e. has this test been independently evaluated?). Ideally, the serological tests should be validated instruments. The numerator and denominator and confidence intervals around the percentage estimate should be reported. These ideas are based on [Bobrovitz et al 2020](https://doi.org/10.1101/2020.05.10.20097451).**
+> For it to be robust, ideally there should be descriptions of validity/reliability of the test (i.e. has this test been independently evaluated?). Ideally, the serological tests should be validated instruments. The numerator and denominator and confidence intervals around the percentage estimate should be reported. These ideas are based on [Bobrovitz et al 2020](https://doi.org/10.1101/2020.05.10.20097451).
 
   
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
 * Justified (published study or analysis of data) [objective criteria]
 
-**These questions should not be applicable for seroprevalence.**
+> These questions should not be applicable for seroprevalence.
   
 Are the data appropriate for the selected methodological approach?
 * Clearly described and reproducible
+> It is important that the sample size and the sampling method are described in the text. If sampling was not random, then this should be either stated or adjusted for in the analysis. The study sample should be described in detail (i.e. gender, location, etc.). 
+
 * Are issues in data 
 * * Clearly discussed and acknowledged
-* * Accounted for in chosen methodological approach
+> Potential biases should be mentioned, such as coverage bias from differential response rates by group, non-representative samples, etc. 
 
-**It is important that the sample size and the sampling method are described in the text. If sampling was not random, then this should be either stated or adjusted for in the analysis.**
+* * Accounted for in chosen methodological approach
+> Analyses should adjust for biases identified above. If no potential biases were identified above, then this is probably a 'No', as no data are perfect. 
