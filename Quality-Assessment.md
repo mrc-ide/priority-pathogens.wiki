@@ -252,9 +252,12 @@ Are the data appropriate for the selected methodological approach?
 # Seroprevalence
 Is the methodological/statistical approach suitable? (how the data is used)  
 * Clear and reproducible
-* Robust and appropriate for the aim [subjective criteria]  
 
-**For the approach to be clear and reproducible, they should report the specific test used. For it to be robust, ideally there should be descriptions of validity/reliability of the test (i.e. has this test been independently evaluated?). These ideas are based on [Bobrovitz et al 2020](https://doi.org/10.1101/2020.05.10.20097451).**
+**For the approach to be clear and reproducible, they should report the specific test used, which antibody/antibodies (IgG/IgM) the test looked for, and should be cited.**
+
+* Robust and appropriate for the aim [subjective criteria]  
+**For it to be robust, ideally there should be descriptions of validity/reliability of the test (i.e. has this test been independently evaluated?). Ideally, the serological tests should be validated instruments. The numerator and denominator and confidence intervals around the percentage estimate should be reported. These ideas are based on [Bobrovitz et al 2020](https://doi.org/10.1101/2020.05.10.20097451).**
+
   
 Are the assumptions appropriate? (input parameters/assumptions – what goes into the methodology)  
 * Clear and reproducible
