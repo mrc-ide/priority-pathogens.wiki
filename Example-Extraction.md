@@ -52,7 +52,7 @@ capture of remaining standard context parameters
 
 **Parameter 3:**
 Parameter Type: per capita rate at which two specific individuals come into effective contact per
-unit time $\beta$ (??how would we capture this??); 
+unit time $\beta$ ; 
 Parameter Value: 0.5459; 
 Parameter Value Type: Mean;
 Parameter Range: 0.3525 - 0.6109; 
