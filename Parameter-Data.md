@@ -29,6 +29,7 @@ We are only extracting parameters that are **estimated from or fitted to actual 
 
 #### Parameter disaggregation
 + Disaggregated data available – tick this box if you can find the parameter disaggregated by age groups, occupation etc. **Note that we will only be extracting the aggregated value here. **
++ 'Method' disaggregation: please note that this includes both the choice of model but also any sensitivity analyses that involves varying model parameters given a particular model choice. 
 
 
 #### Parameter context
