@@ -17,6 +17,7 @@ EXCLUSION CRITERIA:
 * Language: non-English
 * Form/Study Type: posters, conference proceedings, correspondence, literature reviews, meta-analyses (but please tag all systematic reviews and meta-analyses in Covidence!), abstract-only
 * Participants/Population: in-vitro studies, solely animal studies (except possibly for MERS and similar pathogens)
+* Case studies with less than 10 cases
 
 
 TBC BY PATHOGEN:
