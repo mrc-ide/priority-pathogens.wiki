@@ -74,3 +74,6 @@ _Case 3: Nothing exists that is useable for my use-case_
 
 * Raise a pull request into the [develop](https://github.com/mrc-ide/epireview/tree/develop) branch.
 
+# Live-updating analysis
+* Each pathogen will have an R markdown file in which the preprint tables and figures can be reproduced and subsequently updated with the latest data which could have be added to since publication.
+* [TO BE UPDATED] Please read the (brilliant!) document ‘priority-pathogens_website.docx’ in the workflow folder in team (where this document also lives). 
