@@ -58,3 +58,19 @@ _Case 2: Code exists but needs minor adaptations for my use-case_
 
 > If your tests pass: update the function documentation.
 * Raise a pull request into the [develop](https://github.com/mrc-ide/epireview/tree/develop) branch.
+
+_Case 3: Nothing exists that is useable for my use-case_
+* Where this function is housed depends on its generalisability and general utility. In the majority of cases we want the function to go to epireview, but in some cases (e.g. package dependencies) we may wish for them to stay in priority-pathogens 
+* Remain working in priority-pathogens while you develop your new function. 
+* Write your function ensuring it is as generalisable as possible, so that it could potentially be reused by other pathogens. 
+* We then follow similar steps to Example case 2 to add the function to epireview:
+> Create a new branch with the function name as the branch name.
+
+> [Test](https://github.com/mrc-ide/epireview/tree/main/tests) that this is working as you expected, thinking of extreme cases which are most likely to break the function. 
+
+> If your tests fail: go back to the previous step and repeat. 
+
+> If your tests pass: update the function documentation.
+
+* Raise a pull request into the [develop](https://github.com/mrc-ide/epireview/tree/develop) branch.
+
