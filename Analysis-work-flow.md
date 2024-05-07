@@ -89,7 +89,10 @@ Please add to this with things that you have found particularly useful (or not!)
 * If certain parameter estimates are particularly important to your analysis, e.g. used in maps/meta-analyses etc, I would double-check that the values were extracted accurately
 * You can export a PRISMA flowchart directly from Covidence, which has to be included as one of the figures
 
+# Schematic diagrams
 
 ![image](https://github.com/mrc-ide/priority-pathogens/assets/54892632/9aa37a70-8346-4a52-96e2-62b87a3a8b15)
+
+![image](https://github.com/mrc-ide/priority-pathogens/assets/54892632/42a4f628-2401-4d62-8c33-bc5b1c9dec40)
 
 
