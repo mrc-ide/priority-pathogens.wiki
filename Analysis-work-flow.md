@@ -35,4 +35,13 @@ There is already an extensive amount of code to do this, specifically:
 * Each function has pathogen-specific logic can be added to for new pathogen (e.g. specific cleaning tasks).
 * This is high-level cleaning, there will likely be further cleaning downstream for specific analyses/tasks.
 
+# Data analysis 
+As we work on more pathogens, a lot of the functionality that you need for your analysis is likely to have been written already. These generic functions are hosted in epireview which you can call to priority-pathogens (instructions on installing epireview on github). 
 
+* Work undertaken in priority-pathogens.
+* Each analysis task can be roughly structured as follows:
+> 1. Code useable already for my use-case;
+> 2. Code exists but needs minor adaptations for my use-case;
+> 3. Nothing exists that is useable for my use-case.
+* Over time, example 2 is likely to be the most common situation you find yourself in. 
+* Below we specify the actions required for each of the 3 examples above. For examples 2 and 3, there are further steps required for both your analysis but also about updating epireview based on your work.
