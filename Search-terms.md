@@ -14,6 +14,7 @@ lassa AND ((transmission OR epidemiology) OR (model* NOT imag*) OR (burden OR se
 mutation" OR evolution) OR (outbreak OR cluster OR epidemic) OR ("risk factor*") OR ("case definition"))
 
 **Severe acute respiratory syndrome (SARS)**
+
 (SARS OR SARS-CoV-1 OR "Severe acute respiratory syndrome") AND ((transmissi* OR epidemiolog*) OR (model* NOT imag*) OR (severity OR "case fatality ratio*" OR CFR OR "case fatality rate*" OR "mortality rate*" OR "attack rate*") OR ("infectious period*" OR "serial interval*" OR "incubation period*" OR "generation time*" OR "generation interval*" OR "latent period*" OR latency) OR (heterogeneit* OR superspread* OR "super spread*" OR super-spread* OR overdispersion OR overdispersed OR over-dispersion OR over-dispersed OR "over dispersion" OR "over dispersed") OR (infectivity OR infectiousness OR "growth rate*" OR "reproduction number*" OR "reproductive number*" OR R0 OR "reproduction ratio*" OR "reproductive rate*") OR ("pre-existing immunity" OR serological OR serology OR serosurvey*) OR (evolution* OR mutation* OR substitution*) OR (outbreak* OR cluster* OR epidemic*) OR ("risk factor*")) NOT (COVID-19 OR SARS-CoV-2)
 
 **Zika**
