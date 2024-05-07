@@ -11,10 +11,28 @@ Here we outline the steps in the process for pathogen teams in producing their a
 
 Please see example workflow scripts from the [Ebola](https://github.com/mrc-ide/priority-pathogens/blob/main/ebola_workflow.R) and [Lassa](https://github.com/mrc-ide/priority-pathogens/blob/main/lassa_workflow.R) teams for reference, and look at Figures 1 and 2 at the end of this document for example schematics.
 
-# **General advice**
+# General advice
 
 * Create a new branch for your pathogen.
 * Structure R scripts as follows: 1) inputs; 2) analysis; 3) outputs.
 * Make little pull requests often rather than leaving it until you have a huge number of changes. 
 * Comment your code as much as possible, even if it seems like overkill.
 * Don’t be shy in asking for help if you need it.
+
+# Read databases into R and cleaning 
+* Work undertaken in priority-pathogens. 
+* Databases are kept on Teams (DIDE – WP/outbreaks/databases/). Database files will never be made public.
+* Data should not be made public until the corresponding preprint has been published thus should remain off of both github repos. 
+
+There is already an extensive amount of code to do this, specifically:
+
+* [db_extraction](https://github.com/mrc-ide/priority-pathogens/tree/main/src/db_extraction)
+> Produces csv files of extracted information stratified by extraction type (article, model, outbreak, parameter) and whether single or double extracted.
+* [db_double](https://github.com/mrc-ide/priority-pathogens/tree/main/src/db_double) 
+> Identifies double extracted data and whether or not they match.
+* [db_compilation](https://github.com/mrc-ide/priority-pathogens/blob/main/src/db_compilation/orderly.R)
+> Combines single and double extraction databases together. 
+* Each function has pathogen-specific logic can be added to for new pathogen (e.g. specific cleaning tasks).
+* This is high-level cleaning, there will likely be further cleaning downstream for specific analyses/tasks.
+
+
