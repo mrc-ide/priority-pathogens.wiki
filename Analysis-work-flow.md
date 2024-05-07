@@ -90,4 +90,6 @@ Please add to this with things that you have found particularly useful (or not!)
 * You can export a PRISMA flowchart directly from Covidence, which has to be included as one of the figures
 
 
+![image](https://github.com/mrc-ide/priority-pathogens/assets/54892632/9aa37a70-8346-4a52-96e2-62b87a3a8b15)
+
 
