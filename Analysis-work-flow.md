@@ -77,3 +77,17 @@ _Case 3: Nothing exists that is useable for my use-case_
 # Live-updating analysis
 * Each pathogen will have an R markdown file in which the preprint tables and figures can be reproduced and subsequently updated with the latest data which could have be added to since publication.
 * [TO BE UPDATED] Please read the (brilliant!) document ‘priority-pathogens_website.docx’ in the workflow folder in team (where this document also lives). 
+
+# Preprint release
+* When the preprint is released, the accompanying cleaned data should be put into epireview.
+
+# Top tips from the team
+
+Please add to this with things that you have found particularly useful (or not!) when working on their analyses to help future pathogen teams.
+* Making tables of data is great for spotting mistakes, would iterate between making/updating tables and cleaning 
+* Transmission/genomic parameters were most inaccurately extracted, e.g. attack rates, evolutionary rates, substitution rates …, so would pay close attention here
+* If certain parameter estimates are particularly important to your analysis, e.g. used in maps/meta-analyses etc, I would double-check that the values were extracted accurately
+* You can export a PRISMA flowchart directly from Covidence, which has to be included as one of the figures
+
+
+
