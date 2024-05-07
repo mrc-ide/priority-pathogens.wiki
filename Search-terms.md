@@ -6,12 +6,6 @@ Marburg virus AND ((transmissi* OR epidemiolog*) OR (model* NOT imag*) OR (sever
 
 **Ebola virus disease** - https://doi.org/10.1101/2024.03.20.24304571
 
-Ebola AND ((transmissi* OR epidemiolog*) OR (model* NOT imag*) OR
-(severity OR ”case fatality ratio*” OR CFR OR ”case fatality rate*” OR ”mortality rate*” OR ”attack rate*”)
-OR (”infectious period*” OR ”serial interval*” OR ”incubation period*” OR ”generation time*” OR ”generation
-interval*” OR ”latent period*” OR latency) OR (heterogeneit* OR superspread* OR ”super spread*” OR superspread* OR overdispersion OR overdispersed OR over-dispersion OR over-dispersed OR ”over dispersion” OR ”over
-dispersed”) OR (infectivity OR infectiousness OR ”growth rate*” OR ”reproduction number*” OR ”reproductive
-number*” OR R0 OR ”reproduction ratio*” OR ”reproductive rate*”) OR (”pre-existing immunity” OR serological
-OR serology OR serosurvey*) OR (evolution* OR mutation* OR substitution*) OR (outbreak* OR cluster* OR
-epidemic*) OR (”risk factor*”))
-
+Ebola AND ((transmissi* OR epidemiolog*) OR (model* NOT imag*) OR (severity OR ”case fatality ratio*” OR CFR OR ”case fatality rate*” OR ”mortality rate*” OR ”attack rate*”) OR (”infectious period*” OR ”serial interval*” OR ”incubation period*” OR ”generation time*” OR ”generation interval*” OR ”latent period*” OR latency) OR (heterogeneit* OR superspread* OR ”super spread*” OR superspread* OR overdispersion OR overdispersed OR over-dispersion OR over-dispersed OR ”over dispersion” OR ”over dispersed”) OR (infectivity OR infectiousness OR ”growth rate*” OR ”reproduction number*” OR ”reproductive number*” OR R0 OR ”reproduction ratio*” OR ”reproductive rate*”) OR (”pre-existing immunity” OR serological OR serology OR serosurvey*) OR (evolution* OR mutation* OR substitution*) OR (outbreak* OR cluster* OR epidemic*) OR (”risk factor*”))
+     
+             
