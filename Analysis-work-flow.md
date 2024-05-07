@@ -54,6 +54,6 @@ _Case 2: Code exists but needs minor adaptations for my use-case_
 * Wherever the function is housed (should be epireview), create a new branch named with something related to the update you are making to the function.
 * Add your logic to the function so that it performs as you need, being extremely careful not to edit any of the existing functionality that is there as this could break workflows for other pathogens. 
 * When you are happy with your additions, [test](https://github.com/mrc-ide/epireview/tree/main/tests) that this is working as you expected, thinking of extreme cases which are most likely to break the function. 
-> If your tests fail: go back to the previous step and repeat.
+> If your tests fail: go back to the previous step and repeat. 
 > If your tests pass: update the function documentation.
 * Raise a pull request into the [develop](https://github.com/mrc-ide/epireview/tree/develop) branch.
