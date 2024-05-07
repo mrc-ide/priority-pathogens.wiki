@@ -45,3 +45,18 @@ As we work on more pathogens, a lot of the functionality that you need for your 
 > 3. Nothing exists that is useable for my use-case.
 * Over time, example 2 is likely to be the most common situation you find yourself in. 
 * Below we specify the actions required for each of the 3 examples above. For examples 2 and 3, there are further steps required for both your analysis but also about updating epireview based on your work.
+
+_Case 1: Code already useable for my use-case_
+
+No further actions!
+
+_Case 2: Code exists but needs minor adaptations for my use-case_
+* Wherever the function is housed (should be epireview), create a new branch named with something related to the update you are making to the function.
+* Add your logic to the function so that it performs as you need, being extremely careful not to edit any of the existing functionality that is there as this could break workflows for other pathogens. 
+* When you are happy with your additions:
+> [Test](https://github.com/mrc-ide/epireview/tree/main/tests) that this is working as you expected, thinking of extreme cases which are most likely to break the function. 
+> If your tests fail:
+> Go back to the previous step and repeat.
+> If your test passes:
+> Update the function documentation.
+* Raise a pull request into the [develop](https://github.com/mrc-ide/epireview/tree/develop) branch.
