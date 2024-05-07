@@ -10,3 +10,11 @@ We can think of priority-pathogens as a use case of epireview. When developing i
 Here we outline the steps in the process for pathogen teams in producing their analyses for each pathogen. Note throughout that we are working in [orderly2](https://github.com/mrc-ide/orderly2). 
 
 Please see example workflow scripts from the [Ebola](https://github.com/mrc-ide/priority-pathogens/blob/main/ebola_workflow.R) and [Lassa](https://github.com/mrc-ide/priority-pathogens/blob/main/lassa_workflow.R) teams for reference, and look at Figures 1 and 2 at the end of this document for example schematics.
+
+**General advice**
+
+* Create a new branch for your pathogen.
+* Structure R scripts as follows: 1) inputs; 2) analysis; 3) outputs.
+* Make little pull requests often rather than leaving it until you have a huge number of changes. 
+* Comment your code as much as possible, even if it seems like overkill.
+* Don’t be shy in asking for help if you need it.
