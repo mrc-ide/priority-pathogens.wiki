@@ -76,7 +76,7 @@ _Case 3: Nothing exists that is useable for my use-case_
 
 # Live-updating analysis
 * Each pathogen will have an R markdown file in which the preprint tables and figures can be reproduced and subsequently updated with the latest data which could have be added to since publication.
-* [TO BE UPDATED] Please read the (brilliant!) document ‘priority-pathogens_website.docx’ in the workflow folder in team (where this document also lives). 
+* Please see detailed instructions for this [here](https://github.com/mrc-ide/priority-pathogens/wiki/Priority-pathogens-website).
 
 # Preprint release
 * When the preprint is released, the accompanying cleaned data should be put into epireview.
