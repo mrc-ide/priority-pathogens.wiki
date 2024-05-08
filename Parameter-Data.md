@@ -98,10 +98,13 @@ When deciding the parameter type, if IgG or IgM is mentioned, then extract using
 + _PRNT:_ PRNT refers to a plaque reduction neutralization test, which is another test for neutralizing antibodies. 
 + _HAI/HI:_ HAI refers to a hemagglutination inhibition assay, which is another test for neutralizing antibodies in the blood. 
 + _IFA:_ IFA refers to an immunofluorescence assay, a test to estimate seroprevalence in a population.
-+ _Unspecified_: If there is no assay specified, but it is incidated that some people had antibodies, then use this option. 
++ _Unspecified_: If there is no assay specified, but it is indicated that some people had antibodies, then use this option. 
   
-Please extract the numerator and denominator of the central value of the Seroprevalence. If only disaggregated numerators and denominators are available, please do not extract any numerator or denominator. 
+Please extract the numerator and denominator of the central value of the seroprevalence. If only disaggregated numerators and denominators are available, please do not extract any numerator or denominator. 
 * The 'Method' question under the IFR/CFR/Seroprevalence numerator and denominator section refers only to CFR/IFR, not to seroprevalence. 
+* Often seroprevalence studies use more than one assay. For example, an initial test using ELISA is conducted but then a neutralisation test is needed to confirm this, for example due to cross-reactivity. 
+> Please extract all seroprevalence estimates in the paper ensuring that you select the relevant assay type each time.
+> The denominator for the neutralisation test should be the same as that of the original test. Neutralisation tests are expensive and require specific equipment, and so often only all positive tests and a subset of the negative tests are sent for this testing. However, the interpretation of the results of this test should be see as confirming the initial results. For example, we conduct an ELISA test for IgG antibodies on 100 samples and get 15 positives. This is an IgG seroprevalence of 15%. We then send the 15 positives and 15 randomly-selected negatives to have a neutralisation test and find that only 5 of the original positives are positive on this neutralisation assay. The PRNT seroprevalence would be 5% (5 out of 100 original samples). If we took the denominator as 30, then this would indicate a seroprevalence of 17%, which is greatly overestimated. 
 
 
 #### Risk Factors
