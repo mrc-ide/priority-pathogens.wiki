@@ -3,10 +3,12 @@ Please see the examples below for some more clarification. Note that we generall
 
 ### Example 1: Parameter Value Type
 Your study states that R0 has mean 2.37 (95% CI = 1.92 – 2.54) and standard deviation 0.37+/- 0.12 . Here you would extract two separate parameters.
+
 **Parameter 1: Mean**
 You would choose R0, type in 2.37 to the value box and choose “mean” as the value type. Because a confidence interval is a set of two paired values describing variation, you would use the Parameter Uncertainty – Lower and Parameter Uncertainty – Upper boxes. Here you would enter 1.92 in the lower box, and 2.54 in the upper box. From the uncertainty type drop down you would choose 95% CI. 
+
 **Parameter 2: standard deviation**
-You would choose R0, type in 2.37 to the value box and choose “sd” as the value type. Because a confidence interval is a set of two paired values describing variation, you would use the Parameter Uncertainty – Lower and Parameter Uncertainty – Upper boxes. Here you would enter 1.92 in the lower box, and 2.54 in the upper box. From the uncertainty type drop down you would choose 95% CI. 
+You would choose R0, type in 0.37 to the value box and choose “sd” as the value type. Because here there is a single value describing variation, you would use the Parameter Uncertainty – single type – Upper box. Here you would enter 0.12 in the box. From the uncertainty type drop down you would choose Standard Error (SE) [here we are making the assumption that +/- means it's a SE which is debatable]. 
 
 
 ### Example 2: Distributions
