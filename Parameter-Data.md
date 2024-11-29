@@ -53,10 +53,10 @@ This section extracts detail regarding parameters estimated from pathogen geneti
 
 
 #### Reproduction number
-We are extracting either the basic reproduction number R0 or the effective reproduction number  Re(there are 2 parameter types). 
+We are extracting either the basic reproduction number R0 or the effective reproduction number  Re (there are 2 parameter types). 
 In the reproduction number method section on the right please specify what method was used:
-* Renewal equations / branching process (includes EpiEstim & Walling and Teunis for example - typically gives Re)
-* Growth rate (will typically use Walling and Lipstick to convert an estimated growth rate into reproduction number) 
+* Renewal equations / branching process (includes EpiEstim & Wallinga and Teunis for example - typically gives Re)
+* Growth rate (will typically use Wallinga and Lipsitch to convert an estimated growth rate into reproduction number) 
 * Compartmental model (fitted to data and where the parameters are then converted into a reproduction number)
 * Next generation matrix (typically gives R0)
 * empirical (e.g. they reconstructed the transmission tree from contact tracing data, then counted secondary cases for each case - gives Re)
