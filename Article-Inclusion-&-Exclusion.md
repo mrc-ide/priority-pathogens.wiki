@@ -3,7 +3,7 @@ If you're unsure as to whether to extract data from an article because of the na
 
 INCLUSION CRITERIA:
 * Language: English
-* Form/Study Type: peer-reviewed, original research (but please tag all systematic reviews and meta-analyses in Covidence!)
+* Form/Study Type: peer-reviewed, original research (but please tag all systematic reviews and meta-analyses in Covidence, before excluding them)
 * Participants/Population: human (genomic studies with animal samples are allowed provided that the majority of samples are human)
 * Contents: any one of the following 
 1. Mention of any human outbreak that has concluded -- size, year, location, duration, spatial scale (local, regional, national, international)​
