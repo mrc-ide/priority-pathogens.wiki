@@ -31,25 +31,15 @@ Method: Renewal Equation / Branching Process (_THIS IS VERY IMPORTANT TO CAPTURE
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/26151931/233593838-09766da8-e97b-46e8-986c-80a733cc3b73.png">
 
 **Parameter 1: (time period prior to NPIs)**
-
 Parameter Type: Overdispersion; 
-
 Parameter Value: 1.1882 × 10−5; 
-
 Parameter Value Type: Mean;
-
 Parameter Range: 8.4123 × 10−6 - 6.1781 × 10−5; 
-
 Parameter uncertainty - single: 5.75 × 10−6;
-
 Parameter uncertainty - single type (paired): standard deviation;
-
 Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
-
 Start date: 7 Mar 2003;
-
 End date: 20 Apr 2003;
-
 capture of remaining standard context parameters
 
 **Parameter 2: (time period with NPIs)**
