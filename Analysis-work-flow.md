@@ -15,7 +15,7 @@ Please see example workflow scripts from the [Ebola](https://github.com/mrc-ide/
 
 * Create a new branch for your pathogen.
 * Structure R scripts as follows: 1) inputs; 2) analysis; 3) outputs.
-* Make little pull requests often rather than leaving it until you have a huge number of changes. 
+* Make small pull requests often rather than leaving it until you have a huge number of changes. 
 * Comment your code as much as possible, even if it seems like overkill.
 * Don’t be shy in asking for help if you need it.
 
