@@ -14,7 +14,7 @@ Type in 2.37 to the "parameter value" box and choose “mean” as the "paramete
 Type in 0.37 to the "parameter value" box and choose “sd” as the "parameter value type". Because here there is a single value describing variation, you would use the "Parameter Uncertainty – single type" box; from the drop down menu there you would choose Standard Error (SE) [here we are making the assumption that +/- means it's a SE which is debatable]. Then in the "Parameter uncertainty - single value" box, you would enter 0.12.
 
 ### Example 2: Distributions
-Most instances are straight forward and are recording the distribution and associated parameters. A more complicated instance is that of _over-dispersion parameters_ as we need to capture slightly different amounts of information, depending on the underlying model.
+Most instances of distributions to extract are straightforward and recorded using "parameter 1" and "parameter 2" above, along with the relevant distribution. A more complicated instance is that of _over-dispersion parameters_ as we need to capture slightly different amounts of information, depending on the underlying model.
 
 
 **_E.g. 1:_** _Superspreading and the effect of individual variation on disease emergence_ [doi:10.1038/nature04153]: “For the Singapore outbreak, the maximum-likelihood estimate k^ is 0.16 (90% confidence interval 0.11–0.64), indicating an underlying distribution of n that is highly overdispersed“.   
