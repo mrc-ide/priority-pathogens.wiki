@@ -62,6 +62,7 @@ In the reproduction number method section on the right please specify what metho
 * empirical (e.g. they reconstructed the transmission tree from contact tracing data, then counted secondary cases for each case - gives Re)
 * genomic methods (see above section)
 * other
+
 If the paper gives a few values of the reproduction number, 
 * if 2 or less we extract them all
 * if more then we only extract extremes using the "parameter range" (e.g. we don't extract every weekly Rt but the min and max across the time series, or we don't extract R for 20 regions but the min and max across regions). If they also give an overall summary (e.g. average over time or space) then this can be put in the "value" field.
