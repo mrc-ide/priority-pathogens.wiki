@@ -39,7 +39,7 @@ There is already an extensive amount of code to do this, specifically:
 As we work on more pathogens, a lot of the functionality that you need for your analysis is likely to have been written already. These generic functions are hosted in epireview which you can call to priority-pathogens (instructions on installing epireview on github). 
 
 * Work undertaken in priority-pathogens.
-* Each analysis task can be roughly structured as follows:
+* Each analysis task can be roughly categorised as follows:
 > 1. Code useable already for my use-case;
 > 2. Code exists but needs minor adaptations for my use-case;
 > 3. Nothing exists that is useable for my use-case.
