@@ -1,13 +1,13 @@
 During the Ebola review, we identified potentially a significant issue with the way we were extracting delay distributions. The issue uncovered is that the measure of uncertainty is not sufficiently well characterised, in particular, is the extracted value referring to the variability of the underlying sample (for example the standard deviation of the number of days of observed incubation period) or the uncertainty of the parameter estimate (for example the standard deviation of the estimator itself such as the standard deviation of the posterior means of the incubation period).
 
-During the extraction, we ‘overloaded’ the Parameter uncertainty section of the extraction form and mixed both above types of uncertainty. As part of the Ebola analysis, this has caused several challenges and highlighted that we do need to address this problem properly. The good news is that this has not impacted the Marburg paper and very minor impact on the ongoing Lassa work (which has already been taken care of).
+During the extraction, we ‘overloaded’ the Parameter uncertainty section of the extraction form and mixed both above types of uncertainty. As part of the Ebola analysis, this caused several challenges and highlighted that we do need to address this problem properly. The good news is that this has not impacted the Marburg paper and very minor impact on the Lassa work (which was taken care of).
 
-To fix this issue, we are going to have an intermediate fix for the SARS-CoV-1 extraction as they are already ongoing, and we are limited in terms of changes we can implement as we do not want to re-extract all the papers we have completed so far (36% complete currently).
+To fix this issue, we used an intermediate fix for the SARS-CoV-1 extraction as they were already ongoing, and we were limited in terms of changes we can implement as we do not want to re-extract all the papers we have completed so far (36% complete when we uncovered the problem).
 
 
 ## _Temporary fix for SARS-CoV-1 extraction_
 
-* We have added more options for both the Parameter uncertainty – single type and Parameter uncertainty – paired type by adding options to explicitly state if the measure which is being extracted refers to the sample or the estimator, see screen shots below.
+* We added more options for both the Parameter uncertainty – single type and Parameter uncertainty – paired type by adding options to explicitly state if the measure which is being extracted refers to the sample or the estimator, see screen shots below.
 * If you have a paper that reports both measures of uncertainty for the sample and estimator, please capture the measure which refer to the sample and notify the SARS leads (Christian & Thom) of the paper.
 
  
@@ -16,7 +16,11 @@ To fix this issue, we are going to have an intermediate fix for the SARS-CoV-1 e
 
 ## _Longer-term fix_
 
-* A proposal for the longer-term fix will be discussed during the weekly meeting on Feb 25th (9:30 am GMT)
-* Once a solution has been finalised we will post instructions here. This will only impact pathogens post SARS-CoV-1.
+* A longer-term solution was implemented for Zika and will be used for the remaining pathogens. This basically doubled up the number of extracted parameters so for a single parameter (say the generation time) you could extract in a single form: 
+- an estimate for a measure of centrality (e.g. mean GT) + uncertainty in this measure (in the form of a paired interval or a single value, e.g. 95%CI on the mean GT)
+- an estimate of population variability (e.g. standard deviation of the GT) + corresponding uncertainty (again, in the form of a paired interval or a single value, e.g. 95%CI on the std of the GT).
+
+
+
  
 If you have any questions please reach out to the current pathogen leads.
