@@ -40,7 +40,7 @@ We are only extracting parameters that are **estimated from or fitted to actual 
 + Age min and age max – these must be number fields. If your sample is people over 18 you would put age min = 18 and leave age max blank. Please do not try and insert things like “18+” as this will make things much harder in post-processing. 
 + Country – where was the study undertaken? 
 + Location reported i.e. Kerry Town Ebola Treatment Centre
-+ Start and end dates **report the dates of the survey – not the outbreak.**
++ Start and end dates **report the dates of the study – not the outbreak.**
 + Timing – when in the outbreak was this study undertaken? If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3). 
 
 
