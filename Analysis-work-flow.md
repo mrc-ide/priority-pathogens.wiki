@@ -40,7 +40,7 @@ As we work on more pathogens, a lot of the functionality that you need for your 
 
 * Work undertaken in priority-pathogens.
 * Each analysis task can be roughly categorised as follows:
-> 1. Code useable already for my use-case;
+> 1. Code exists which is useable already for my use-case;
 > 2. Code exists but needs minor adaptations for my use-case;
 > 3. Nothing exists that is useable for my use-case.
 * Over time, example 2 is likely to be the most common situation you find yourself in. 
