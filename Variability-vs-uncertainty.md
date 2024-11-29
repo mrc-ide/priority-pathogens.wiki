@@ -16,11 +16,13 @@ To fix this issue, we used an intermediate fix for the SARS-CoV-1 extraction as 
 
 ## _Longer-term fix_
 
-* A longer-term solution was implemented for Zika and will be used for the remaining pathogens. This basically doubled up the number of extracted parameters so for a single parameter (say the generation time) you could extract in a single form: 
-- an estimate for a measure of centrality (e.g. mean GT) + uncertainty in this measure (in the form of a paired interval or a single value, e.g. 95%CI on the mean GT)
-- an estimate of population variability (e.g. standard deviation of the GT) + corresponding uncertainty (again, in the form of a paired interval or a single value, e.g. 95%CI on the std of the GT).
+* A longer-term solution was implemented for Zika and will be used for the remaining pathogens. This basically doubled up the number of extracted parameters so for a single parameter (say the generation time, GT) you could extract in a single form: 
+- under what is labelled "Parameter 1": an estimate for a measure of centrality (e.g. mean GT) + uncertainty in this measure (in the form of a paired interval or a single value, e.g. 95%CI on the mean GT)
+- under "Parameter 2": an estimate of population variability (e.g. standard deviation of the GT) + corresponding uncertainty (again, in the form of a paired interval or a single value, e.g. 95%CI on the std of the GT).
 
-
+* In order to be as generic as possible the two entries above are not labelled as "measure of centrality" and "variability" but rather "parameter 1" and "parameter 2" so that we can also extract information reported in other formats. This could be for example if the GT distribution is parameterised as a Gamma and the shape and scale of the gamma are estimated; then we would extract:
+- under "Parameter 1": the shape estimate (central estimate + uncertainty)
+- under "Parameter 2": the scale estimate (central estimate + uncertainty)
 
  
 If you have any questions please reach out to the current pathogen leads.
