@@ -3,4 +3,4 @@
 + _Title:_ same as above
 + _DOI:_ note that older papers won’t have a DOI. 
 + _Page numbers_ – if available. These may not be available in modern online-only journals.
-+ **Keep track of the article ID and make sure you are using this ID (attached to your name) for your subsequent extractions.**
++ **In Access, keep track of the (automatically generated) article ID and make sure you are using this ID (attached to your name) for your subsequent extractions of information from that paper.**
