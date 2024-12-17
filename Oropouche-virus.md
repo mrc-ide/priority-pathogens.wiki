@@ -42,4 +42,6 @@ There are a couple of updates to be aware of:
 * Please extract all parameter disaggregations. The data are sparse so we do not anticipate this to be too large a job, but if you come across a huge set of parameters do say and we can possibly revisit.
 * Please leave a comment in the "notes" box if there is any difference between the reporting and acquisition locations (as well as anything else you think is important!)
 
+### Quality assurance
+The only change here is for case studies - for this type of extraction only Q5 is relevant and the rest can be NA.
 
