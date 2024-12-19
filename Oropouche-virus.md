@@ -39,7 +39,7 @@ There are a couple of updates to be aware of:
 * We extract parameters relating to human and to non-human species. Please specify this in the relevant field in parameter context, and add the species as reported if non-human. 
 * For any genetic parameters, please add the genotype in parameter context.
 * Please extract any delays included in the case reports, e.g. the patient was hospitalised for X days. Mark this with a sample size of 1 so that we know it is a case report.
-* Please extract all parameter disaggregations. The data are sparse so we do not anticipate this to be too large a job, but if you come across a huge set of parameters do say and we can possibly revisit.
+* Please extract all parameter disaggregations by location and time. For age and sex this can be reported as a range from 4 entries (e.g. extract 3 or less disaggregations). The data are sparse so we do not anticipate this to be too large a job, but if you come across a huge set of parameters do say and we can possibly revisit.
 * Please leave a comment in the "notes" box if there is any difference between the reporting and acquisition locations (as well as anything else you think is important!)
 
 ### Quality assurance
