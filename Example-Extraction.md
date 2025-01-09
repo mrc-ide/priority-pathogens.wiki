@@ -83,20 +83,26 @@ Parameter uncertainty - single type (paired): standard deviation;
 Method: Compartmental Model (_THIS IS VERY IMPORTANT TO CAPTURE_);
 
 ### Example 3: Serology
+
 **_E.g 1:_** _Repeated serology_
+
 “Seroprevalence in 2003 was 4.2%. We repeated the serological survey in 2013, two years after the last outbreak, and found seroprevalence was 8.9%. All tests were conducted using IgG”. Here you would extract twice.
 **Parameter 1:**
-Seroprevalence – IgG. Value = 4.2, unit = percent. 
+Seroprevalence – IgG; Value = 4.2; unit = percentage (%). 
 Method specifics: timing = “pre-outbreak”
 You would then in the parameter context section do the following:
 Sample size = number of samples tested in 2003, use the survey dates for the 2003 survey for the start and end points here.
 **Parameter 2:**
-Then do the same for the 2013 survey. Seroprevalence – IgG. Value = 8.9, unit = percent. 
+Then do the same for the 2013 survey. Seroprevalence – IgG; Value = 8.9; unit = percent. 
 Method specifics timing = “post-outbreak”  
 You would then in the parameter context section do the following:
 Sample size = number of samples tested in 2013, use the survey dates for the 2013 survey for the start and end points here.
 
 **_E.g 2:_** _Neutralisation tests_
+ELISA tests are prone to cross-reactivity so often positive results are confirmed via a plaque reduction neutralisation test (PRNT). However, PRNTs are expensive and require specific equipment, and so often only all positive tests and a subset of the negative tests are sent for this testing. 
+For example, consider a serosurvey in which there were 100 ELISA tests conducted of which 10 were positive. 20 samples - all 10 positive tests and 10 randomly-selected ELISA-negative tests - are tested via PRNT. This returns 5 positives overall, corresponding to a seroprevalence of 25%. To extract this you would select the following:
+Seroprevalence - PRNT; value = 25; unit = percentage (%); numerator = 5; denominator = 20. 
+
 
 ### Example 4: Parameter context
 Based upon this paper which we used as an example for test extraction:
