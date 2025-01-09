@@ -99,6 +99,7 @@ You would then in the parameter context section do the following:
 Sample size = number of samples tested in 2013, use the survey dates for the 2013 survey for the start and end points here.
 
 **_E.g 2:_** _Neutralisation tests_
+
 ELISA tests are prone to cross-reactivity so often positive results are confirmed via a plaque reduction neutralisation test (PRNT). However, PRNTs are expensive and require specific equipment, and so often only all positive tests and a subset of the negative tests are sent for this testing. 
 For example, consider a serosurvey in which there were 100 ELISA tests conducted of which 10 were positive. 20 samples - all 10 positive tests and 10 randomly-selected ELISA-negative tests - are tested via PRNT. This returns 5 positives overall, corresponding to a seroprevalence of 25%. To extract this you would select the following:
 Seroprevalence - PRNT; value = 25; unit = percentage (%); numerator = 5; denominator = 20. 
