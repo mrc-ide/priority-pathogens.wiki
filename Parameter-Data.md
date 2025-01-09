@@ -114,7 +114,8 @@ When deciding the parameter type, if IgG or IgM is mentioned, then extract using
 Please extract the numerator and denominator of the central value of the seroprevalence. If only disaggregated numerators and denominators are available, please do not extract any numerator or denominator. 
 * The 'Method' question under the IFR/CFR/Seroprevalence numerator and denominator section refers only to CFR/IFR, not to seroprevalence. 
 * Often seroprevalence studies use more than one assay. For example, an initial test using ELISA is conducted but then a neutralisation test is needed to confirm this, for example due to cross-reactivity. Please extract all seroprevalence estimates in the paper ensuring that you select the relevant assay type each time.
-> The denominator for the neutralisation test should be as reported.
+> The denominator for the neutralisation test should be as reported (for example, but not exclusively, a subset of the samples tested by ELISA).
+* However, please do not extract from papers which are estimating the sensitivity or specificity of an assay. 
 
 
 #### Risk Factors
