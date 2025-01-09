@@ -11,6 +11,21 @@ Here we outline the steps in the process for pathogen teams in producing their a
 
 Please see example workflow scripts from the [Ebola](https://github.com/mrc-ide/priority-pathogens/blob/main/ebola_workflow.R) and [Lassa](https://github.com/mrc-ide/priority-pathogens/blob/main/lassa_workflow.R) teams for reference, and look at Figures 1 and 2 at the end of this document for example schematics.
 
+# priority-pathogens workflow
+
+When you are ready to begin analysis on a specific pathogen (typically after extractions are completed),
+* check out a new branch in the priority-pathogens repo from main.
+* Extract data from the databases and compile the single and double extracted files into one file (see below for details on this)
+* Create new orderly tasks for analysis of models, outbreaks and each parameter.
+* Develop one task at a time and when a logical chunk of your work is ready (most commonly a single orderly task), raise a PR to merge your work into main. Before doing this, make sure that your task runs **as an orderly task** on your machine and someone else's machine. For instance, if you are developing task ``mypathogen_task1'', then navigate to the root of orderly project and do the following:
+``` 
+orderly2::orderly_run("mypathogen_task1")
+```
+This should run without any errors. Only then can your work be merged into main.
+* Once the work on your branch has been merged into main, delete your local branch from your machine, checkout main, pull and again create a new branch.
+* To ensure your work does not break anything else, if you modify any ``common'' code, then notify the outbreaks channel and ask pathogen leads to run their workflow and check their outputs.
+
+
 
 # Read databases into R and cleaning 
 * Work undertaken in priority-pathogens. 
