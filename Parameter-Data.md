@@ -2,8 +2,18 @@ Please see the example page for specific examples of data extraction of this inf
 
 **Please note, we are extracting everything as presented in the paper, even if you think it's an error by the author(s). Please mark the paper down in quality assessment and make a note about this in the article form.**
 
-Given that some papers may have a huge level of parameter disaggregation, please also remember the **rule of three**. If there are three or more disaggregations for a parameter, e.g. Rt values for three or more regions, extract these as a **range** and specify that disaggregated data is available and what the parameter is disaggregated by. 
+### Disaggregation
 
+Some papers may have a huge level of parameter disaggregation (e.g. age-sex, location) and so we have established different rules to ease the extraction process. For non-location-related disaggregations, please remember the **rule of three**. If there are three or more disaggregations for a parameter, e.g. Rt values for three or more age groups, extract these as a **range** and specify that disaggregated data is available and what the parameter is disaggregated by. 
+
+Each pathogen has different rules on location, which we state here:
+* Marburg: 
+* Ebola:
+* Lassa: 
+* SARS:
+* Zika: 
+
+We can get rid of the below sentence once this has been filled out:
 For **Zika**, **Lassa**, and **SARS** please extract disaggregated values if the disaggregation is by _location_ as much as possible and do not apply the rule of 3 for geographic regions down to admin level 2 (sub-regions) of a country. However, please respect the rule of three for estimates by neighborhood for example. 
 
 #### Parameter value
