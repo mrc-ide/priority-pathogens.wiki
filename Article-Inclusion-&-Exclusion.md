@@ -20,6 +20,8 @@ EXCLUSION CRITERIA:
 * Participants/Population: in-vitro studies, solely animal studies (except possibly for MERS and similar pathogens)
 * Case studies with less than 10 cases
 
+ZIKA-SPECIFIC: 
+* Studies with mosquito-specific reproduction numbers, extrinsic incubation period, risk factors for microcephaly, Guillain-Barre syndrome, and other neurological symptoms, Zika congenital syndrome/microcephaly risk, and miscarriage rate were included
 
 TBC BY PATHOGEN:
 * Should (clinical) case reports and/or case series be included (these might be worth considering for diseases with limited data)?
