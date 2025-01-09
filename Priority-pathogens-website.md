@@ -6,8 +6,6 @@ This page outlines the following:
 * The steps to be taken to add to the website 
 * How the priority-pathogen website is deployed
 * The dependencies between this website and epireview
-* A to-do list of improvements
-* The outstanding issues
 * The risks associate with the current deployment 
 
 # Steps to add to the website 
@@ -78,27 +76,7 @@ All website dependencies between the priority-pathogens website exist within the
 
 As future dependencies occur, they should be documented here. These dependencies do not account for the dependencies between other analyses conducted in priority pathogens and epireview. 
     
-# Todo
-1. Update README for consistency and link between priority-pathogens and epireview
-2. Consider website-specific triggers, e.g. only trigger if specific paths are pushed to. I’m not sure what the best CI/CD practice is here. 
-3. Either tag epireview for Lassa publication or refactor Lassa markdown as changes are made to epireview
-4. Clean-up epireview
-      a. Edit epireview article page
-      b. Remove pathogen_marburg.Rmd from vignettes; first merge PR?
-      c. Add reference to priority-pathogens
-5. Figure out process flow for testing the GH Action and compilation manually
-6. PR-template
-7. Tagging
-
-# Issues
-
-1. If we used tagged versions of epireview the data will be a snapshot of the version.  
-Solutions:
-      a.	Read in raw csv (must be a public repo for url to be static – I think)
-        i.	Issue with data format changes
-      b.	Have the Rmds use the latest version of epireview; this will require continuous refactoring of the R markdown files.
-
-2. Cross-repo hook: for now, we can run manually. If we do use a cross-repo hook it’s from epireview to priority-pathogens. Risks (indicate if high or low risk):
+# Risks (high or low)
 * Time dependency [low risk]: [GH Actions default timeout](https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idtimeout-minutes) is 360 minutes (6 hours), if jobs take longer to compile than this (unlikely), we’ll need to split-up the markdown compilation [1].
 * Dependency on pkgdown (2.0.7) [low risk]: A specific version (the latest available when building the site) is installed since if pkgdown functions change website the build might break. This should be reviewed when possible and updated so the latest version of pkgdown that works for our build is used.
 
