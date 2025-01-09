@@ -11,6 +11,8 @@
 * Merge into the main branch often. A good rule of thumb is to do it in logical chunks. For instance, when one orderly task is ready and running, you should merge into main. The longer you work on your own branch, the more difficult it is to reconcile your work with the developments on main.
 * Before raising a PR, first merge main into your local branch. Reconcile any conflicts locally, push the reconciled files on github and raise a PR. This makes it easier to review the PR.
 * Keep a note of the expected outputs from your work. This means making a note of the latest orderly run with which you are happy. If someone else edits a piece of code relevant to your work, we can then check that the outputs have not changed. Ideally, we would automate this process, but until that happens, we will do these checks manually.
+* Make small orderly tasks.
+* Make plots in a separate task to decouple plotting logic from the data processing/cleaning code. For instance, you can have a `zika-reproduction-number` task and a `zika-reproduction-number-figs` task. Similarly for other parameters.
 
 
 # Don't
@@ -25,3 +27,4 @@ mydata <- mydata |>
   mutate(...)
 ```
 This makes debugging extremely difficult when something goes wrong.
+* copy code across orderly tasks. If you copy a big chunk of code into your task, then any bug in the original code now needs to fixed in two separate places, and there is every chance that the person fixing the bug will not be aware of all the copies of the code floating around. 
