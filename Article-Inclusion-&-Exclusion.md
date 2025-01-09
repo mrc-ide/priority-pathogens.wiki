@@ -8,7 +8,8 @@ INCLUSION CRITERIA:
 * Contents: any one of the following 
 1. Mention of any human outbreak that has concluded -- size, year, location, duration, spatial scale (local, regional, national, international)​
 2. Mathematical or statistical model of transmission​
-3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, other human delays, CFR, attack rate, mutation rate, substitution rate, evolutionary rate, overdispersion, risk factors (risk and the measure), seroprevalence​ ...
+3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, other human delays, CFR, attack rate, mutation rate, substitution rate, evolutionary rate, overdispersion, risk factors (risk and the measure), seroprevalence
+4. Relative transmission contribution from human-to-human versus zoonotic​, mosquito delays, mosquito reproduction numbers 
 
 Note: studies that mention concluded human outbreaks (and associated descriptors) are included even if there is no transmission model or parameters of interest
 
