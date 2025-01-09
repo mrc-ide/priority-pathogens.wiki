@@ -2,7 +2,7 @@ Please see the example page for specific examples of data extraction of this inf
 
 **Please note, we are extracting everything as presented in the paper, even if you think it's an error by the author(s). Please mark the paper down in quality assessment and make a note about this in the article form.**
 
-### Disaggregation
+#### Disaggregation
 
 Some papers may have a huge level of parameter disaggregation (e.g. age-sex, location) and so we have established different rules to ease the extraction process. For non-location-related disaggregations, please remember the **rule of three**. If there are three or more disaggregations for a parameter, e.g. Rt values for three or more age groups, extract these as a **range** and specify that disaggregated data is available and what the parameter is disaggregated by. 
 
