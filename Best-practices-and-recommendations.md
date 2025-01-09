@@ -7,6 +7,7 @@ Do
 Don't
 * use a long chain of mutate statements as in 
 ``` 
+## Don't do this, it makes debugging very difficult 
 mydata <- mydata |> 
   mutate(...) |>
   mutate(...) |>
