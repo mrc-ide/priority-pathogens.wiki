@@ -2,7 +2,7 @@ Please see the examples below for some more clarification. Note that we generall
 
 
 ### Example 1: Parameter Value Type
-Your study states that R0 has mean 2.37 (95% CI = 1.92 – 2.54) and standard deviation 0.37+/- 0.12 . Here you would extract two separate parameters, as follows.
+Your study states that R0 has mean 2.37 (95% CI = 1.92 – 2.54) and standard deviation 0.37 +/- 0.12 standard error. Here you would extract two separate parameters, as follows.
 
 **Add parameter data**
 You would choose R0 in the drop down at the top
@@ -11,7 +11,7 @@ You would choose R0 in the drop down at the top
 Type in 2.37 to the "parameter value" box and choose “mean” as the "parameter value type". Because a confidence interval is a set of two paired values describing variation, below in the "Parameter uncertainty" section you would use the Parameter Uncertainty – paired boxes. From the uncertainty type drop down you would choose 95% CI. Then you would enter 1.92 in the "lower" value box, and 2.54 in the "upper" value box. 
 
 **Parameter 2 (right hand side in Access): standard deviation**
-Type in 0.37 to the "parameter value" box and choose “sd” as the "parameter value type". Because here there is a single value describing variation, you would use the "Parameter Uncertainty – single type" box; from the drop down menu there you would choose Standard Error (SE) [here we are making the assumption that +/- means it's a SE which is debatable]. Then in the "Parameter uncertainty - single value" box, you would enter 0.12.
+Type in 0.37 to the "parameter value" box and choose “sd” as the "parameter value type". Because here there is a single value describing variation, you would use the "Parameter Uncertainty – single type" box; from the drop down menu there you would choose Standard Error (SE). Often, the paper will not specify the uncertainty type specifically (e.g. standard error), in which case, we leave the "Parameter Uncertainty – single type" box blank. Lastly, in the "Parameter uncertainty - single value" box, you would enter 0.12.
 
 ### Example 2: Distributions
 Most instances of distributions to extract are straightforward and recorded using "parameter 1" and "parameter 2" above, along with the relevant distribution. A more complicated instance is that of _over-dispersion parameters_ as we need to capture slightly different amounts of information, depending on the underlying model.
