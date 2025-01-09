@@ -42,7 +42,7 @@ Below are the steps to add a webpage on the priority-pathogens website.
 
 4. Commit the R-markdown file, DESCRIPTION, and related resources to GH.
 
-5. Make a [pull request (PR)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) from your branch to main. Once you make a PR there will be a check that your website compiles. If it compiles successfully, there will be a green tick. If it fails, there will be a red cross. If your workflow fails, you will need to fix the error. This maybe be a trial-and-error process (and can be frustrating since the action takes a while to complete). To see why the workflow failed you can look at the [action workflow](https://github.com/mrc-ide/priority-pathogens/actions). Once you have a green tick you can ask someone to review your PR - please don’t ask for a review prior to this.
+5. Make a [pull request (PR)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) from your branch to main. Once you make a PR, there a workflow called `render website` will run to check that your website compiles. If it compiles successfully, there will be a green tick. If it fails, there will be a red cross. If your workflow fails, you will need to fix the error. This maybe be a trial-and-error process (and can be frustrating since the action takes a while to complete). To see why the workflow failed you can look at the [action workflow](https://github.com/mrc-ide/priority-pathogens/actions). Once you have a green tick you can ask someone to review your PR - please don’t ask for a review prior to this.
 
 ![image](https://github.com/mrc-ide/priority-pathogens/assets/54892632/99157a9c-22e8-4fc3-866b-42ae2c7f87cb)
 
@@ -66,7 +66,9 @@ The resources to generate and deploy the website are given below (paths relative
 **Website deployment:**
 * .github/workflows/render_website.yml
 
-**Note:** The use of pkgdown is in this context is unconventional since the priority-pathogens code base is not a package, but there are a few reasons for this decision. Firstly, using pkgdown automatically renders the CSS and the bootstrap theme required to match the epireview website format. Secondly, the use of pkgdown simplifies the deployment process, particularly for future pathogen leads who will need to add their own webpages. The disadvantage of this approach is that there is less control over the website components and there are certain package components – such as the version number and the use of a DESCRIPTION file – that cannot be removed. Assuming the required expertise is available, future updates should consider moving away from pkgdown to a more conventional web development approach.
+**Note:**
+* The website compiles using the latest data available at the time of compilation. This means the website must be manually updated whenever pathogen data in Epireview are updated. To update the website, please run the `render website` workflow
+* The use of pkgdown is in this context is unconventional since the priority-pathogens code base is not a package, but there are a few reasons for this decision. Firstly, using pkgdown automatically renders the CSS and the bootstrap theme required to match the epireview website format. Secondly, the use of pkgdown simplifies the deployment process, particularly for future pathogen leads who will need to add their own webpages. The disadvantage of this approach is that there is less control over the website components and there are certain package components – such as the version number and the use of a DESCRIPTION file – that cannot be removed. Assuming the required expertise is available, future updates should consider moving away from pkgdown to a more conventional web development approach.
 
 # Dependencies between priority-pathogens website and epireview package
 
