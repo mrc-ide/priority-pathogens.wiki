@@ -145,9 +145,11 @@ The attack rate is the proportion of an at-risk population that contracts the di
 Sometimes attack rates are presented as secondary household attack rate.  For examples such as these use the parameter setting to determine what the attack rate is e.g. household here.
 
 #### Overdispersion
-Overdispersion is usually considered in population level analysis of heterogenous systems. The distribution of individual infectiousness around R0 is often highly skewed, especially for diseases such as SARS. 
+Overdispersion is usually considered in population-level analysis of heterogeneous systems. The distribution of individual infectiousness around R0 is often highly skewed, especially for diseases such as SARS. 
   
-The number of secondary infections caused by each case, Z, distributed as Z ~ Poisson(v), where v is the individuals reproductive number. If v ~ Gamma(R0,k) this implies that Z ~ NegBinomial(R0,k), where k is the overdispersion parameter. _We want to extract this parameter k._ For branching process models / papers this is very straight forward and we can capture the parameter and any stated uncertainty. For compartmental models this is more involved and a larger number of parameters + context needs to be captured, see the _Data Extraction_ page for examples.
+The number of secondary infections caused by each case, Z, is distributed as Z ~ Poisson(v), where v is the individual's reproductive number. If v ~ Gamma(R0,k), this implies that Z ~ NegBinomial(R0,k), where k is the overdispersion parameter. _We want to extract this parameter k._ This is very straightforward forward for branching process models/papers, and we can capture the parameter and any stated uncertainty. This is more involved for compartmental models, and a larger number of parameters + context needs to be captured; see the _Data Extraction_ page for examples.
 
-Some papers will compute the overdispersion k for sub-periods (for example to assess the effectiveness of interventions). In those cases that particular k will correspond to the Re of that period. 
+Some papers compute the overdispersion k for sub-periods (for example, to assess the effectiveness of interventions). In those cases, the particular k corresponds to the Re of that period. 
+
+We only extract the overdispersion parameter k if this comes from a negative binomial distribution. In the parameter extraction form, we also have the option to record the _Max a number of cases super spreading (related to the case)_; please continue to capture this data.
 
