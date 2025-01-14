@@ -27,8 +27,8 @@ This is entirely unchanged and we do not anticipate this being used due to a lac
 There are a couple of updates to be aware of:
 * In addition to capturing where the outbreak is reported (as we usually do), please also report where the infections were acquired (e.g. the exported cases to Europe this year were reported in Italy etc. but the infections were picked up in Cuba). 
 * Please record the age range of the cases (only if reported) for outbreaks. 
-* For OROV, we now gather information on individual cases. Please tick the box to indicate if this is a case report. Please record the sex  and the age of the case in the boxes that appear when you select case report. If there are any instances of vertical transmission then capture this too. 
-* There is no rule of 10 here - please extract up to 5 individual case reports, for more than 5 individuals we consider it an outbreak and should be extracted accordingly.
+* For OROV, we now gather information on individual cases. Please tick the box to indicate if this is a case report. Please record the sex and the age of the case in the boxes that appear when you select case report. If there are any instances of vertical transmission then capture this too. 
+* There is no rule of 10 here - please extract up to 5 individual case reports, for more than 5 individuals we consider it an outbreak and should be extracted accordingly (applies specifically to outbreaks and not to parameters such as PCR prevalence or seroprevalence).
 * There are only 2 reported deaths from OROV so this should not be an issue. If you have those case reports please record the outcome by adding 1 to the number of deaths box. 
 * See next section about recording individual delay information. 
 
