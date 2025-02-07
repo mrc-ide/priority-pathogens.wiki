@@ -1,5 +1,5 @@
 You might occasionally  need the outputs of an orderly task that you have not/cannot run yourself. For instance, 
-you could a Mac user and cannot run the db_compilation task locally. Or say if you have run it on your Windows VM and
+you could be a Mac user and cannot run the db_compilation task locally. Or say if you have run it on your Windows VM and
 want to copy the outputs over to your local machine. This is very easy with orderly2. 
 
 We will place all outputs that need to be shared across users on the "orderly-outputs" folder on the shared drive under
