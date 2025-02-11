@@ -14,7 +14,7 @@ Each pathogen has different rules on location, which we state here:
 * Zika: 
 
 We can get rid of the below sentence once this has been filled out:
-For **Zika**, **Lassa**, and **SARS** please extract disaggregated values if the disaggregation is by _location_ as much as possible and do not apply the rule of 3 for geographic regions down to admin level 2 (sub-regions) of a country. However, please respect the rule of three for estimates by neighborhood for example. 
+For **Zika**, **Lassa**, **SARS**, and **Nipah** please extract disaggregated values if the disaggregation is by _location_ as much as possible and do not apply the rule of 3 for geographic regions down to admin level 2 (sub-regions) of a country. However, please respect the rule of three for estimates by neighborhood for example. 
 
 #### Parameter value
 We are only extracting parameters that are **estimated from or fitted to actual data**. For transmission models, if it is only a theoretical model and they have just chosen parameters from other studies/randomly, then **please don’t extract these.**
