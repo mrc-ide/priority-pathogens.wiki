@@ -15,11 +15,19 @@ When extracting a parameter in Redcap, the top section of the parameter form is 
 
 The UNCERTAINTY section immediately below is where the uncertainty surrounding the central estimate(s) is extracted, e.g. the standard error of the mean or the 95% CI, which would be extracted in the "Single" and "Paired" uncertainty fields respectively (see image below).
 
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/8c10a51c-80c2-4582-a937-bca9486224d2">
+
 However, if we want to capture parameter variability, distinct from the uncertainty surrounding the central estimate, then we progress to the VARIABILITY section immediately below and tick "add paired parameter". We extract this as "Paired parameter - value type single or paired" (see yellow in image below): if there is a single measure of variability (e.g. standard deviation), we extract this value in the "Paired parameter - value" field (see red in image below), or if variability is reported as an interval (e.g. IQR, range), we extract these values in the "Paired parameter - range" fields (see pink in image below). Furthermore, if there are multiple measures of variability to be aggregated (e.g. range across standard deviations/IQRs, if rule of 3 applies), we extract these values in the "Paired parameter - paired range" "lower value" and "upper value" fields (see purple in image below).
+
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/105d3e7a-cd69-4ca7-afa4-b2ddc0d9bcf3">
 
 Finally, if there is uncertainty surrounding the variability parameter, this is captured in the VARIABILITY UNCERTAINTY section immediately below; e.g. the standard error of the standard deviation or the 95% CI of the standard deviation, which would be extracted in the "Paired parameter uncertainty single" and "Paired parameter uncertainty paired" uncertainty fields respectively (see image below). 
 
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/8955ae7b-f65e-4465-9045-06233dcd56e9">
+
 If a distribution is fitted to the parameter overall, this is extracted in the VARIABILITY DISTRIBUTION section (see image below).
+
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/a23a4346-9fff-42b3-80e1-10553999d40d">
 
 
 ## _Temporary fix for SARS-CoV-1 extraction_
