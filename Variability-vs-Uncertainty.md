@@ -7,7 +7,7 @@ To fix this issue, we used an intermediate fix for the SARS-CoV-1 extraction as 
 
 ## _REDCAP APPROACH FOR NIPAH ONWARDS_
 
-The text below refers to a central parameter and variability parameter, but this also applies to e.g. a shape and scale parameter, shape and rate etc.
+The text below refers to a central estimate and variability, but this also applies to e.g. a shape and scale parameter, shape and rate etc.
 
 When extracting a parameter in Redcap, the top section of the parameter form is where we extract the centrality of the parameter. We extract this as "Parameter value type" (see yellow in image below): if there is a single central estimate (e.g. mean/median), we extract the value in the "parameter value" field (see red in image below), or if there are multiple central estimates to be aggregated (e.g. range across mean/medians, if rule of 3 applies), we extract these values in the "Parameter range" "lower value" and "upper value" fields (see pink in image below).
 
