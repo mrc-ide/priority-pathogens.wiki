@@ -17,9 +17,8 @@ The UNCERTAINTY section immediately below is where the uncertainty surrounding t
 
 <img width="643" alt="image" src="https://github.com/user-attachments/assets/8c10a51c-80c2-4582-a937-bca9486224d2">
 
-However, if we want to capture parameter variability, distinct from the uncertainty surrounding the central estimate, then we progress to the VARIABILITY section immediately below and tick "add paired parameter". We extract this as "Paired parameter - value type single or paired" (see yellow in image below): if there is a single measure of variability (e.g. standard deviation), we extract this value in the "Paired parameter - value" field (see orange in image below), or if variability is reported as an interval (e.g. IQR, range), we extract these values in the "Paired parameter - range" fields (see pink in image below). Furthermore, if there are multiple measures of variability to be aggregated (e.g. range across standard deviations/IQRs, if rule of 3 applies), we extract these values in the "Paired parameter - paired range" "lower value" and "upper value" fields (see purple in image below).
-
-<img width="643" alt="image" src="https://github.com/user-attachments/assets/105d3e7a-cd69-4ca7-afa4-b2ddc0d9bcf3">
+However, if we want to capture parameter variability, distinct from the uncertainty surrounding the central estimate, then we progress to the VARIABILITY section immediately below and tick "add paired parameter". We extract this as "Paired parameter - value type single or paired" (see yellow in image below): if there is a single measure of variability (e.g. standard deviation), we extract this value in the "Paired parameter - value" field (see orange in image below), or if variability is reported as an interval (e.g. IQR, range), we extract these values in the "Paired parameter - range" fields (see pink in image below). 
+<img width="643" alt="image" src="https://github.com/user-attachments/assets/8710cfee-d825-4e4b-bbfe-e5e143c58631">
 
 Finally, if there is uncertainty surrounding the variability parameter, this is captured in the VARIABILITY UNCERTAINTY section immediately below; e.g. the standard error of the standard deviation or the 95% CI of the standard deviation, which would be extracted in the "Paired parameter uncertainty single" and "Paired parameter uncertainty paired" uncertainty fields respectively (see image below). 
 
