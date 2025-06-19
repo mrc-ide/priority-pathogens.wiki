@@ -3,6 +3,7 @@ When a parameter is reported in a paper it is usually presented as both a centra
 ***
 
 **Central Estimate**
+
 When extracting a parameter in REDCap, the first section of the form captures the central estimate of the parameter in question. A central estimate might be a mean, a median, or some other type. This is detailed in the “Parameter value type” field, in yellow below. In most cases, where there is a single value for the central estimate, this value is entered in the field marked in red below. If, however, three or more estimates are given for the parameter, perhaps disaggregated by location, age, time period, etc., rather than extracting each estimate as a separate parameter, we instead report the minimum maximum in the range of these values, in the parameter range field marked in pink below. This is referred to as the “rule of three” and is further described in the “Parameter Data” section of the wiki. (A later section in the form titled “Disaggregation” allows you to detail what the parameters are disaggregated by.) Always ensure with your pathogen lead if any exceptions to this rule are in place for a specific pathogen.
 
 Lastly, in the field marked in green below, you report whether this parameter is either an:
@@ -14,6 +15,7 @@ Estimated parameter – for example a model fit estimate of the reproduction num
 ***
 
 **Uncertainty**
+
 The next section in the parameter extraction page provides fields to extract the uncertainty in the parameter. Uncertainty captures, as the name suggests, the extent to which we are confident in the central value extracted above. In general, therefore, we would only expect to extract uncertainty for parameters that were marked as an “estimated parameter” in the field marked in green above.
 
 For example, a study that reports on time spent in hospital may say that the mean time spent in hospital was 7 days, with a range of 1-15 days across all patients. We have full certainty in this value, each of these data points is a guaranteed lived experience. The range does not therefore explain the uncertainty of the estimate, but rather the variability, how much this value can vary in different settings/patients.
@@ -32,6 +34,7 @@ If in doubt, please consult with a member of the team.
 ***
 
 **Variability**
+
 Variability is an associated parameter that describes the heterogeneity of the population. This may include standard deviations, variance, interquartile ranges, and more. 
 
 The first question in the section will ask if there is such an associated parameter to extract. If you select “Yes”, fields for further information will appear. You will next be asked for the type of associated parameter you wish to extract. If the associated parameter you wish to extract (such as standard deviation or range) does not appear in this drop down menu, it may indicate that you are entering this value in the wrong section. In which case, reach out to a member of the team for clarification.
@@ -40,11 +43,13 @@ The first question in the section will ask if there is such an associated parame
 ***
 
 **Variability Uncertainty**
+
 These associated parameters can, on occasion, also include their own associated uncertainty. Perhaps a model fits an estimate of a mean and standard deviation for a parameter, whereby the central value (the mean) may have it’s own 95% CrI uncertainty interval, and the variability (standard deviation) also has its own 95% CrI uncertainty interval. In this case, there is an additional “Variability Uncertainty” section for extracting the uncertainty surrounding the associated variability parameter.
 
 ***
 
 **Shape and Scale**
+
 Not all parameters are detailed as a central value with an associated variability parameter. Some are instead depicted via two distinct values. Most commonly, a parameter may be described by a probabilistic distribution informed by a “shape” and “scale” parameter. In these instances, the top “central” parameter field is used for the first, shape, parameter (you will find “shape” as an option in the parameter type drop-down menu, marked in yellow above), and the associated parameter in the Variability section is used for the second “scale”, or “rate” parameter. An example is given below.
 
 
@@ -92,6 +97,7 @@ And lastly, the uncertainty interval (95% CI) of the scale parameter can be incl
 ***
 
 **Historical Extractions**
+
 During the Ebola review, we identified potentially a significant issue with the way we were extracting delay distributions. The issue uncovered is that the measure of uncertainty is not sufficiently well characterised, in particular, is the extracted value referring to the variability of the underlying sample (for example the standard deviation of the number of days of observed incubation period) or the uncertainty of the parameter estimate (for example the standard deviation of the estimator itself such as the standard deviation of the posterior means of the incubation period).
 
 During the extraction, we ‘overloaded’ the Parameter uncertainty section of the extraction form and mixed both above types of uncertainty. As part of the Ebola analysis, this caused several challenges and highlighted that we do need to address this problem properly. The good news is that this has not impacted the Marburg paper and very minor impact on the Lassa work (which was taken care of).
