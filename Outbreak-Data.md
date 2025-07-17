@@ -1,4 +1,4 @@
-+ Note that the outbreak form will not need to be filled out for certain pathogens (e.g., SARS and Ebola), and will be hidden from view in the corresponding databases
++ Note that the outbreak form will not need to be filled out for certain pathogens (Ebola; SARS; MERS), and will be hidden from view in the corresponding databases
 + **This form should only be filled out for outbreaks that have concluded**
 + Please report the values and dates as stated in the papers themselves. Please don't worry if they give the dates in months only. 
 + We do not perform any calculations ourselves -- this includes the duration of the outbreak. We only extract this if the paper itself states this.
