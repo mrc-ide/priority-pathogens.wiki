@@ -7,14 +7,8 @@ Please see the example page for specific examples of data extraction of this inf
 Some papers may have a huge level of parameter disaggregation (e.g. age-sex, location) and so we have established different rules to ease the extraction process. For non-location-related disaggregations, please remember the **rule of three**. If there are three or more disaggregations for a parameter, e.g. Rt values for three or more age groups, extract these as a **range** and specify that disaggregated data is available and what the parameter is disaggregated by. 
 
 Each pathogen has different rules on location, which we state here:
-* Marburg: 
-* Ebola:
-* Lassa: 
-* SARS:
-* Zika: 
-
-We can get rid of the below sentence once this has been filled out:
-For **Zika**, **Lassa**, **SARS**, and **Nipah** please extract disaggregated values if the disaggregation is by _location_ as much as possible and do not apply the rule of 3 for geographic regions down to admin level 2 (sub-regions) of a country. However, please respect the rule of three for estimates by neighborhood for example. 
+* Marburg; Ebola; MERS: Location is included within the rule of 3.
+* Lassa; SARS; Zika; Nipah: Please extract disaggregated values if the disaggregation is by _location_ as much as possible and do not apply the rule of 3 for geographic regions down to admin level 2 (sub-regions) of a country. However, please respect the rule of three for estimates by neighborhood for example. 
 
 #### Parameter value
 We are only extracting parameters that are **estimated from or fitted to actual data**. For transmission models, if it is only a theoretical model and they have just chosen parameters from other studies/randomly, then **please don’t extract these.**
