@@ -135,7 +135,7 @@ We expect these to be proportions or percentages, so if a study estimates 60% of
 
 
 #### Attack rate
-The attack rate is the proportion of an at-risk population contracting the disease during a specified time interval.  It is often reported as a percentage or rate, e.g. 52 people per 10,000 people.  Extract a percentage as you would for any other parameter, but use the exponent box to record the denominator of the rate, e.g. put 52 in the value box and then -4 in the exponent box for the example here. 
+The attack rate is the proportion of an at-risk population contracting the disease during a specified time interval.  It is often reported as a percentage or rate, e.g. 52 people per 10,000 people.  If the attack rate is reported as a percentage, extract a percentage as you would for any other parameter, but if the attack rate is reported as a rate, leave the parameter unit blank and use the exponent box to record the denominator of the rate, e.g. put 52 in the value box and then -4 in the exponent box for the example here. 
 
 Please extract attack rates as written in the paper. We distinguish between attack rates (at the general population level) and secondary attack rates, which will be in a specific setting (households, hospital wards, etc).
 
