@@ -23,7 +23,7 @@ NB: studies that mention human outbreaks (and associated descriptors) are includ
 Some pathogens have specific inclusion criteria, e.g. additional parameters that may be extracted, whether case reports are considered, or rules around how large a sample must be. These are described as follows:
 
 ### Zika 
-* Studies with mosquito-specific reproduction numbers, extrinsic incubation period, risk factors for microcephaly, Guillain-Barre syndrome, and other neurological symptoms, Zika congenital syndrome/microcephaly risk, and miscarriage rate were included
+* Studies with **mosquito-specific reproduction numbers**, **extrinsic incubation period**, **risk factors for microcephaly, Guillain-Barre syndrome, and other neurological symptoms**, **Zika congenital syndrome/microcephaly risk**, and **miscarriage rate** were included
 
 ### Nipah
 TBD
