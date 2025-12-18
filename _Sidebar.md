@@ -1,4 +1,4 @@
-## [Extractions in REDCap](https://github.com/mrc-ide/priority-pathogens/wiki/REDCap)
+## [REDCap extractions](https://github.com/mrc-ide/priority-pathogens/wiki/REDCap)
 ### [Article data](https://github.com/mrc-ide/priority-pathogens/wiki/Article-Data)
 ### [Model data](https://github.com/mrc-ide/priority-pathogens/wiki/Model-data)
 ### [Outbreak data](https://github.com/mrc-ide/priority-pathogens/wiki/Outbreak-data)
