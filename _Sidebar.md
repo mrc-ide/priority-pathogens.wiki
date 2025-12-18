@@ -1,0 +1,8 @@
+## [Extractions in REDCap](https://github.com/mrc-ide/priority-pathogens/wiki/REDCap)
+### [Article data](https://github.com/mrc-ide/priority-pathogens/wiki/Article-Data)
+### [Model data](https://github.com/mrc-ide/priority-pathogens/wiki/Model-data)
+### [Outbreak data](https://github.com/mrc-ide/priority-pathogens/wiki/Outbreak-data)
+### [Parameter data](https://github.com/mrc-ide/priority-pathogens/wiki/Parameter-data)
+### [Quality assessment](https://github.com/mrc-ide/priority-pathogens/wiki/Quality-assessment)
+### [Example extraction](https://github.com/mrc-ide/priority-pathogens/wiki/Example-extraction)
+### [Variability vs uncertainty](https://github.com/mrc-ide/priority-pathogens/wiki/Variability-vs-uncertainty)
