@@ -6,7 +6,7 @@
 + **DO NOT use commas in any field**. If you need to separate items within a field, please use a **semi-colon**.
 
 ## Model extraction fields
-* Model type – select from compartmental, branching process (or a renewal equation), agent-individual based, other or unspecified.
+* _Model type_ – select from compartmental, branching process (or a renewal equation), agent-individual based, other or unspecified.
 
 **NB**: A **branching process** is a stochastic model describing how each infection generates a random number of secondary infections, often following a negative binomial distribution (i.e. with parameters R0 and k for overdispersion). Generation times are key to branching processes and will often be discrete, and likely implicit, although some key models (including Anne’s) can use continuous, overlapping generation times, in which case the generation time will likely be explicit. To identify a branching process model, look for the offspring distribution (e.g. Poisson, geometric, negative binomial), details on generation time, textual indicators such as superspreading or offspring variance, and **recursive generation equations** e.g.
 
@@ -28,19 +28,19 @@ $$
 
 Where R(t) (or R effective - Re) is multiplicative and $w_\tau$ represents the generation time distribution.
 
-* Stochastic or deterministic - we are extracting whether the model is stochastic, deterministic, or both, if explicitly stated in the paper. Otherwise leave blank.
-* Transmission route – tick all that apply from: airborne or close contact (no direct contact), human to human (direct contact), vector/animal to human, sexual, unspecified.
-* If “Transmission route - Vector-animal to human” is selected, specify the kind of vectors/animals that are included in the model from Vector – mosquito, Vector – tick, Animal – domestic, Animal - wild. Tick all that apply.
-* Compartmental type - if the model is compartmental but is not featured in the four options (SIS, SIR, SEIR, or SEIR-SEI (for vector/animal-human models only)) please select other. There is intentionally no option to add additional frameworks.
-* Uncertainty was considered: is there any evidence of uncertainty being considered in the model? This could be in a number of different ways: if the model is stochastic; if multiple models were considered; are different values for the same parameter considered (e.g. sensitivity analyses, Bayesian analysis via prior distribution).
-* Spatial model – does the model have a spatial component?
-* Spillover included – does the model explicitly model spillover, e.g. by including an animal reservoir component, contribution to the force of infection from zoonosis.
-* Seasonality included – does the model include any seasonal patterns?
-* Vertical vector transmission (transovarian/parent-to-offspring) included – was transmission from the vector parent to offspring modelled? This is important in RVF, where vertical transmission allows dormant eggs to carry the virus, which may then hatch during flooding, causing outbreaks.
-* Assumptions - there may be numerous assumptions, please extract all of them. Assumptions should be described explicitly, this can include assumptions that are clear from any model equations (e.g. homogenous mixing). Do not infer assumptions that are not clearly defined.
-* Theoretical model - tick this box when none of the models were fitted to data. Do not extract parameters from papers where they are not fitting any models to data.
-* Intervention type - there may be multiple interventions implemented in the model. Please tick all that apply.
-* Code is available – yes/no.
-* Coding language - choose from R, Python, Matlab, Julia, C++, other.
-* Is data used for model available – choose from yes (as an attachment, with a DOI, on github, on another platform), not available or unspecified.
-* README included – yes/no.
+* _Stochastic or deterministic_ - we are extracting whether the model is stochastic, deterministic, or both, if explicitly stated in the paper. Otherwise leave blank.
+* _Transmission route_ – tick all that apply from: airborne or close contact (no direct contact), human to human (direct contact), vector/animal to human, sexual, unspecified.
+* _Vector/animal included_ - if “Transmission route - Vector-animal to human” is selected, specify the kind of vectors/animals that are included in the model from Vector – mosquito, Vector – tick, Animal – domestic, Animal - wild. Tick all that apply.
+* _Compartmental type_ - if the model is compartmental but is not featured in the four options (SIS, SIR, SEIR, or SEIR-SEI (for vector/animal-human models only)) please select other. There is intentionally no option to add additional frameworks.
+* _Uncertainty was considered_ - is there any evidence of uncertainty being considered in the model? This could be in a number of different ways: if the model is stochastic; if multiple models were considered; are different values for the same parameter considered (e.g. sensitivity analyses, Bayesian analysis via prior distribution).
+* _Spatial model_ – does the model have a spatial component?
+* _Spillover included_ – does the model explicitly model spillover, e.g. by including an animal reservoir component, contribution to the force of infection from zoonosis.
+* _Seasonality included_ – does the model include any seasonal patterns?
+* _Vertical vector transmission (transovarian/parent-to-offspring) included_ – was transmission from the vector parent to offspring modelled? This is important in RVF, where vertical transmission allows dormant eggs to carry the virus, which may then hatch during flooding, causing outbreaks.
+* _Assumptions_ - there may be numerous assumptions, please extract all of them. Assumptions should be described explicitly, this can include assumptions that are clear from any model equations (e.g. homogenous mixing). Do not infer assumptions that are not clearly defined.
+* _Theoretical model_ - tick this box when none of the models were fitted to data. Do not extract parameters from papers where they are not fitting any models to data.
+* _Intervention type_ - there may be multiple interventions implemented in the model. Please tick all that apply.
+* _Code is available_ – yes/no.
+* _Coding language_ - choose from R, Python, Matlab, Julia, C++, other.
+* _Is data used for model available_ – choose from yes (as an attachment, with a DOI, on github, on another platform), not available or unspecified.
+* _README included_ – yes/no.
