@@ -5,7 +5,7 @@
 + Use existing options that fulfil the model you are extracting as far as possible. This will help massively in post-processing.
 + **DO NOT use commas in any field**. If you need to separate items within a field, please use a **semi-colon**.
 
-## Model extraction
+## Model extraction fields
 * Model type – select from compartmental, branching process (or a renewal equation), agent-individual based, other or unspecified.
 
 **NB**: A **branching process** is a stochastic model describing how each infection generates a random number of secondary infections, often following a negative binomial distribution (i.e. with parameters R0 and k for overdispersion). Generation times are key to branching processes and will often be discrete, and likely implicit, although some key models (including Anne’s) can use continuous, overlapping generation times, in which case the generation time will likely be explicit. To identify a branching process model, look for the offspring distribution (e.g. Poisson, geometric, negative binomial), details on generation time, textual indicators such as superspreading or offspring variance, and **recursive generation equations** e.g.
