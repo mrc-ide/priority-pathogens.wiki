@@ -23,7 +23,7 @@
 - [Relative contributions](Quality-assessment#Relative-contributions)
 - [Delays (human and/or mosquito)](Quality-assessment#Delays-(human-andor-mosquito))
 - [Zika congenital syndrome (microcephaly)/miscarriage probability](Quality-assessment#Zika-congenital-syndrome-(microcephaly)miscarriage-probability)
-- [Severity](Quality-assessment#Severity):
+- [Severity](Quality-assessment#Severity)
 - [Seroprevalence](Quality-assessment#Seroprevalence)
 - [Risk Factors](Quality-assessment#Risk-Factors)
 ### [Example extraction](https://github.com/mrc-ide/priority-pathogens/wiki/Example-extraction)
