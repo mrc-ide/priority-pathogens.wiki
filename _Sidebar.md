@@ -26,5 +26,5 @@
 - [Severity](Quality-assessment#Severity)
 - [Seroprevalence](Quality-assessment#Seroprevalence)
 - [Risk Factors](Quality-assessment#Risk-Factors)
-### [Example extraction](https://github.com/mrc-ide/priority-pathogens/wiki/Example-extraction)
+### [Example extractions](https://github.com/mrc-ide/priority-pathogens/wiki/Example-extractions)
 ### [Variability vs uncertainty](https://github.com/mrc-ide/priority-pathogens/wiki/Variability-vs-uncertainty)
