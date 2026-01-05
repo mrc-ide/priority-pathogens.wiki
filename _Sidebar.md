@@ -4,7 +4,7 @@
 ### [Parameter data](https://github.com/mrc-ide/priority-pathogens/wiki/Parameter-data)
 - [Genomic](Parameter-data#Genomic-data)
 - [Growth rate](Parameter-data#Growth-rate-TBD)
-- [Doubling/halving time](Parameter-data#Doubling/halving-time-TBD)
+- [Doubling/halving time](Parameter-data#Doublinghalving-time-TBD)
 - [Attack rates](Parameter-data#Attack-rates)
 - [Reproduction number](Parameter-data#Reproduction-number)
 - [Overdispersion](Parameter-data#Overdispersion)
