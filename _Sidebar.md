@@ -19,7 +19,7 @@
 - [Outbreak QA](Quality-assessment#Outbreak-QA)
 - [Genomic](Quality-assessment#Genomic)
 - [Growth rate](Quality-assessment#Growth-rate-TBD)
-- [Doubling/halving time](Quality-assessment#Doubling/halving-time-TBD)
+- [Doubling/halving time](Quality-assessment#Doublinghalving-time-TBD)
 - [Attack rates](Quality-assessment#Attack-rates)
 - [Reproduction number](Quality-assessment#Reproduction-number)
 - [Overdispersion](Quality-assessment#Overdispersion)
