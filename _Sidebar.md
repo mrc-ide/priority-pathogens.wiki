@@ -4,7 +4,7 @@
 ### [Parameter data](https://github.com/mrc-ide/priority-pathogens/wiki/Parameter-data)
 - [Genomics](Parameter-data#Genomic-data)
 - [Reproduction number](Parameter-data#Reproduction-number)
-- [Human delays](Parameter-data#Human-delays)
+- [Delays](Parameter-data#Delays)
 - [Severity](Parameter-data#CFR-or-IFR)
 - [Seroprevalence](Parameter-data#Seroprevalence)
 - [Risk Factors](Parameter-data#Risk-Factors)
