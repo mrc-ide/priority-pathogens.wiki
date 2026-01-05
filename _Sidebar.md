@@ -9,7 +9,7 @@
 - [Seroprevalence](Parameter-data#Seroprevalence)
 - [Risk Factors](Parameter-data#Risk-Factors)
 - [Relative contributions](Parameter-data#Relative-contributions)
-- [Attack rate](Parameter-data#Attack-rate)
+- [Attack rates](Parameter-data#Attack-rates)
 - [Overdispersion](Parameter-data#Overdispersion)
 ### [Quality assessment](https://github.com/mrc-ide/priority-pathogens/wiki/Quality-assessment)
 - [Model QA](Quality-assessment#Model-QA)
