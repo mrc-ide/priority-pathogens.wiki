@@ -5,7 +5,7 @@
 - [Genomics](Parameter-data#Genomic-data)
 - [Reproduction number](Parameter-data#Reproduction-number)
 - [Delays](Parameter-data#Delays)
-- [Severity](Parameter-data#CFR-or-IFR)
+- [Severity](Parameter-data#Severity)
 - [Seroprevalence](Parameter-data#Seroprevalence)
 - [Risk Factors](Parameter-data#Risk-Factors)
 - [Relative contributions](Parameter-data#Relative-contributions)
