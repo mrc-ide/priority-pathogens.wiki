@@ -73,7 +73,7 @@ QA7. Accounted for in chosen methodological approach
 
 
 
-## Growth rate - TBD
+## Growth rate: TBD
 
 #### Is the methodological/statistical approach suitable (how the data is used)?
 
@@ -99,7 +99,7 @@ QA7. Accounted for in chosen methodological approach
 
 
 
-## Doubling/halving time- TBD
+## Doubling/halving time: TBD
 
 #### Is the methodological/statistical approach suitable (how the data is used)?
 
