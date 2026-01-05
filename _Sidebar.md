@@ -10,7 +10,7 @@
 - [Overdispersion](Parameter-data#Overdispersion)
 - [Relative contributions](Parameter-data#Relative-contributions)
 - [Delays](Parameter-data#Delays)
-- [Zika congenital syndrome (microcephaly)/miscarriage probability](Parameter-data#Zika-congenital-syndrome-$(microcephaly$)-miscarriage-probability)
+- [Zika congenital syndrome (microcephaly)/miscarriage probability](Parameter-data#Zika-congenital-syndrome-microcephalymiscarriage-probability)
 - [Severity](Parameter-data#Severity)
 - [Seroprevalence](Parameter-data#Seroprevalence)
 - [Risk Factors](Parameter-data#Risk-Factors)
