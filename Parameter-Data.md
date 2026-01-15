@@ -4,13 +4,22 @@
 + **DO NOT use commas in any field**. If you need to separate items within a field, please use a **semi-colon**.
 
 ## Disaggregation and the Rule of 3
-Some papers may have a huge level of parameter disaggregation (e.g. age, sex, location) and so we have established different rules to ease the extraction process. For non-location-related disaggregations, please remember **The Rule of 3**. If there are three or more disaggregations for a summarised parameter, e.g. seroprevalence for three or more age groups, extract these as a **range of central estimates** and specify that disaggregated data is available and what the parameter is disaggregated by.
+Some papers may have a huge level of parameter disaggregation (e.g. age, sex, location). We have established different rules to ease the extraction process.
 
-Each pathogen has different rules on location disaggregates, which we state here:
-+ Marburg; Ebola; MERS: Location is included within the rule of 3.
+For non-location-related aggregation, please remember **The Rule of 3**. If there are three or more disaggregations for a summarised parameter, e.g. seroprevalence for three or more age groups, extract these as a **range of central estimates** and specify that disaggregated data is available and what the parameter is disaggregated by.
+
+Each pathogen has different rules on location aggregation, which we state here:
++ Marburg; Ebola; MERS; RVF: Location is included within the rule of 3.
 + Lassa; SARS; Zika; Nipah: Extract all disaggregated values when the disaggregation is by location down to admin level 2 (sub-regions, e.g., districts). However, please respect the rule of three for estimates below the admin 2 level (e.g. by neighbourhood).
 
-Another exception to the rule of 3 is for serology: when serology estimates differ in outbreak timing (e.g. if one set of parameter estimates comes before an outbreak while another set comes after), it is important that these are extracted seperately, and not summarised as a range of central estimates.
+It is important that we do not aggregate over key methodological differences between parameter estimates. This means that the rule of three does not apply when there are differences in non-contextual fields such as:
++ _Statistical approach_: observed samples statistic/estimated parameter
++ _Genomic - Gene_
++ _Ratio_prevalence_rate - method_
++ _Ratio_prevalence_rate - case definition_
+We should, however, still aggregate over Reproduction number methods (e.g. transmission model/branching process) and we should aggregate within groups (e.g. if there are multiple adjustment methods to estimate seroprevalence).
+
+A contextual exception to the rule of 3 is for serology: when serology estimates differ in outbreak timing (e.g. if one set of parameter estimates comes before an outbreak while another set comes after), it is important that these are extracted separately, and not summarised as a range of central estimates.
 
 ## Parameter extraction fields
 
@@ -30,7 +39,9 @@ We are only extracting parameters that are **estimated from** or **fitted to act
     * If there are 3 or more groups, and there is a primary central parameter estimate among these values (e.g. summarised over the full data set, or reported as the preferred method), extract the range as described and extract the central parameter value, including all uncertainly, variation and contextual information for this value.  Note that the exponent input above applies to the parameter range also.
     > NB: Please note that there is a second range that features in the paired parameter variability dropdown list (see variability section). This pertains to the range of the **primary central parameter estimate only**, if available, and **should not be associated with the range of disaggregated central parameters**.
 
-    > NB: If all the data used to generate a central estimate is presented, this could be captured in the **range for the primary central parameter estimate only** (in the variability section), **not the range of central parameter estimates**. This does not count as disaggregation. Instead we would tick the data available box in the context section.  
+    > NB: If all the data used to generate a central estimate is presented, this can be captured in the **range for the primary central parameter estimate only** (in the variability section), **not the range of central parameter estimates**. This does not count as disaggregation. Instead we would tick the data available box in the context section.
+    > NB: If the distribution of data is presented in a figure, if may be possible to extract the range of values in the variability section, ticking the data available box in the context section, as described above. Please note that although all the data is presented, we should not infer the mean/median/mode **unless explicitly stated in the paper**, no matter how obvious this may be.
+
 * _Parameter value reported as inverse_ - tick this box if the inverse of a parameter of interest is reported instead of the parameter itself, e.g. if a (fitted) recovery rate is reported instead of the infectious period. This has been extended to include percentage complements, e.g., if a paper reports 80% survival, this can be extracted as the inverse CFR. Note that ticking the inverse will also apply to the parameter range provided above.
 * _Unit_ – per week, percent, days, etc. If the inverse of a parameter is provided (as described above), please select the units of the parameter itself, e.g. if a (fitted) recovery rate is provided instead of the infectious period, tick 'Parameter value provided as inverse' and select days (or reported time units) as the unit.
     > NB: Point estimate and percentage used to be separate in the previous iteration. Now if you wanted to extract 73% you would put 73 in the parameter value field and then choose percent as your unit.
@@ -39,7 +50,7 @@ We are only extracting parameters that are **estimated from** or **fitted to act
     * Else when only IQR/CrIs are available: extract the median.
     * If mode is presented, this should be prioritised after the mean or median.
     * If Weibull distribution parameters are presented: prioritise extraction of the shape and scale parameters rather than mean/CIs or median/CrIs. We can get mean/CIs from shape/scale analytically but can only get shape/scale from mean/CIs numerically.
-* _Statistical approach_ – if the central parameter estimates are summarised directly from empirical data, select “Observed sample statistic”. If the central parameter is estimated using a transmission model, select “Estimated parameter”. Due to limited data sources, the Oropouche systematic review was extended to include data from case studies.
+* _Statistical approach_ – if the central parameter estimates are summarised directly from empirical data, select “Observed sample statistic”. If the central parameter is estimated using a transmission or other kind of model, select “Estimated parameter” (e.g. an adjusted seroprevalence would be an estimated parameter, not an observed sample statistic). Due to limited data sources, the Oropouche systematic review was extended to include data from case studies.
 
 ### Parameter uncertainty
 Parameter uncertainty represents the confidence in the central estimate, and decreases with more data, unlike variation which increases with additional data. 
@@ -131,6 +142,9 @@ The attack rate is the proportion of an at-risk population contracting the disea
         * leave the parameter unit blank 
         * use the exponent box to record the denominator of the rate
         * e.g. for 52/10,000 people: put 52 in the value box and then -4 in the exponent box.
+* _Ratio/Prevalence/Rate - numerator/denominator_ – please extract the numerator and denominator of the value (or central value) of the attack rate.
+* _Ratio/Prevalence/Rate – method_ – naïve or adjusted, as described in the severity section.
+* _Ratio/Prevalence/Rate – case definition_ – this refers to the numerator of the attack rate.
 > NB: PCR prevalence is not the same as attack rate, so should not ordinarily be extracted under this parameter type. However, if the paper describes it as an attack rate, it should be extracted as an attack rate, but please describe this in the notes.
 
 ### Reproduction number
@@ -230,12 +244,12 @@ Zika congenital syndrome (microcephaly)/miscarriage probability will most likely
     * _Symptomatic proportion of infections_ - the proportion of total infections that are symptomatic.
     * _Asymptomatic proportion of infections_ - the proportion of total infections that are asymptomatic. 
 * _Parameter value_ - we don't do any calculation ourselves i.e. if a paper quotes number of deaths and number of cases, but not a CFR, we don't calculate the CFR.
-* _Ratio/prevalence values_ – please extract the numerator and denominator that generate the severity ratio. In line with the rule of 3, only extract the numerator and denominator of the central CFR value, even if disaggregated numerators and denominators are available. If there is no central value, do not extract any numerator or denominator. If the numerator and denominator are presented, but the percentage severity is not, extract the numerator, denominator and context, but leave the central value blank.
-* _Ratio/prevalence – method_ - we extract information about the method used to calculate CFR (or IFR), mainly whether it is:
+* _Ratio/prevalence/Rate values_ – please extract the numerator and denominator that generate the severity ratio. In line with the rule of 3, only extract the numerator and denominator of the central CFR value, even if disaggregated numerators and denominators are available. If there is no central value, do not extract any numerator or denominator. If the numerator and denominator are presented, but the percentage severity is not, extract the numerator, denominator and context, but leave the central value blank.
+* _Ratio/prevalence/Rate – method_ - we extract information about the method used to calculate CFR (or IFR), mainly whether it is:
     * a "naive" method, i.e. percentage mortality which computes total deaths divided by total cases (or infections); this is wrong because there may be many cases or infections who do not have final status information, so the naive estimate is typically an underestimate of true CFR (or IFR).
     * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy).
     * an unknown method.
-* _Ratio/prevalence – case definition_ – choose from confirmed, clinically diagnosed/symptomatic, lab confirmed, epidemiologically linked (contact tracing), probable, suspected, other (write in notes, if so), or unspecified.
+* _Ratio/prevalence/Rate – case definition_ – choose from confirmed, clinically diagnosed/symptomatic, lab confirmed, epidemiologically linked (contact tracing), probable, suspected, other (write in notes, if so), or unspecified. The case definition represents the denominator of the severity estimate.
 
 ### Seroprevalence
 These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population. Only extract seroprevalences from “real” populations, i.e. do not extract from papers estimating an assay's sensitivity or specificity. PCR prevalence may be reported with seroprevalence, but is not in our parameter list and should not be extracted.
@@ -248,9 +262,9 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
     * _Other_ – specify in notes: If the assay is unlisted, choose this option and describe the test in the notes. Note that this option appears at the end of the REDCap dropdown list!
     * _Unspecified_ - if there is no assay specified, but it is indicated that some people had antibodies, then use this option. If multiple antibodies are tested for in the same test, then use this option and describe the test in the parameter notes.
     > NB: If the serology test and the antibodies tested for differ, **prioritise the antibodies tested for in the parameter type**, not the test. Describe this difference in the notes.
-* _Parameter value_ – most results will be given as percentages. We extract null results (0%) and can infer 0% from the text if they state the serology with words, e.g. we found no seropositive individuals. IFR, CFR, Seroprevalence, Miscarriage rate – please extract the numerator and denominator of the central value of the seroprevalence. If only disaggregated numerators and denominators are available, do not extract any numerators or denominators.
-* _IFR, CFR, Seroprevalence, Miscarriage rate – method_ – naïve or adjusted, as described in the severity section.
-* _Ratio/prevalence – case definition_ – this will be “confirmed”, by definition, but make sure sample context information is clear.
+* _Parameter value_ – most results will be given as percentages. We extract null results (0%) and can infer 0% from the text if they state the serology with words, e.g. we found no seropositive individuals. 
+* _Ratio/Prevalence/Rate - numerator/denominator_ – please extract the numerator and denominator of the value (or central value) of the seroprevalence.
+* _Ratio/Prevalence/Rate – method_ – naïve or adjusted, as described in the severity section.
 
 > NB: Often seroprevalence studies use more than one assay. For example, an initial test using ELISA is conducted, but then a neutralisation test is needed to confirm this, for example, due to cross-reactivity. In these cases, please extract both initial and neutralisation seroprevalence estimates in the paper ensuring that you select the relevant assay type and denominator and context each time. The denominator for the neutralisation test should be as reported (for example, but not exclusively, a subset of the samples tested by ELISA).
 
@@ -258,7 +272,7 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 
 ### Risk Factors
 We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting.
-* _Risk factor outcome_ - here, choose the outcome for which the risk factor was evaluated. There may be multiple options here, each of which should be extracted with a new parameter form. It is sometimes difficult to distinguish between an infection risk factor and a serology risk factor, since sometimes infection is determined based on a serological assay, e.g. PRNT, IgM. If the author specifies the outcome, please extract as written. If the author does not specify, e.g. there is just a significant difference in X between group A and group B, then extract PCR test as infection risk factors, and any assays, PRNT, IgM, IgG, HAI, IFA etc as serology risk factors.
+* _Risk factor outcome_ - here, choose the outcome for which the risk factor was evaluated. There may be multiple options here, each of which should be extracted with a new parameter form. The risk factor outcome must be associated with the pathogen of interest (i.e. infection with the pathogen cannot be the risk factor itself). It is sometimes difficult to distinguish between an infection risk factor and a serology risk factor, since sometimes infection is determined based on a serological assay, e.g. PRNT, IgM. If the author specifies the outcome, please extract as written. If the author does not specify, e.g. there is just a significant difference in X between group A and group B, then extract PCR test as infection risk factors, and any assays, PRNT, IgM, IgG, HAI, IFA etc as serology risk factors.
 * _Risk factor name_ - this is the name of the population group to whom the risk factor applies, e.g. age, occupation, ...
 * _Risk factor occupation_ - if you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
 * _Risk factor significant_ - choose whether the risk factor(s) is/are significant or not. We are extracting **both** univariate (naive) and multivariate (adjusted) risk factors, even if they're both available. Significance should be extracted according to the definition described by the paper, so may not be consistent across papers. If the significance level is not 0.05, add the significance level to the notes.
