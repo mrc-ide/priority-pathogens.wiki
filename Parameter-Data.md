@@ -17,6 +17,7 @@ It is important that we do not aggregate over key methodological differences bet
 + _Genomic - Gene_
 + _Ratio_prevalence_rate - method_
 + _Ratio_prevalence_rate - case definition_
+
 We should, however, still aggregate over Reproduction number methods (e.g. transmission model/branching process) and we should aggregate within groups (e.g. if there are multiple adjustment methods to estimate seroprevalence).
 
 A contextual exception to the rule of 3 is for serology: when serology estimates differ in outbreak timing (e.g. if one set of parameter estimates comes before an outbreak while another set comes after), it is important that these are extracted separately, and not summarised as a range of central estimates.
