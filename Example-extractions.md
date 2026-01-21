@@ -1,4 +1,4 @@
-Please see the example extractions below for some further clarification on the extraction process. Note that we extract data as written in the text, even if it appears that there are errors (terminology or otherwise). In this case, extract as written, leave a note on the article form and bear this in mind for the quality assessment.
+Please see the example extractions below for some further clarification on the extraction process. Note that we extract data as written in the article, even if it appears that there are errors (terminology or otherwise). In this case, extract as written, leave a note on the article form and bear this in mind for the quality assessment.
 
 ## Example 1: Uncertainty and variability
 Your study states that R0 has mean 2.37 (95% CI = 1.92 – 2.54) and standard deviation 0.37 +/- 0.12 standard error. Our extraction tool allows us to extract the uncertainty around the mean (the 95% CI), the variability of the data (SD) and the uncertainty around the variability of the data (SE of the SD). You would extract these in a single parameter form, as follows:
