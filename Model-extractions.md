@@ -10,10 +10,10 @@
 
 **Please note**: 
 
-A branching process epidemic model assumes that each infected individual generates a total of X secondary infections, where 
+A branching process epidemic model assumes that each infected individual generates a total of Z secondary infections, where 
 
 $$
-X \sim \text{Offspring distribution}(R_0, k, \ldots)
+Z \sim \text{Offspring distribution}(R_0, k, \ldots)
 $$
 
 Different models then make different assumptions about how these are distributed in time, i.e. the generation time. Generation times are key to branching processes. Branching processes can model discrete generations, with infections counted within time units representing generations of infection. They can also represent generation times more explicitly, with variability represented by a generation time distribution (which can be continuous or discrete); these models explicitly represent overlapping generations of infections.
