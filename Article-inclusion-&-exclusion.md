@@ -10,7 +10,7 @@ If you're unsure as to whether to extract data from an article because of the na
 3. Measures/estimates of human: R, R0, Rt, r, Re, growth rate, generation time, serial interval, incubation/latent period, other human delays, CFR, attack rate, mutation rate, substitution rate, evolutionary rate, overdispersion, risk factors (risk and the measure), seroprevalence.
 4. Relative transmission contribution from human-to-human versus zoonotic, mosquito delays, mosquito reproduction numbers.
 
-NB: studies that mention human outbreaks (and associated descriptors) are included even if there are no transmission models or parameters of interest.
+**Please note**: studies that mention human outbreaks (and associated descriptors) are included even if there are no transmission models or parameters of interest.
 
 ## Exclusion criteria
 * Language: non-English.
