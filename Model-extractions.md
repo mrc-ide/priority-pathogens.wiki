@@ -1,4 +1,4 @@
-## NB
+## Please note:
 + We are only filling out **one model data form per article**, which captures the characteristics of **all models used within the article**. All of the below options are therefore multiple-tick boxes to allow capture of all information across models.
 + We are only considering **dynamic transmission models**. We do not include any regression-only analyses for forecasting or any other models where transmission is not modelled mechanistically.
 + We are extracting **everything as presented** in the paper, **even if you think it's an error by the author(s)**. Please mark the paper down in quality assessment and make a note about this in the notes.
@@ -8,7 +8,7 @@
 ## Model extraction fields
 * _Model type_ – select from compartmental, branching process (or a renewal equation), agent-individual based, other or unspecified.
 
-**NB**: A **branching process** is a stochastic model describing how each infection generates a random number of secondary infections, often following a negative binomial distribution (i.e. with parameters R0 and k for overdispersion). Generation times are key to branching processes and will often be discrete, and likely implicit, although some key models (including Anne’s) can use continuous, overlapping generation times, in which case the generation time will likely be explicit. To identify a branching process model, look for the offspring distribution (e.g. Poisson, geometric, negative binomial), details on generation time, textual indicators such as superspreading or offspring variance, and **recursive generation equations** e.g.
+**Please note**: A **branching process** is a stochastic model describing how each infection generates a random number of secondary infections, often following a negative binomial distribution (i.e. with parameters R0 and k for overdispersion). Generation times are key to branching processes and will often be discrete, and likely implicit, although some key models (including Anne’s) can use continuous, overlapping generation times, in which case the generation time will likely be explicit. To identify a branching process model, look for the offspring distribution (e.g. Poisson, geometric, negative binomial), details on generation time, textual indicators such as superspreading or offspring variance, and **recursive generation equations** e.g.
 
 $$
 I_{n+1} = \sum_{i=1}^{I_n} X_i
@@ -20,7 +20,7 @@ $$
 X_i \sim \text{Offspring distribution}(R_0, k, \ldots)
 $$
 
-**NB**: A **renewal equation** is similar to a branching process model, in that it is incidence driven, and depends on a specified generation time, often using a kernal or delay distribution, but is normally deterministic. Look for an equation that looks like:
+**Please note**: A **renewal equation** is similar to a branching process model, in that it is incidence driven, and depends on a specified generation time, often using a kernal or delay distribution, but is normally deterministic. Look for an equation that looks like:
 
 $$
 I_t = \sum_{\tau} I_{t-\tau} \, w_\tau \, R_{t-\tau}
