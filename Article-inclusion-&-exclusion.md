@@ -3,7 +3,7 @@ If you're unsure as to whether to extract data from an article because of the na
 ## Inclusion criteria
 * Language: English.
 * Form/Study Type: peer-reviewed, original research (but please tag all systematic reviews and meta-analyses in Covidence, before excluding them).
-* Participants/Population: human (genomic studies with human and/or animal samples are allowed).
+* Participants/Population: human (genomic studies with a mix of human and animal samples, and animal only samples (i.e. no human samples) are also allowed).
 * Contents: any one of the following:
 1. Mention of any human outbreak -- size, year, location, duration, spatial scale (local, regional, national, international).
 2. Mathematical or statistical model of transmission: all models must have a mechanistic component of human transmission. Models may have a non-human component so long as they also have a human component.
