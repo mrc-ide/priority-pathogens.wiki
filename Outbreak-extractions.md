@@ -23,9 +23,9 @@
 * _Outbreak locations_ - extract the location as written in the paper rather than looking for a specific district level. **Please ensure there are no commas here (or in any field)**; if you need to separate items in this field, please use a semicolon “;”.
 * _Outbreak location type_ – associated with the outbreak location, e.g. hospital, country, province, district. This saves substantial time in post-processing.
 * _Outbreak source_ – if the outbreak source is known. Choose from Domestic animal, Wild animal, Date palm sap, unknown or other (make sure to write in notes!).
-* _Mode of detection_ - symptoms (e.g. haemorrhagic diseases, and also SARS where no molecular test existed), molecular (e.g. PCR), confirmed and suspected).
-* _Pre-outbreak baseline_ – include information here reported as in the paper if any information is given about the number of cases expected in non-outbreak times, which might that no cases have ever been reported previously. This information is rarely provided in practice.
-* _Number of cases_ – this provides a breakdown on the kinds of cases identified. These descriptors are often situation and pathogen specific, and may have consistent definitions across papers. Ideally the definitions will be explicitly stated by the authors, but this may not always be the case. For example, “probable” and “suspected” cases can sometimes be used interchangeably, but often have different definitions:
+* _Mode of detection_ - symptoms (e.g. haemorrhagic diseases, and also SARS where no molecular test existed), molecular (e.g. PCR), confirmed and suspected.
+* _Pre-outbreak baseline_ – include information here reported as in the paper if any information is given about the number of cases expected in non-outbreak times, which might be that no cases have ever been reported previously. This information is rarely provided in practice.
+* _Number of cases_ – this provides a breakdown on the kinds of cases identified. These descriptors are often situation and pathogen-specific, and may have consistent definitions across papers. Ideally the definitions will be explicitly stated by the authors, but this may not always be the case. For example, “probable” and “suspected” cases can sometimes be used interchangeably, but often have different definitions:
     * _Confirmed_ (i.e. molecularly, or as stated by the paper).
     * _Probable_ (i.e. symptomatic, as defined in the paper).
     * _Suspected_ (i.e. symptomatic, as defined in the paper). 
