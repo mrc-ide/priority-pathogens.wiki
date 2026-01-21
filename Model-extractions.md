@@ -8,25 +8,31 @@
 ## Model extraction fields
 * _Model type_ – select from compartmental, branching process (or a renewal equation), agent-individual based, other or unspecified.
 
-**Please note**: A **branching process** is a stochastic model describing how each infection generates a random number of secondary infections, often following a negative binomial distribution (i.e. with parameters R0 and k for overdispersion). Generation times are key to branching processes and will often be discrete, and likely implicit, although some key models (including Anne’s) can use continuous, overlapping generation times, in which case the generation time will likely be explicit. To identify a branching process model, look for the offspring distribution (e.g. Poisson, geometric, negative binomial), details on generation time, textual indicators such as superspreading or offspring variance, and **recursive generation equations** e.g.
+**Please note**: 
+
+A branching process epidemic model assumes that each infected individual generates a total of X secondary infections, where 
 
 $$
-I_{n+1} = \sum_{i=1}^{I_n} X_i
+X \sim \text{Offspring distribution}(R_0, k, \ldots)
 $$
 
-Where
+Different models then make different assumptions about how these are distributed in time, i.e. the generation time. Generation times are key to branching processes. Branching processes can model discrete generations, with infections counted within time units representing generations of infection. They can also represent generation times more explicitly, with variability represented by a generation time distribution (which can be continuous or discrete); these models explicitly represent overlapping generations of infections.
+
+Secondary infections can then be summed over all primary infections; this leads to the renewal equation, which typically describes the average epidemic dynamics at the population level that stem from the branching process that describes the individual-level infection process.
+
+e.g.
 
 $$
-X_i \sim \text{Offspring distribution}(R_0, k, \ldots)
+I_t = \sum_{\tau} I_{t-\tau} \ w_\tau \ R_{t-\tau}
 $$
 
-**Please note**: A **renewal equation** is similar to a branching process model, in that it is incidence driven, and depends on a specified generation time, often using a kernal or delay distribution, but is normally deterministic. Look for an equation that looks like:
+or
 
 $$
-I_t = \sum_{\tau} I_{t-\tau} \, w_\tau \, R_{t-\tau}
+I_t = \sum_{\tau} I_{t-\tau} \ w_\tau \ R_{t}
 $$
 
-Where R(t) (or R effective - Re) is multiplicative and $w_\tau$ represents the generation time distribution.
+and where $R_t$ (or R effective - Re) is the reproduction number and $w_\tau$ represents the generation time distribution.
 
 * _Stochastic or deterministic_ - we are extracting whether the model is stochastic, deterministic, or both, if explicitly stated in the paper. Otherwise leave blank.
 * _Transmission route_ – tick all that apply from: airborne or close contact (no direct contact), human to human (direct contact), vector/animal to human, sexual, unspecified.
