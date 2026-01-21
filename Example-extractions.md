@@ -51,7 +51,7 @@ Most instances of distributions to extract are straightforward and recorded usin
 * _Method_: Renewal equation/branching process.
 
 
-**E.g 2b**: Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model [doi:10.3390/ijerph13030253]: This example is more complicated to extract. The paper states that it captures heterogeneity before and after 20th April, when non-pharmaceutical interventions (NPIs) were implementer, and which we capture in the **parameter context** section.
+**E.g 2b**: Modeling Heterogeneity in Direct Infectious Disease Transmission in a Compartmental Model [doi:10.3390/ijerph13030253]: This example is more complicated to extract. The paper states that it captures heterogeneity before and after 20th April, when non-pharmaceutical interventions (NPIs) were implemented, and which we capture in the **parameter context** section.
 
 <img width="643" alt="image" src="https://user-images.githubusercontent.com/26151931/233593838-09766da8-e97b-46e8-986c-80a733cc3b73.png">
 
@@ -59,7 +59,7 @@ Most instances of distributions to extract are straightforward and recorded usin
 
 #### Parameter section:
 * _Parameter type_: Overdispersion
-* _Parameter value_: 1.8882
+* _Parameter value_: 1.882
 * _Parameter exponent_: -5
 * _Parameter range of central estimates_: 
     * _Lower value_: 8.4123
