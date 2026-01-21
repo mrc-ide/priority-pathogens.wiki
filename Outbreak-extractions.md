@@ -1,4 +1,4 @@
-## NB
+## Please note
 
 * The outbreak form will **not need to be filled out** for certain pathogens where robust data already exist (**Ebola**; **SARS**; **MERS**).
 * We are **extracting everything as presented** in the paper, **even if you think it's an error by the author(s)**. Please mark the paper down in quality assessment and make a note about this in the notes.
