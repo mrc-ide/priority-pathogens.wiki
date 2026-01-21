@@ -1,4 +1,4 @@
-This document provides an overview of the PERG analysis workflow as discussed at the Hackathon on 11 April 2024. This is not set in stone, but we should work according to this document until we as a group decide to update it. 
+This document provides an overview of the PERG analysis workflow as discussed at the Hackathon on 11 April 2024 and is intended for internal use only. This is not set in stone, but we should work according to this document until we as a group decide to update it. 
 
 We have two packages related to this project:
 
