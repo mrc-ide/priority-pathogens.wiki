@@ -1,4 +1,4 @@
-## Please note:
+## Please note
 + We are only filling out **one model data form per article**, which captures the characteristics of **all models used within the article**. All of the below options are therefore multiple-tick boxes to allow capture of all information across models.
 + We are only considering **dynamic transmission models**. We do not include any regression-only analyses for forecasting or any other models where transmission is not modelled mechanistically.
 + We are extracting **everything as presented** in the paper, **even if you think it's an error by the author(s)**. Please mark the paper down in quality assessment and make a note about this in the notes.
