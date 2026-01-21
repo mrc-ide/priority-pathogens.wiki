@@ -1,24 +1,24 @@
 ## Please note
-+ Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and examples, please contact the parameter lead (see home page/sign-up sheet) as a first port of call for questions.
++ Please see the example page for specific examples of data extraction of this information. If still in doubt after looking at the wiki and [these examples](https://github.com/mrc-ide/priority-pathogens/wiki/Example-extractions), please contact the parameter lead (see [home page](https://github.com/mrc-ide/priority-pathogens/wiki)/sign-up sheet) as a first port of call for questions.
 + We are extracting **everything as presented** in the paper, **even if you think it's an error by the author(s)**. Please mark the paper down in quality assessment and make a note about this in the notes.
 + **DO NOT use commas in any field**. If you need to separate items within a field, please use a **semi-colon**.
 
-## Disaggregation and the Rule of 3
-Some papers may have a huge level of parameter disaggregation (e.g. age, sex, location). We have established different rules to ease the extraction process.
+## The Rule of 3
+Some papers may have a huge level of parameter disaggregation (e.g. age, sex, location), or may report multiple values for a parameter using different methods e.g. for reproduction numbers and evolutionary rates. We have established different rules to ease the extraction process.
 
-For non-location-related aggregation, please remember **The Rule of 3**. If there are three or more disaggregations for a summarised parameter, e.g. seroprevalence for three or more age groups, extract these as a **range of central estimates** and specify that disaggregated data is available and what the parameter is disaggregated by.
+For non-location-related disaggregation (age/sex etc) or for parameters estimated using different models and data subsets (i.e. for reproduction numbers and evolutionary rates), please remember **The Rule of 3**. If a paper presents three or more estimated values for a parameter, e.g. seroprevalence for three or more age groups, extract these as a **range of central estimates** and specify that disaggregated data is available and what the parameter is disaggregated by.
 
 Each pathogen has different rules on location aggregation, which we state here:
 + Marburg; Ebola; MERS; RVF: Location is included within the rule of 3.
 + Lassa; SARS; Zika; Nipah: Extract all disaggregated values when the disaggregation is by location down to admin level 2 (sub-regions, e.g., districts). However, please respect the rule of three for estimates below the admin 2 level (e.g. by neighbourhood).
 
 It is important that we do not aggregate over key methodological differences between parameter estimates. This means that the rule of three does not apply when there are differences in non-contextual fields such as:
-+ _Statistical approach_: observed samples statistic/estimated parameter
++ _Statistical approach_: observed sample statistic/estimated parameter
 + _Genomic - Gene_
 + _Ratio_prevalence_rate - method_
 + _Ratio_prevalence_rate - case definition_
 
-We should, however, still aggregate over Reproduction number methods (e.g. transmission model/branching process) and we should aggregate within groups (e.g. if there are multiple adjustment methods to estimate seroprevalence).
+We should, however, still aggregate over reproduction number and genomic parameter estimation methods (e.g. transmission model/branching process for reproduction numbers, Molecular clock/Root tip regression for evolutionary parameters), and we should aggregate within groups (e.g. if there are multiple seroprevalence adjustment methods, we would group into a range, selecting statistical approach: estimated parameter and ticking disaggregated by method).
 
 A contextual exception to the rule of 3 is for serology: when serology estimates differ in outbreak timing (e.g. if one set of parameter estimates comes before an outbreak while another set comes after), it is important that these are extracted separately, and not summarised as a range of central estimates.
 
@@ -30,7 +30,7 @@ We are only extracting parameters that are **estimated from** or **fitted to act
 * _Parameter type_ – this will give you a drop-down of all the parameters we want to extract.
 * _Parameter(s) from figure only_ - we are not extracting data from figures. If a parameter is available in figure form only, tick this box. Do not tick this box if any parameters are available for extraction from the remaining text/tables, even when additional parameters are available in figures (in this case, describe that there are additional parameters in the figures in the notes section). Parameter context and other extractable information may still be available when parameters are only available in figures, and should be extracted as normal.
     > **Please note**: Other than easily accessible xls or csv files, if parameters are reported in a separate, programming language-specific database, e.g. only available in an RData file, do not extract parameter values and tick the "from figure only" box. (Note: update tick box text for future pathogens)
-* _From supplement_ – tick this box if the values of the parameters are only found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the full text.
+* _From supplement_ – tick this box if the values of the parameters are only found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the main text.
 * _Parameter value_ – the value stated in the paper whether this is in free text, a table or a figure caption. **Note that we are not extracting anything from the figures themselves or performing any calculations**. You may not extract a value for this field when there are 3 or more central parameter values (rule of 3), unless one of these values is clearly presented as the primary result (e.g. summarised over the full data set, or reported as the preferred method).
 * _Parameter exponent_ - in scientific notation, i.e. 10^x, where the default is 0 (10^0 = 1). Note that this should primarily reflect the central value, but may also apply to the parameter range boxes and parameter uncertainty section below.
     > **Please note**: If the exponent varies across range and uncertainty values, extract the values **as presented** (i.e. these may not match with the central value exponent extracted) and state the values that have a different exponent and the value of this exponent in the notes. This will be accounted for in post-processing.
