@@ -1,4 +1,4 @@
-## NB
+## Please note
 * **DO NOT use commas in any field.** If you need to separate items within a field, please use a **semi-colon**.
 * Include as much information here as is available, **even when there is a DOI**.
 
