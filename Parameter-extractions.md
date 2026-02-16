@@ -173,13 +173,46 @@ We are extracting the basic (R0) and effective (Re) reproduction numbers. These 
     * Genomic: the number of genomic samples.
 
 ### Overdispersion
-Overdispersion is usually considered in population-level analysis of heterogeneous systems. The distribution of individual infectiousness around R0 is often highly skewed, especially for diseases such as SARS.
+Overdispersion refers to the variation in infectiousness among individuals within a population. In many infectious diseases (SARS, Ebola virus disease), most people infect very few others, while a small number of "superspreaders" cause many secondary infections. This creates a highly skewed distribution of transmission events.
 
-The number of secondary infections caused by each case, Z, is distributed as Z ~ Poisson(v), where v is the individual's reproductive number. If v ~ Gamma(R0,k), this implies that Z ~ NegBinomial(R0,k), where k is the overdispersion parameter. We want to extract this parameter k. This is straightforward forward for branching process models/papers, and we can capture the parameter and any stated uncertainty. This is more involved for compartmental models, and a larger number of parameters + context needs to be captured; see the Example Extraction page for examples.
-Some papers compute the overdispersion k for sub-periods (for example, to assess the effectiveness of interventions). In those cases, the particular k corresponds to the Re of that period.
+#### Underlying concepts and offspring distribution
+When analysing transmission, we model **Z** = the number of secondary infections caused by each infected person, also called the offspring distribution.
 
-We only extract the overdispersion parameter k if this comes from a negative binomial distribution. In the parameter extraction form, we also have the option to record the Max a number of cases super spreading (related to the case); please continue to capture this data.
-* _Parameter unit_ – the overdispersion may be unitless (if k of a NegBinomial distribution), or may be the max number of cases superspreading (either related to case or in environment) if so reported.
+The standard approach uses a _negative binomial distribution_ with two key parameters:
+* R0 (or Re during specific time periods): The average number of secondary infections per case
+* k: The _overdispersion parameter_ that quantifies how much individual infectiousness varies
+
+The negative binomial distribution arises as:
+1. Each individual has their own reproductive number v (how many people they will infect)
+2. These individual values v follow a Gamma distribution: v∼Gamma(R_0,k)
+3. The resulting number of secondary cases Z follows: Z∼NegBinomial(R_0,k)
+
+Please note that smaller values of _k_ indicate greater overdispersion.
+
+#### Extraction Guidelines
+
+We only extract the overdispersion parameter k when it comes from a negative binomial distribution. For any other case please highlight the paper to the pathogen lead so that they can note the paper and include in the analysis as required.
+
+Model Type | Extraction Difficulty | Notes
+-- | -- | --
+Branching process models | Straightforward | Can directly capture  and its uncertainty (e.g., confidence intervals)
+Compartmental models | More complex | Requires extracting additional parameters and contextual information (see Example Extraction page)
+
+Some studies estimate k for different time periods (e.g., before vs. after interventions). In these cases:
+* Each k corresponds to the Re (effective reproduction number) of that specific period
+* Extract each time-specific estimate separately
+
+#### Additional Data to Capture
+In the parameter extraction form, also record:
+* Maximum number of superspreading cases: The highest number of secondary infections attributed to a single case or environment (if reported)
+
+#### Parameter Units
+The overdispersion parameter can be reported as:
+* Unitless: When k is the dispersion parameter of a negative binomial distribution (most common)
+* Count (number of cases): When reported as the maximum number of superspreading cases, either:
+	* Related to a single index case, OR
+	* Occurring in a specific environment/setting
+
 
 ### Relative contributions
 This is intended for pathogens (e.g. MERS) where there is both human to human (h2h) and animal to human (a2h) transmission, and aims to capture the relative magnitude of these two routes of infections in humans.
