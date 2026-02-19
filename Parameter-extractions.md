@@ -41,7 +41,8 @@ We are only extracting parameters that are **estimated from** or **fitted to act
     > **Please note**: Please note that there is a second range that features in the paired parameter variability dropdown list (see variability section). This pertains to the range of the **primary central parameter estimate only**, if available, and **should not be associated with the range of disaggregated central parameters**.
 
     > **Please note**: If all the data used to generate a central estimate is presented, this can be captured in the **range for the primary central parameter estimate only** (in the variability section), **not the range of central parameter estimates**. This does not count as disaggregation. Instead we would tick the data available box in the context section.
-    > **Please note**: If the distribution of data is presented in a figure, it may be possible to extract the range of values in the variability section, ticking the data available box in the context section, as described above. Please note that although all the data is presented, we should not infer the mean/median/mode **unless explicitly stated in the paper**, no matter how obvious this may be.
+
+    > **Please note**: While it may be possible to identify or infer some values from a figure (e.g. range, dates, median, mode), these values should **not** be extracted unless explicitly written as text.
 
 * _Parameter value reported as inverse_ - tick this box if the inverse of a parameter of interest is reported instead of the parameter itself, e.g. if a (fitted) recovery rate is reported instead of the infectious period. This has been extended to include percentage complements, e.g., if a paper reports 80% survival, this can be extracted as the inverse CFR. Note that ticking the inverse will also apply to the parameter range provided above.
 * _Unit_ – per week, percent, days, etc. If the inverse of a parameter is provided (as described above), please select the units of the parameter itself, e.g. if a (fitted) recovery rate is provided instead of the infectious period, tick 'Parameter value provided as inverse' and select days (or reported time units) as the unit.
@@ -103,7 +104,7 @@ If the variability is reported as a distribution, this can be extracted here.
 * _Survey start and end dates_ - report the **dates of the sampling, not the outbreak** (although these may reflect one another).
 * _Timing_ – when in the outbreak was this study undertaken? 
     > **Please note**: If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3), deviating from **the rule of 3**.
-* _Urban or rural area_ – was the study context an urban or rural area, or both? You may be able to infer this from the text.
+* _Urban or rural area_ – was the study context an urban (e.g. urban/city/town) or rural (e.g. rural/agricultural) area, or both? This should be "Unspecified" if not explicitly described.
 * _Data availability_ – options include: as an attachment, with a DOI, on Github, on another platform. If the data is presented in full the paper, mark as “included in attachment”.
 
 ### Genomic data
@@ -123,7 +124,7 @@ This section extracts details regarding parameters estimated from pathogen genet
     > **Please note**: Unlikely based on inclusion/exclusion criteria, but just in case: If a mutation rate is estimated by in vitro experiments of recombinant variants (for example, measuring the rate of mutation in an inserted gene, such as green fluorescent protein [GFP]), enter the name of the inserted gene used, even though this gene might not be naturally occurring in the virus's genome. In addition, they may measure different types of mutations (SNPs vs indels) during in vitro experiments. If this is the case, enter the type of mutation used to calculate the rate (ex. GFP-SNP, to signify that SNP mutations in the GFP gene were used to calculate the mutation rate).
 * _Newly sequenced data available_ - select the  data check box if the study sequenced new pathogen isolates and their accession numbers have been provided for retrieval from a public database. If sequences are available, but no parameters of interest were estimated using this data, do not check this box.
 
-* _Sample size_ – the number of sequences used, as described by the paper. This may or may not include any “outgroup” strains (reference genomes that contextualise the strain of interest)
+* _Sample size_ – the number of sequences used, as described by the paper. This may or may not include any “outgroup” strains (reference genomes that contextualise the strain of interest).
 * _Setting/Group_ – as with the sample size, answer based on all sequences used in the analysis. This is often poorly described as sequences are often obtained from public databases where the setting is unknown.
 * _Country_ – If available, list countries of origin of all sequences used in the analysis. 
 * _Start/End date_ – give the earliest (start) and most recent (end) dates of specimen collection that gave rise to sequences included in the analysis. This might only be a year.
@@ -167,10 +168,9 @@ We are extracting the basic (R0) and effective (Re) reproduction numbers. These 
     * _Other_ - please write in notes.
 * _Transmission pathway_ – specify whether the reproduction number represents transmission from human to human, vector to human, animal to human or animal to animal.
 * _Sample size_ – the sample size for the reproduction number isn’t necessarily intuitive and depends on the estimation method as follows:
-    * Renewal equations / branching process: sample size is the number of observed offspring batches, e.g. if 5 individuals cause 3, 4, 2, 6, and 1 infections, respectively, this would be a sample size of 5.
-    * Growth rate/Compartmental model/Next generation matrix: the number of observation time-points used to fit the model.
     * Empirical: the number of infector-infectee transmission pairs.
     * Genomic: the number of genomic samples.
+    * Any other (Renewal equations/Branching process/Growth rate/Compartmental model/Next generation matrix): report the number of cases. Please note that the number of timesteps with observations may also be relevant to the precision of the estimate, and the user should either refer to the duration field (the start and end dates of the sample collection) or to the study itself to know more (including any uncertainty estimates that are not captured here).    
 
 ### Overdispersion
 Overdispersion refers to the variation in infectiousness among individuals within a population. In many infectious diseases (SARS, Ebola virus disease), most people infect very few others, while a small number of "superspreaders" cause many secondary infections. This creates a highly skewed distribution of transmission events.
