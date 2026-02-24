@@ -173,46 +173,34 @@ We are extracting the basic (R0) and effective (Re) reproduction numbers. These 
     * Any other (Renewal equations/Branching process/Growth rate/Compartmental model/Next generation matrix): report the number of cases. Please note that the number of timesteps with observations may also be relevant to the precision of the estimate, and the user should either refer to the duration field (the start and end dates of the sample collection) or to the study itself to know more (including any uncertainty estimates that are not captured here).    
 
 ### Overdispersion
-Overdispersion refers to the variation in infectiousness among individuals within a population. In many infectious diseases (SARS, Ebola virus disease), most people infect very few others, while a small number of "superspreaders" cause many secondary infections. This creates a highly skewed distribution of transmission events.
-
-#### Underlying concepts and offspring distribution
-When analysing transmission, we model **Z** = the number of secondary infections caused by each infected person, also called the offspring distribution.
+Overdispersion refers to the variation in infectiousness among individuals within a population. In many infectious diseases (SARS, Ebola virus disease), most people infect very few others, while a small number of "superspreaders" cause many secondary infections. This creates a highly skewed distribution of transmission events. When analysing transmission, we model **Z** = the number of secondary infections caused by each infected person, also called the offspring distribution. 
 
 The standard approach uses a _negative binomial distribution_ with two key parameters:
-* R0 (or Re during specific time periods): The average number of secondary infections per case
-* k: The _overdispersion parameter_ that quantifies how much individual infectiousness varies
+* R0 (or Re during specific time periods): The average number of secondary infections per case.
+* _k_: The _overdispersion parameter_ that quantifies how much individual infectiousness varies.
 
 The negative binomial distribution arises as:
-1. Each individual has their own reproductive number v (how many people they will infect)
-2. These individual values v follow a Gamma distribution: v∼Gamma(R_0,k)
-3. The resulting number of secondary cases Z follows: Z∼NegBinomial(R_0,k)
+1. Each individual has their own reproductive number v (how many people they will infect).
+2. These individual values v follow a Gamma distribution: v∼Gamma(R_0,_k_).
+3. The resulting number of secondary cases Z follows: Z∼NegBinomial(R_0,_k_).
 
 Please note that smaller values of _k_ indicate greater overdispersion.
 
-#### Extraction Guidelines
+- _Parameter type_ - Overdispersion
 
-We only extract the overdispersion parameter k when it comes from a negative binomial distribution. For any other case please highlight the paper to the pathogen lead so that they can note the paper and include in the analysis as required.
+    > **Please note**: There are two parameters that we extract under the "overdispersion" parameter:
+    > - ***_k_***: from a branching process model with a negative binomial distribution.
+    > - ***The maximum number of superspreading cases***: the highest number of secondary infections attributed to a single case or environment.
 
-Model Type | Extraction Difficulty | Notes
--- | -- | --
-Branching process models | Straightforward | Can directly capture  and its uncertainty (e.g., confidence intervals)
-Compartmental models | More complex | Requires extracting additional parameters and contextual information (see Example Extraction page)
+    > ***We will not extract any other overdispersion parameters***. If the overdispersion parameter is estimated using a different branching process distribution or with a compartmental model, please capture this in a note somewhere sensible (e.g. a reproduction number parameter form note, if one exists, or the model extraction form note). Overdispersion estimates from compartmental models require additional parameter and contextual information to understand and should therefore be considered on a case-by-case basis.
 
-Some studies estimate k for different time periods (e.g., before vs. after interventions). In these cases:
-* Each k corresponds to the Re (effective reproduction number) of that specific period
-* Extract each time-specific estimate separately
+- _Parameter unit_ - 
+    - If _k_: unitless, leave this field blank.
+    - If max secondary infections: choose "Max nr. of cases superspreading (related to case)" or "Max nr. of cases superspreading (in environment)", as appropriate.
 
-#### Additional Data to Capture
-In the parameter extraction form, also record:
-* Maximum number of superspreading cases: The highest number of secondary infections attributed to a single case or environment (if reported)
-
-#### Parameter Units
-The overdispersion parameter can be reported as:
-* Unitless: When k is the dispersion parameter of a negative binomial distribution (most common)
-* Count (number of cases): When reported as the maximum number of superspreading cases, either:
-	* Related to a single index case, OR
-	* Occurring in a specific environment/setting
-
+> Please note: ***_k_ values are directly associated with a specific Re value***, and multiple time-specific Re-_k_ pairs may be reported e.g. before/after interventions are implemented.
+> - ***It is important that we capture the associated Re value(s): please write these values in the notes***.
+> - If multiple overdispersion values are presented, these should be extracted separately, along with all associated Re values, although the rule of 3 still applies.
 
 ### Relative contributions
 This is intended for pathogens (e.g. MERS) where there is both human to human (h2h) and animal to human (a2h) transmission, and aims to capture the relative magnitude of these two routes of infections in humans.
