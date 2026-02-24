@@ -104,7 +104,7 @@ If the variability is reported as a distribution, this can be extracted here.
 * _Survey start and end dates_ - report the **dates of the sampling, not the outbreak** (although these may reflect one another).
 * _Timing_ – when in the outbreak was this study undertaken? 
     > **Please note**: If it is a serological study before and after an outbreak, extract the seroprevalence separately for each serology survey (see example 3), deviating from **the rule of 3**.
-* _Urban or rural area_ – was the study context an urban (e.g. urban/city/town) or rural (e.g. rural/agricultural) area, or both? This should be "Unspecified" if not explicitly described.
+* _Urban or rural area_ – was the study context an urban (e.g. urban/city/town) or rural (e.g. rural/agricultural/village) area, or both? This should be "Unspecified" if not explicitly described.
 * _Data availability_ – options include: as an attachment, with a DOI, on Github, on another platform. If the data is presented in full the paper, mark as “included in attachment”.
 
 ### Genomic data
