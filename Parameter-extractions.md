@@ -32,6 +32,7 @@ We are only extracting parameters that are **estimated from** or **fitted to act
     > **Please note**: Other than easily accessible xls or csv files, if parameters are reported in a separate, programming language-specific database, e.g. only available in an RData file, do not extract parameter values and tick the "from figure only" box. (Note: update tick box text for future pathogens)
 * _From supplement_ – tick this box if the values of the parameters are only found in the supplementary material. This will make things a lot easier when we want to go back and find this information again if we know it isn’t in the main text.
 * _Parameter value_ – the value stated in the paper whether this is in free text, a table or a figure caption. **Note that we are not extracting anything from the figures themselves or performing any calculations**. You may not extract a value for this field when there are 3 or more central parameter values (rule of 3), unless one of these values is clearly presented as the primary result (e.g. summarised over the full data set, or reported as the preferred method).
+    > **Please note**: While it may be possible to identify or infer some values from a figure (e.g. range, dates, median, mode), these values should **not** be extracted unless explicitly written as text.
 * _Parameter exponent_ - in scientific notation, i.e. 10^x, where the default is 0 (10^0 = 1). Note that this should primarily reflect the central value, but may also apply to the parameter range boxes and parameter uncertainty section below.
     > **Please note**: If the exponent varies across range and uncertainty values, extract the values **as presented** (i.e. these may not match with the central value exponent extracted) and state the values that have a different exponent and the value of this exponent in the notes. This will be accounted for in post-processing.
 * _Parameter range of central estimates_ - the lower and upper values here correspond to the minimum and maximum values of the parameter across any dimension of disaggregation. For example, if the CFR is disaggregated by age and occupation, the lower value may be for a particular age group while the upper value might be for a particular occupation. These fields should only be filled according to the rule of 3 (please refer to the paragraph at the top of this page for pathogen-specific rules on this threshold of 3): 
@@ -41,8 +42,6 @@ We are only extracting parameters that are **estimated from** or **fitted to act
     > **Please note**: Please note that there is a second range that features in the paired parameter variability dropdown list (see variability section). This pertains to the range of the **primary central parameter estimate only**, if available, and **should not be associated with the range of disaggregated central parameters**.
 
     > **Please note**: If all the data used to generate a central estimate is presented, this can be captured in the **range for the primary central parameter estimate only** (in the variability section), **not the range of central parameter estimates**. This does not count as disaggregation. Instead we would tick the data available box in the context section.
-
-    > **Please note**: While it may be possible to identify or infer some values from a figure (e.g. range, dates, median, mode), these values should **not** be extracted unless explicitly written as text.
 
 * _Parameter value reported as inverse_ - tick this box if the inverse of a parameter of interest is reported instead of the parameter itself, e.g. if a (fitted) recovery rate is reported instead of the infectious period. This has been extended to include percentage complements, e.g., if a paper reports 80% survival, this can be extracted as the inverse CFR. Note that ticking the inverse will also apply to the parameter range provided above.
 * _Unit_ – per week, percent, days, etc. If the inverse of a parameter is provided (as described above), please select the units of the parameter itself, e.g. if a (fitted) recovery rate is provided instead of the infectious period, tick 'Parameter value provided as inverse' and select days (or reported time units) as the unit.
@@ -132,8 +131,29 @@ This section extracts details regarding parameters estimated from pathogen genet
 
 > **Please note**: it is often difficult to complete the context for phylogenetic analyses because much of the data comes from public databases or different studies that are not well described in the current analysis. For all context questions, answer based on all sequences included in the analysis where evolutionary/substitution rate was calculated. 
 
-### Growth rate: TBD
-### Doubling/halving time: TBD
+### Growth rate
+
+The epidemic growth rate (often denoted $$r$$) measures the *rate at which incidence is changing over time*.
+
+* _Parameter type_ - Growth rate ($$r$$)
+* _Parameter unit_ - units are particularly important for the growth rate, which is measured per unit of time (e.g. per day or per week). Possible options include per hour, per day, per week, per month, per year which should cover most cases, but if it doesn’t please use “unspecified” and describe what the unit is in the notes. 
+* _Sample size_ – the sample size for the growth rate isn’t necessarily intuitive so we don’t collect that information here.
+
+> **Please note**: please use the notes field to add any information you think may be useful for interpretation, e.g. the type of data the estimate is based on (e.g. incidence of cases, incidence of deaths, or genomic data).
+
+
+### Doubling/halving time:
+
+The doubling time (or halving time) is a parameter that translates the epidemic growth rate r (see above) into a more intuitive metric, namely the time it takes for the incidence to double (if $$r>0$$), or half (if $$r<0$$). It is calculated as: $$T_d = ln(2)/r$$
+
+* _Parameter type_ - doubling or halving time, depending on whether the central estimate corresponds to a growth rate that is $$>0$$ or $<0$$ respectively, and irrespective of the uncertainty around the central estimate. Specifically, you can have estimates of the growth rate with uncertainty interval spanning zero, which are consistent with the epidemic either growing or declining. In those cases, we still classify $$T_d$$ as doubling time (i.e. the epidemic is growing) or halving time (i.e. the epidemic is declining) only based on the central estimate of r. This may also lead to uncertainty intervals in doubling/halving time that extend to infinity - see doubling time estimates for Nigeria in Table 2 in this paper for example: https://www.nejm.org/doi/full/10.1056/NEJMoa1411100.
+
+* _Parameter unit_ - as for the growth rate, this is particularly important for the doubling time which is measured in units of time. Possible options include hours, days, weeks, and months, which should cover most cases, but if it doesn’t please use “unspecified” and explain what the unit is in the notes. 
+
+* _Sample size_ – the sample size for the doubling time isn’t necessarily intuitive and we don’t collect that information here.
+
+> **Please note**: please use the notes field to add any information you think may be useful for interpretation, e.g. the type of data the estimate is based on (e.g. incidence of cases, incidence of deaths, or genomic data).
+
 
 ### Attack rates
 The attack rate is the proportion of an at-risk population contracting the disease during a specified time interval. 
