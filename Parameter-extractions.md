@@ -8,6 +8,8 @@ Some papers may have a huge level of parameter disaggregation (e.g. age, sex, lo
 
 For non-location-related disaggregation (age/sex etc) or for parameters estimated using different models and data subsets (i.e. for reproduction numbers and evolutionary rates), please remember **The Rule of 3**. If a paper presents three or more estimated values for a parameter, e.g. seroprevalence for three or more age groups, extract these as a **range of central estimates** and specify that disaggregated/multiple estimates are available and what the parameter is disaggregated by.
 
+Please remember that this range must still exclude values based on sample sizes <10, so if the total sample is greater than 10, but some disaggregated results (e.g. by age) have smaller samples <10, these should not be extracted. There must be 3 or more parameter estimates, each with >10 to apply the rule of 3.
+
 Each pathogen has different rules on location aggregation, which we state here:
 + Marburg; Ebola; MERS; RVF: Location is included within the rule of 3.
 + Lassa; SARS; Zika; Nipah: Extract all disaggregated values when the disaggregation is by location down to admin level 2 (sub-regions, e.g., districts). However, please respect the rule of three for estimates below the admin 2 level (e.g. by neighbourhood).
@@ -254,11 +256,13 @@ These parameters all refer to time intervals in the natural history of infection
 
 * _Parameter type_ - Mosquito delays are selected from the following:
     * _Extrinsic incubation period_ – The extrinsic incubation period (EIP) is defined as the period of time between mosquito infection and when the mosquito can transmit the pathogen. The EIP is often studied in experiments, but for these reviews, we only extract EIPs outside of experimental conditions (i.e. they estimated it with a model, or for some other reason that would make the paper stay within the inclusion/exclusion criteria). Sometimes, it is reported as 1/EIP, or the rate of transition between mosquito infection and mosquito transmission. This is most common with mathematical models. Please extract the value for 1/EIP and mark it as an inverse parameter.
-    * _Time to viral clearance_
+    * _Time to viral clearance_ - this parameter is an artefact from previous extraction form versions and is unlikely to be useful.
 
 #### Other delays
 * _Human to mosquito generation time_
 * _Mosquito to human generation time_
+
+As for the standard generation time, the human to mosquito and mosquito to human generation times are the time intervals between **infector exposure/infection** (of the human or mosquito) and **infectee exposure/infection** (of the mosquito or human). 
 
 ### Zika congenital syndrome (Microcephaly)/Miscarriage probability
 Zika congenital syndrome (microcephaly)/miscarriage probability will most likely be reported as a proportion, percentage, or ratio with a numerator/denominator. 
@@ -310,7 +314,7 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 > **Please note**: Typically, the sample type will be serum. Some pathogens (e.g. Nipah) seroprevalence, both IgG and IgM, may be based on sample types other than serum. If that is the case, please note the sample type in the notes field for that parameter extraction, e.g. cerebral spinal fluid.
 
 ### Risk Factors
-We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. We are not extracting the values of odds ratios, risk ratios, etc and we are also not extracting information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting (e.g. definition of the reference group).
+We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. Risk factors may identify significance (e.g. Chi-squared tests, Fisher tests, or may quantify the risk relationship e.g. logistic regression). We are not extracting the values of odds ratios, risk ratios, etc or information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting (e.g. definition of the reference group).
 * _Risk factor outcome_ - here, choose the outcome for which the risk factor was evaluated. There may be multiple options here, each of which should be extracted with a new parameter form. The outcome, not the risk factor must be associated with the pathogen of interest (e.g. we are interested in age as a risk factor pathogen infection, but we are not interested in infection of the pathogen as a risk factor for infection with a different pathogen). It is sometimes difficult to distinguish between an infection risk factor and a serology risk factor, since sometimes infection is determined based on a serological assay, e.g. PRNT, IgM. If the author specifies the outcome, please extract as written. If the author does not specify, e.g. there is just a significant difference in X between group A and group B, then extract PCR test as infection risk factors, and any assays, PRNT, IgM, IgG, HAI, IFA etc as serology risk factors.
 * _Risk factor name_ - this is the name of the population group to whom the risk factor applies, e.g. age, occupation, ...
 * _Risk factor occupation_ - if you have chosen 'Occupation' in the previous question, choose the occupation(s) that correspond(s) most closely to that described in the paper.
