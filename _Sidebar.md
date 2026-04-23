@@ -13,7 +13,6 @@
 - [Severity](Parameter-extractions#Severity)
 - [Miscarriage probability](Parameter-extractions#Miscarriage-probability)
 - [Zika congenital syndrome (microcephaly)](Parameter-extractions#Zika-congenital-syndrome-microcephaly)
-- [Zika congenital syndrome (microcephaly)/miscarriage probability](Parameter-extractions#Zika-congenital-syndrome-microcephalymiscarriage-probability)
 - [Seroprevalence](Parameter-extractions#Seroprevalence)
 - [Risk Factors](Parameter-extractions#Risk-Factors)
 ### [Quality assessment](https://github.com/mrc-ide/priority-pathogens/wiki/Quality-assessment)
