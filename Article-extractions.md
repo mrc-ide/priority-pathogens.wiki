@@ -11,5 +11,5 @@
 + _DOI_ - note that older papers won’t have a DOI.
 + _Journal name_, _year of publication_, _volume_, _issue_ - as described by the text.
 + _Page numbers (first and last)_ – if available. These may not be available in modern online-only journals; do not extract "e" page numbers.
-+ _Paper copy available only_ - yes if not available online, otherwise no.
++ _Paper copy available only_ - yes if only paper copy is available/not available online, otherwise no.
 + _Is this a pre-print?_ - this is only relevant to OROV review where preprints are included.
