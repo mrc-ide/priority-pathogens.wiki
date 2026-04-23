@@ -266,21 +266,6 @@ These parameters all refer to time intervals in the natural history of infection
 
 As for the standard generation time, the human to mosquito and mosquito to human generation times are the time intervals between **infector exposure/infection** (of the human or mosquito) and **infectee exposure/infection** (of the mosquito or human). 
 
-### Zika congenital syndrome (Microcephaly)/Miscarriage probability
-Zika congenital syndrome (microcephaly)/miscarriage probability will most likely be reported as a proportion, percentage, or ratio with a numerator/denominator. 
-
-* _Parameter type_ - select Zika congenital syndrome (Microcephaly) or Miscarriage rate.
-* _Parameter value_ – please extract the central estimate (proportion or percentage) if available.
-* _Parameter unit_ – select percentage or leave blank for proportion.
-
-#### Zika congenital syndrome/miscarriage probability - Ratio, Prevalence, Rate fields
-* _Numerator and denominator_ - fill in the numerator and denominator. The sample size should be equal to the denominator and **should only include infected pregnant women, not infants**.
-* _Case definition_ - ideally, the definition should be among confirmed infected pregnant women, but please record the case definition of the infected pregnant women.
-
-> **Please note**: Zika congenital syndrome: the outcome in the numerator could be Zika congenital syndrome (which includes microcephaly and other neurological conditions) or only microcephaly. Please extract both and record in the notes which outcome was reported. For the Zika manuscript, extracted data were later post-processed and labelled according to the outcome.
-
-> **Please note**: Miscarriage rate: the outcome in the numerator could refer to general pregnancy loss (any loss of a pregnancy from conception to stillbirth), miscarriage (loss in the earlier stages of pregnancy), or stillbirth (loss in the later stages of pregnancy). Please extract each and define in the notes which outcome was reported.
-
 ### Severity
 * _Parameter type_ - we extract case fatality ratios (CFR), infection fatality ratios (IFR), and the proportion of cases that are symptomatic and asymptomatic.
     * _Case fatality ratio (CFR)_ - the proportion of cases who end up dying of the disease. Note this depends on the case definition used, as the denominator is people identified as "cases". All CFRs should be extracted, even when a subset of the population is selected (e.g. severe cases); make sure to describe the population denominator in the context and notes.
@@ -294,6 +279,28 @@ Zika congenital syndrome (microcephaly)/miscarriage probability will most likely
     * an adjusted method, which somehow accounts for infections or cases with unknown final status (e.g. calculates deaths / (deaths + recoveries) or does something more fancy).
     * an unknown method.
 * _Ratio/Prevalence/Rate – case definition_ – choose from confirmed, clinically diagnosed/symptomatic, lab confirmed, epidemiologically linked (contact tracing), probable, suspected, other (write in notes, if so), or unspecified. The case definition represents the denominator of the severity estimate.
+
+### Miscarriage probability
+Miscarriage probability will most likely be reported as a proportion, percentage, or ratio with a numerator/denominator. 
+
+* _Parameter type_ - select Miscarriage rate.
+* _Parameter value_ – please extract the central estimate (proportion or percentage) if available.
+* _Parameter unit_ – select percentage or leave blank for proportion.
+* _Numerator and denominator_ - fill in the numerator and denominator. The sample size should be equal to the denominator and **should only include infected pregnant women, not infants**.
+* _Case definition_ - ideally, the definition should be among confirmed infected pregnant women, but please record the case definition of the infected pregnant women.
+
+> **Please note**: Miscarriage rate: the outcome in the numerator could refer to general pregnancy loss (any loss of a pregnancy from conception to stillbirth), miscarriage (loss in the earlier stages of pregnancy), or stillbirth (loss in the later stages of pregnancy). Please extract each and define in the notes which outcome was reported.
+
+### Zika congenital syndrome (Microcephaly)
+Zika congenital syndrome (microcephaly) will most likely be reported as a proportion, percentage, or ratio with a numerator/denominator. 
+
+* _Parameter type_ - select Zika congenital syndrome (Microcephaly).
+* _Parameter value_ – please extract the central estimate (proportion or percentage) if available.
+* _Parameter unit_ – select percentage or leave blank for proportion.
+* _Numerator and denominator_ - fill in the numerator and denominator. The sample size should be equal to the denominator and **should only include infected pregnant women, not infants**.
+* _Case definition_ - ideally, the definition should be among confirmed infected pregnant women, but please record the case definition of the infected pregnant women.
+
+> **Please note**: Zika congenital syndrome: the outcome in the numerator could be Zika congenital syndrome (which includes microcephaly and other neurological conditions) or only microcephaly. Please extract both and record in the notes which outcome was reported. For the Zika manuscript, extracted data were later post-processed and labelled according to the outcome.
 
 ### Seroprevalence
 These parameters refer to estimations of seroprevalence in the paper. This may also be referred to as antibody prevalence. These parameters will all be expressed in a proportion or percentage of the population. Only extract seroprevalences from “real” populations, i.e. do not extract from papers estimating an assay's sensitivity or specificity. PCR prevalence may be reported with seroprevalence, but is not in our parameter list and should not be extracted.
