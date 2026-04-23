@@ -12,7 +12,9 @@ Please remember that this range must still exclude values based on sample sizes 
 
 Each pathogen has different rules on location aggregation, which we state here:
 + Marburg; Ebola; MERS; RVF: Location is included within the rule of 3.
-+ Lassa; SARS; Zika; Nipah: Extract all disaggregated values when the disaggregation is by location down to admin level 2 (sub-regions, e.g., districts). However, please respect the rule of three for estimates below the admin 2 level (e.g. by neighbourhood).
++ Lassa: Extract all disaggregated values when the disaggregation is by location down to admin level 0 (countries). However, please respect the rule of three for estimates at the admin 1 level and below (e.g. by region, neighbourhood).
++ CCHF: Extract all disaggregated values when the disaggregation is by location down to admin level 1 (regions/provinces within countries). However, please respect the rule of three for estimates at the admin 2 level and below (e.g. by subregion, neighbourhood).
++ SARS; Zika; Nipah: Extract all disaggregated values when the disaggregation is by location down to admin level 2 (sub-regions, e.g., districts). However, please respect the rule of three for estimates below the admin 2 level (e.g. by neighbourhood).
 
 It is important that we do not aggregate over key methodological differences between parameter estimates. This means that the rule of three does not apply when there are differences in non-contextual fields such as:
 + _Statistical approach_: observed sample statistic/estimated parameter
