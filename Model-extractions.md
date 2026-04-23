@@ -35,7 +35,7 @@ $$
 and where $R_t$ (or R effective - Re) is the reproduction number and $w_\tau$ represents the generation time distribution.
 
 * _Stochastic or deterministic_ - we are extracting whether the model is stochastic, deterministic, or both, if explicitly stated in the paper. Otherwise leave blank.
-* _Transmission route_ – tick all that apply from: airborne or close contact (no direct contact), human to human (direct contact), vector/animal to human, sexual, unspecified.
+* _Transmission route_ – tick all that apply from: airborne or close contact (no direct contact), human to human (direct contact), vector/animal to human, human to human (sexual), unspecified.
 * _Vector/animal included_ - if “Transmission route - Vector-animal to human” is selected, specify the kind of vectors/animals that are included in the model from Vector – mosquito, Vector – tick, Animal – domestic, Animal - wild. Tick all that apply.
 * _Compartmental type_ - if the model is compartmental but is not featured in the four options (SIS, SIR, SEIR, or SEIR-SEI (for vector/animal-human models only)) please select other. There is intentionally no option to add additional frameworks.
 * _Uncertainty was considered_ - is there any evidence of uncertainty being considered in the model? This could be in a number of different ways: if the model is stochastic; if multiple models were considered; are different values for the same parameter considered (e.g. sensitivity analyses, Bayesian analysis via prior distribution).
