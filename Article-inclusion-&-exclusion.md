@@ -32,6 +32,3 @@ TBD
 
 ### RVF
 TBD
-
-### CCHF
-TBD
