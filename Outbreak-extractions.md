@@ -1,6 +1,6 @@
 ## Please note
 
-* The outbreak form will **not need to be filled out** for certain pathogens where robust data already exist (**Ebola**; **SARS**; **MERS**).
+* The outbreak form will **not need to be filled out** for certain pathogens where robust data already exist (**Ebola**; **SARS**; **MERS**; **CCHF**).
 * We are **extracting everything as presented** in the paper, **even if you think it's an error by the author(s)**. Please mark the paper down in quality assessment and make a note about this in the notes.
 * **DO NOT use commas in any field**. If you need to separate items within a field, please use a **semi-colon**.
 * **Clarification on exclusion of papers reporting outbreaks with <10 cases**: for Zika and RVF we are only including papers reporting outbreaks with at least 10 cases. The reasoning is that outbreaks with less than 10 cases may not be systematically documented in the literature, and these would not make a large difference to assumptions about population immunity. Please refer to the table below for the rules for each pathogen, which depend on the volume of literature and completeness of global reporting.
@@ -9,7 +9,7 @@
 
 | Rule        | Pathogen    |
 | ----------- | ----------- |
-| No outbreaks captured      | Ebola, SARS, MERS    |
+| No outbreaks captured      | Ebola, SARS, MERS, CCHF    |
 | All reported outbreaks (as stated) | Marburg, Lassa, Nipah  |
 | All reported outbreaks (as stated and including case reports) | OROV |
 | At least 10 cases  | Zika, RVF        |
