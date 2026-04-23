@@ -16,6 +16,6 @@ This wiki holds information helpful to carry out the data extraction process and
 | Oropouche  | Joseph Hicks, Ruth McCabe, Shazia Ruybal-Pesántez                       |
 | MERS       | Amy Dighe, Ruth McCabe, Thom Rawson                            |
 | RVF        | Alba Halliday, Joseph Hicks, Richard Sheppard, Sangeeta Bhatia            |
-| CCHF       | Gemma Nedjati Gilani, Victoria Cox, Tristan Naidoo, Patrick Doohan            |
+| CCHF       | Gemma Nedjati-Gilani, Victoria Cox, Tristan Naidoo, Patrick Doohan            |
 
 </div>
