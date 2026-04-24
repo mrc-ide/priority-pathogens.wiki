@@ -27,6 +27,7 @@
 - [Relative contributions](Quality-assessment#Relative-contributions)
 - [Delays (human and/or mosquito)](Quality-assessment#Delays-(human-andor-mosquito))
 - [Severity](Quality-assessment#Severity)
+- [Miscarriage probability/Zika congenital syndrome (microcephaly)/](Quality-assessment#Miscarriage-probabilityZika-congenital-syndrome-microcephaly)
 - [Zika congenital syndrome (microcephaly)/miscarriage probability](Quality-assessment#Zika-congenital-syndrome-microcephalymiscarriage-probability)
 - [Seroprevalence](Quality-assessment#Seroprevalence)
 - [Risk Factors](Quality-assessment#Risk-Factors)
