@@ -307,41 +307,6 @@ QA7. Accounted for in chosen methodological approach
 > * B: In directly collected data, are possible biases discussed and accounted for (e.g., correction of backward-looking contact tracing)?
 
 
-
-## Zika congenital syndrome (microcephaly)/miscarriage probability: 
-
-#### Is the methodological/statistical approach suitable (how the data is used)?
-
-QA1. Clear and reproducible
-> Does the study clearly define the numerator and denominator used to calculate the probability of Zika congenital syndrome (ZCS) or miscarriage?
-> Is the outcome explicitly defined in the Methods section (e.g., ZCS overall, microcephaly only, miscarriage, stillbirth, pregnancy loss)?
-
-QA2. Robust and appropriate for the aim [subjective criteria]
-> Was the study specifically designed to estimate the probability of ZCS and/or miscarriage following Zika virus infection during pregnancy?
-> Is the study design appropriate to support probability estimation (e.g., cohort-based rather than case series of selected pregnant women)?
-
-#### Are the assumptions appropriate (input parameters/assumptions – what goes into the methodology)?
-
-##### Mark QA3-QA4 as not applicable. Raw probability estimates do not rely on model parameters or assumptions beyond the observed numerator and denominator.
-
-#### Are the data appropriate for the selected methodological approach?
-
-QA5. Clearly described and reproducible
-> Is the study design clearly described (e.g., prospective cohort, retrospective cohort)?
-> Is the denominator restricted to confirmed Zika-infected pregnant women?
-> Is the numerator clearly defined (e.g., number of infants with ZCS/microcephaly, number of miscarriages, stillbirths, or total pregnancy losses)?
-
-#### Are issues in data
-
-QA6. Clearly discussed and acknowledged
-> Are key data limitations discussed (e.g., limitation of confirmatory test used, loss to follow-up, outcome misclassification, incomplete pregnancy outcomes)?
-
-QA7. Accounted for in chosen methodological approach
-> In most cases, is the probability reported as a simple ratio of numerator to denominator (raw probability)?
-> If multiple outcomes are reported (e.g., live birth with ZCS, miscarriage, stillbirth), is the denominator updated appropriately to reflect changes in the population at risk?
-
-
-
 ## Severity
 
 #### Is the methodological/statistical approach suitable? (how the data is used)
@@ -382,6 +347,38 @@ QA7. Accounted for in chosen methodological approach
 > * In the case of right-censoring, used statistical inference of final status of cases as mentioned above (or simply calculated deaths / (deaths + recovered) which is also valid)
 > * In the case of using biased denominators such as hospitalised cases i.e. only seeing the most severe cases, adjusted their CFR estimate to account for this e.g. multiplication by hospitalisation rate
 
+
+## Miscarriage probability/Zika congenital syndrome (microcephaly): 
+
+#### Is the methodological/statistical approach suitable (how the data is used)?
+
+QA1. Clear and reproducible
+> Does the study clearly define the numerator and denominator used to calculate the probability of Zika congenital syndrome (ZCS) or miscarriage?
+> Is the outcome explicitly defined in the Methods section (e.g., ZCS overall, microcephaly only, miscarriage, stillbirth, pregnancy loss)?
+
+QA2. Robust and appropriate for the aim [subjective criteria]
+> Was the study specifically designed to estimate the probability of ZCS and/or miscarriage following Zika virus infection during pregnancy?
+> Is the study design appropriate to support probability estimation (e.g., cohort-based rather than case series of selected pregnant women)?
+
+#### Are the assumptions appropriate (input parameters/assumptions – what goes into the methodology)?
+
+##### Mark QA3-QA4 as not applicable. Raw probability estimates do not rely on model parameters or assumptions beyond the observed numerator and denominator.
+
+#### Are the data appropriate for the selected methodological approach?
+
+QA5. Clearly described and reproducible
+> Is the study design clearly described (e.g., prospective cohort, retrospective cohort)?
+> Is the denominator restricted to confirmed Zika-infected pregnant women?
+> Is the numerator clearly defined (e.g., number of infants with ZCS/microcephaly, number of miscarriages, stillbirths, or total pregnancy losses)?
+
+#### Are issues in data
+
+QA6. Clearly discussed and acknowledged
+> Are key data limitations discussed (e.g., limitation of confirmatory test used, loss to follow-up, outcome misclassification, incomplete pregnancy outcomes)?
+
+QA7. Accounted for in chosen methodological approach
+> In most cases, is the probability reported as a simple ratio of numerator to denominator (raw probability)?
+> If multiple outcomes are reported (e.g., live birth with ZCS, miscarriage, stillbirth), is the denominator updated appropriately to reflect changes in the population at risk?
 
 
 ## Seroprevalence
