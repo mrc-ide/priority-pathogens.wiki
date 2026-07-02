@@ -98,8 +98,51 @@ If the variability is reported as a distribution, this can be extracted here.
 ### Parameter context
 * _Sex_ – the sex composition of your study population. If you have 99 men and 1 woman you would still put “both” in this option.
 * _Sample size_ – number of participants/samples tested etc.
+
+> The choices of **Context Setting** and **Context Group** are often non-obvious, but together, and when used judiciously, can be very informative about how the sample can be interpreted. Here are some notes to aid selection.
+
 * _Setting_ – how was the study conducted?
 * _Group_ – demographic i.e. who was sampled?
+
+> Context Setting
+> * _Community based_ - when the text explicitly references a **community-based sampling**, which could include a village or town.
+> * _Hospital Contact based_ - inclusive of other health centres. Will normally be **inpatients/outpatients/staff/healthy visitor convenience samples**.
+> * _Household/Housing estate based_ - when the text explicitly references **household or housing estate-based sampling**.
+> * _Population based_ - could be at the country/province/region-level.
+> * _School based_ - will normally be coupled with children as the Context Group, but could also be staff (under "Other", which should be captured in the notes).
+> * _Travel based_ - where the sample is based on those who have travelled to a specific area (which should be captured in the notes).
+> * _Trade / business based_ - inclusive of animal-related work (**farmers, vets, abattoir workers, butchers**) or soldiers. If the trade is not captured by the Context Group, **this should be captured in the notes**. Does not include school staff (select School based) or hospital staff (select Hospital based).
+> * _Contact based_ - inclusive of known or suspected contacts, may be household members, relatives, neighourhoods, as described by the text.
+> * _Other_ - if the sampling method does not fit into any of the previous categories, please select “Other” and **describe what this is in the notes**.
+> * _Mixed settings_ - similarly, if there are multiple sampling methods, please select “Mixed settings” and **describe what these settings are in the notes (ideally by using a combination of the listed settings above)**.
+>
+> Context Group
+> * Many groups are straightforward (Healthcare workers, farmers, animal workers, butchers, abattoir workers, pregnant women, children, sex workers, people who inject drugs). But others are not so simple:
+> * _General population_ - where there is no fundamental inclusion/exclusion criteria (without regard to age, which is captured separately). Healthy and control populations are considered general.
+> * _Persons with symptoms_ (PWS) and _Persons under investigation_ (PUI) - PWS was a category initially added during the Zika extraction process, where many individuals in the community were never formally tested. We should try to maintain this logic moving forward, where **PWS should be selected if there was no previous formal testing on the samples**, and **PUI selected if there was a previous positive test**. PUI may include **asymptomatically infected individuals**, and may therefore be larger than the PWS group (e.g. pregnancy loss in Zika-infected mothers compared with symptomatic Zika-infected mothers), but may also exclude other infections that are incorrectly attributed to the disease of interest, and may therefore be smaller. Neutralising antibody tests are often conducted on individuals with a previous positive serology test, hence PUI could be selected when extracting _Serology - PRNT_ parameters (with "other" selected as the setting **and described in the notes**). PUI may also be **close contacts** or those who have may have been exposed to infection via travel (and then **delineated using Context Setting**).
+> * _Outdoor worker_ - outdoor workers other than those listed above (e.g. other than farmers etc).
+> * _Other_ - state this group in the notes.
+> * _Mixed groups_ - state these groups in the notes, ideally using the defined groups.
+>
+> Classic combinations
+> * _Representative samples_:
+>     * **Population/Community/Household/Housing estate based** with **General Population** normally indicates a representative sample, with different sampling methods.
+>     * If the sample has one of these combinations and is _not representative_, **this should be made clear in the notes**.
+> * Likely infection samples
+>     * **PWS** with **hospital** or possibly community/population based.
+>     * **PUI** with **hospital** or possibly community/population based. May also be with contact/travel/other based as described above.
+> * Animal exposure testing
+>     * **Trade / business based** with **farmers, butchers, abattoir workers, animal workers** etc.
+> * Convenience samples
+>     * Convenience samples are unlikely to be representative of the general population and should generally not be recorded using general population (e.g. a hospital based sample with general population could indicate a convenience sample, but would only appropriate for healthy individuals).
+>     * Non-specific samples from hospital archives, inpatients, outpatients those with chronic illnesses would likely be hospital based with **"other"** selected for the population group, assuming these are not symptomatic or that we do not have reason to think they are under active investigation.
+>
+> Things to avoid:
+> * CFR should not use the general population group. It would normally use PWS or PUI.
+>
+> Helpful things to include:
+> * If the information is available, please include in the notes whether the sampling method was active or passive.
+
 * _Age min and age max_ – these must be number fields. If your sample is people over 18 you would put age min = 18 and leave age max blank. Please do not try and insert things like “18+” as this will make things much harder in post-processing.
 * _Country_ – where was the study undertaken?
 * _Location reported_ - i.e. Kerry Town Ebola Treatment Centre. If multiple locations are reported, DO NOT USE A COMMA TO SEPARATE THE LOCATIONS. Please use a semi-colon “;” instead.
@@ -321,6 +364,8 @@ These parameters refer to estimations of seroprevalence in the paper. This may a
 > **Please note**: Often seroprevalence studies use more than one assay. For example, an initial test using ELISA is conducted, but then a neutralisation test is needed to confirm this, for example, due to cross-reactivity. In these cases, please extract both initial and neutralisation seroprevalence estimates in the paper ensuring that you select the relevant assay type and denominator and context each time. The denominator for the neutralisation test should be as reported (for example, but not exclusively, a subset of the samples tested by ELISA).
 
 > **Please note**: Typically, the sample type will be serum. Some pathogens (e.g. Nipah) seroprevalence, both IgG and IgM, may be based on sample types other than serum. If that is the case, please note the sample type in the notes field for that parameter extraction, e.g. cerebral spinal fluid.
+
+> **Please note**: We can also capture slightly odd seroprevalence using "Other", e.g. IgG +ve OR IgM +ve (either +ve) and IgG +ve AND IgM -ve (only IgG +ve). Please use AND/OR carefully!
 
 ### Risk Factors
 We are extracting general information about risk factors in the included papers. Choose 'Risk Factors' from the Parameter Type drop-down menu, then move to the Risk Factors section below. Risk factors may identify significance (e.g. Chi-squared tests, Fisher tests, or may quantify the risk relationship e.g. logistic regression). We are not extracting the values of odds ratios, risk ratios, etc or information on the direction of the risk factor (i.e. increases or decreases risk) because this requires context that we are not extracting (e.g. definition of the reference group).
